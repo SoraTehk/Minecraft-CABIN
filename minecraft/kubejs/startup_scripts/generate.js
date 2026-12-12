@@ -5,6 +5,7 @@ const BlockStateProperties = Java.loadClass("net.minecraft.world.level.block.sta
 // Textures must use the 'cabin' namespace to avoid a bug involving kubejs loading textures from resource packs.
 // Textures must also be stored in a resource pack since the kubejs assets folder cannot be overridden using resource packs for whatever reason
 StartupEvents.registry("item", event => {
+    event.create("alchemical_laser").parentModel("cabin:item/alchemical_laser").displayName("Alchemical Laser (Ponder Entry)").unstackable()
 
     let types = ["Certus", "Fluix"]
     types.forEach(e => {
@@ -23,7 +24,6 @@ StartupEvents.registry("item", event => {
         event.create("incomplete_" + e + "_processor","create:sequenced_assembly").texture("cabin:item/incomplete_" + e + "_processor").displayName("Incomplete " + name + " Processor")
     })
 
-    event.create("incomplete_flight_anchor","create:sequenced_assembly").modelJson({parent: "minecraft:block/beacon"}).displayName("Incomplete Flight Anchor")
     event.create("incomplete_gravity_normalizer","create:sequenced_assembly").modelJson({parent: "ad_astra:block/gravity_normalizer"}).displayName("Incomplete Gravity Normalizer")
 
     let number = (name) => {
@@ -95,20 +95,19 @@ StartupEvents.registry("item", event => {
     event.create("rough_sand").texture("cabin:item/rough_sand").displayName("Sand Chunks")
     event.create("purified_sand").texture("cabin:item/purified_sand").displayName("Purified Sand")
     event.create("silicon_compound").texture("cabin:item/silicon_compound").displayName("Silicon Compound")
-    // event.create('smoke_mote').texture("cabin:item/smoke_mote").displayName('Tiny Smoke Cloud')
     event.create("incomplete_coke_chunk","create:sequenced_assembly").texture("cabin:item/incomplete_coke_chunk").displayName("Cut Coke")
     event.create("coke_chunk").texture("cabin:item/coke_chunk").displayName("Coke Chunks")
+    // event.create('smoke_mote').texture("cabin:item/smoke_mote").displayName('Tiny Smoke Cloud')
 
     event.create("matter_plastics").texture("cabin:item/matter_plastics").displayName("Matter Plastics")
-    event.create("nickel_compound").texture("cabin:item/nickel_compound").displayName("Nickel Compound")
+    event.create("nickel_compound").texture("cabin:item/nickel_compound").displayName("Nickel Compound").unstackable()
     event.create("invar_compound","create:sequenced_assembly").texture("cabin:item/invar_compound").displayName("Unprocessed Invar Ingot")
     event.create("dye_entangled_singularity").texture("cabin:item/dye_entangled_singularity").unstackable().displayName("Chromatic Singularity")
 
+    event.create("strainer_filter").texture("waterstrainer:items/strainer_survivalist").displayName("Strainer Filter").maxDamage(384)
     event.create("chromatic_resonator").texture("cabin:item/chromatic_resonator").displayName("Chromatic Resonator").maxDamage(512)
     event.create("flash_drive").texture("cabin:item/boot_medium").displayName("Flash Drive").maxDamage(512)
-    event.create("strainer_filter").texture("waterstrainer:items/strainer_survivalist").displayName("Strainer Filter").maxDamage(384)
 
-    event.create("alchemical_laser").parentModel("cabin:block/ponder_laser_lamp_on").displayName("Alchemical Laser (Ponder Entry)").unstackable()
     event.create("thermal_cast").texture("cabin:item/thermal_cast").displayName("Thermal Cast").unstackable()
     event.create("three_cast").texture("cabin:item/three_cast").displayName("Integer Cast (3)").unstackable()
     event.create("eight_cast").texture("cabin:item/eight_cast").displayName("Integer Cast (8)").unstackable()
@@ -134,6 +133,20 @@ StartupEvents.registry("block", event => {
     event.create("trial_cut_copper_stairs", "stairs").textureAll("minecraft:block/cut_copper").soundType("metal").tagBlock("mineable/pickaxe").tagBlock("needs_stone_tool").requiresTool(true).hardness(3.0).resistance(6.0)
     event.create("trial_cut_copper_slab", "slab").textureAll("minecraft:block/cut_copper").soundType("metal").tagBlock("mineable/pickaxe").tagBlock("needs_stone_tool").requiresTool(true).hardness(3.0).resistance(6.0)
 
+    event.create("trial_exposed_copper").model("minecraft:block/exposed_copper").soundType("metal").tagBlock("mineable/pickaxe").tagBlock("needs_stone_tool").requiresTool(true).hardness(3.0).resistance(6.0)
+    event.create("trial_exposed_cut_copper").model("minecraft:block/exposed_cut_copper").soundType("metal").tagBlock("mineable/pickaxe").tagBlock("needs_stone_tool").requiresTool(true).hardness(3.0).resistance(6.0)
+    event.create("trial_chiseled_copper_exposed").model("trials:block/chiseled_copper_exposed").soundType("metal").tagBlock("mineable/pickaxe").tagBlock("needs_stone_tool").requiresTool(true).hardness(3.0).resistance(6.0)
+    event.create("trial_copper_grate_exposed").model("trials:block/copper_grate_exposed").soundType("metal").tagBlock("mineable/pickaxe").tagBlock("needs_stone_tool").requiresTool(true).hardness(3.0).resistance(6.0).notSolid().waterlogged()
+    event.create("trial_exposed_cut_copper_stairs", "stairs").textureAll("minecraft:block/exposed_cut_copper").soundType("metal").tagBlock("mineable/pickaxe").tagBlock("needs_stone_tool").requiresTool(true).hardness(3.0).resistance(6.0)
+    event.create("trial_exposed_cut_copper_slab", "slab").textureAll("minecraft:block/exposed_cut_copper").soundType("metal").tagBlock("mineable/pickaxe").tagBlock("needs_stone_tool").requiresTool(true).hardness(3.0).resistance(6.0)
+
+    event.create("trial_weathered_copper").model("minecraft:block/weathered_copper").soundType("metal").tagBlock("mineable/pickaxe").tagBlock("needs_stone_tool").requiresTool(true).hardness(3.0).resistance(6.0)
+    event.create("trial_weathered_cut_copper").model("minecraft:block/weathered_cut_copper").soundType("metal").tagBlock("mineable/pickaxe").tagBlock("needs_stone_tool").requiresTool(true).hardness(3.0).resistance(6.0)
+    event.create("trial_chiseled_copper_weathered").model("trials:block/chiseled_copper_weathered").soundType("metal").tagBlock("mineable/pickaxe").tagBlock("needs_stone_tool").requiresTool(true).hardness(3.0).resistance(6.0)
+    event.create("trial_copper_grate_weathered").model("trials:block/copper_grate_weathered").soundType("metal").tagBlock("mineable/pickaxe").tagBlock("needs_stone_tool").requiresTool(true).hardness(3.0).resistance(6.0).notSolid().waterlogged()
+    event.create("trial_weathered_cut_copper_stairs", "stairs").textureAll("minecraft:block/weathered_cut_copper").soundType("metal").tagBlock("mineable/pickaxe").tagBlock("needs_stone_tool").requiresTool(true).hardness(3.0).resistance(6.0)
+    event.create("trial_weathered_cut_copper_slab", "slab").textureAll("minecraft:block/weathered_cut_copper").soundType("metal").tagBlock("mineable/pickaxe").tagBlock("needs_stone_tool").requiresTool(true).hardness(3.0).resistance(6.0)
+
     event.create("trial_oxidized_copper").model("minecraft:block/oxidized_copper").soundType("metal").tagBlock("mineable/pickaxe").tagBlock("needs_stone_tool").requiresTool(true).hardness(3.0).resistance(6.0)
     event.create("trial_oxidized_cut_copper").model("minecraft:block/oxidized_cut_copper").soundType("metal").tagBlock("mineable/pickaxe").tagBlock("needs_stone_tool").requiresTool(true).hardness(3.0).resistance(6.0)
     event.create("trial_chiseled_copper_oxidized").model("trials:block/chiseled_copper_oxidized").soundType("metal").tagBlock("mineable/pickaxe").tagBlock("needs_stone_tool").requiresTool(true).hardness(3.0).resistance(6.0)
@@ -147,10 +160,13 @@ StartupEvents.registry("block", event => {
     event.create("invar_casing").textureAll("cabin:block/invar_casing").soundType("metal").tagBlock("mineable/pickaxe").tagBlock("create:wrench_pickup").requiresTool(true).hardness(3.0).displayName("Invar Casing")
     event.create("fluix_casing").textureAll("cabin:block/fluix_casing").soundType("metal").tagBlock("mineable/pickaxe").tagBlock("create:wrench_pickup").requiresTool(true).hardness(3.0).displayName("Fluix Casing")
 
-    event.create("computation_matrix").model("cabin:block/computation_matrix").soundType("lantern").hardness(0.1).displayName("Computation Matrix").fullBlock(false).notSolid().box(1,1,1,15,15,15).waterlogged().opaque(false).lightLevel(7).renderType("translucent")
+    event.create("fluid_drawer_casing").textureAll("cabin:block/fluid_drawer_casing").soundType("stone").tagBlock("mineable/pickaxe").hardness(3.0).requiresTool(true).displayName("Fluid Drawer (Casing)")
 
-    event.create("ponder_laser_lamp").model("cabin:block/ponder_laser_lamp").notSolid().renderType("translucent").displayName("Laser Lamp (For Ponder)")
-    event.create("ponder_laser_lamp_on").model("cabin:block/ponder_laser_lamp_on").notSolid().lightLevel(15).renderType("translucent").displayName("Laser Lamp (For Ponder)")
+    event.create("computation_matrix").model("cabin:block/computation_matrix").soundType("lantern").hardness(0.1).displayName("Computation Matrix").fullBlock(false).notSolid().box(1,1,1,15,15,15).waterlogged().opaque(false).lightLevel(7).renderType("translucent")
+        .item(i=>{i.rarity("uncommon")})
+
+    // event.create("ponder_laser_lamp").model("cabin:block/ponder_laser_lamp").notSolid().renderType("translucent").displayName("Laser Lamp (For Ponder)")
+    // event.create("ponder_laser_lamp_on").model("cabin:block/ponder_laser_lamp_on").notSolid().lightLevel(15).renderType("translucent").displayName("Laser Lamp (For Ponder)")
     event.create("navigation_computer", "cardinal").model("cabin:block/navigation_computer").soundType("metal").tagBlock("mineable/pickaxe").hardness(3.0).requiresTool(true).displayName("Navigation Computer")
     event.create("lander_deployer", "cardinal").model("cabin:block/lander_deployer").soundType("metal").tagBlock("mineable/pickaxe").hardness(3.0).requiresTool(true).displayName("Lander Deployer")
 
@@ -175,8 +191,8 @@ StartupEvents.registry("block", event => {
     machine("Andesite", "solid").tagBlock("mineable/axe").box(0, 0, 3, 16, 16, 16).box(3, 14, 3, 13, 18, 17)
     machine("Brass", "translucent").tagBlock("mineable/axe").box(0, 0, 0, 16, 4, 16).box(0, 0, 3, 16, 10, 13).box(8, 3, 4, 16, 16, 16).box(1, 10, 5, 7, 21, 11)
     machine("Copper", "cutout").tagBlock("mineable/axe").box(0, 0, 0, 16, 4, 16).box(1.9, 2, -2, 14.9, 10, 10).box(6, 4, 6, 16, 20, 16).box(0, 4, 6, 10, 24, 16)
-    machine("Gold", "solid").tagBlock("mineable/axe").box(0, 0, 4, 16, 16, 14)
-    machine("Lead", "cutout")
+    machine("Gold", "cutout").tagBlock("mineable/axe").box(0, 0, 0, 16, 3, 16).box(0, 3, 0, 12, 16, 8).box(0, 3, 8, 10, 14, 16).box(12, 3, 1, 16, 10, 16)
+    machine("Lead", "translucent").box(0, 0, 1, 16, 2, 15).box(1, 2, 7, 14, 14, 15).box(0, 2, 0, 7, 9, 12).box(10, 0, 8, 16, 11, 16).box(7.5, 14, 8.5, 12.5, 21, 13.5)
     machine("Zinc", "cutout")
     machine("Enderium", "cutout")
 
@@ -199,21 +215,34 @@ StartupEvents.registry("block", event => {
     pot("Small Quartz Treasure Pot").box(5, 0, 5, 11, 8, 11)
     pot("Tall Quartz Treasure Pot").box(5, 0, 5, 11, 12, 11)
 
-    for (let i = 0; i < 15; i++)
-        event.create(`failed_alchemy_${i}`)
+    let alchemyBlockBase = (c1, c2, id, name, model) => {
+        let block = event.create(id)
             .soundType("glass")
-            .color(0, 0x394867)
-            .color(1, 0x14274E)
+            .color(0, c1)
+            .color(1, c2)
             .hardness(0.1)
-            .box(.25, 0, .25, .75, 14.0 / 16.0, .75, false)
-            .model("cabin:block/mundane_substrate")
-            .displayName("Mundane Alchemic Blend")
+            .model(model)
+            .displayName(name)
             .renderType("cutout")
+            .material("glass")
             .waterlogged()
-            .item(e => e
-                .color(0, 0x394867)
-                .color(1, 0x14274E)
-            )
+        block.item(e => e
+            .color(0, c1)
+            .color(1, c2)
+        )
+        return block
+    }
+
+    let substrateblock = (c1, c2, id, name, model) => {
+        return alchemyBlockBase(c1, c2, id, name, model).box(.25, 0, .25, .75, 14.0 / 16.0, .75, false)
+    }
+
+    let acceleratorBlock = (c1, id, name, model) => {
+        return alchemyBlockBase(c1, 0, id, name, model).box(.125, 0, .125, .875, 10.0 / 16.0, .875, false)
+    }
+
+    for (let i = 0; i < 15; i++)
+        substrateblock(0x394867, 0x14274E, `failed_alchemy_${i}`, "Mundane Alchemic Blend", "cabin:block/mundane_substrate")
 
     global.substrates = []
     global.substrate_mapping = {}
@@ -228,7 +257,7 @@ StartupEvents.registry("block", event => {
         substrate_index = 0
     }
 
-    let substrate_base = (c1, c2, id, name, model, ingredient, outputItem) => {
+    let createSubstrate = (c1, c2, id, name, model, ingredient, outputItem) => {
         global.substrate_mapping[id] = {
             category: category_index,
             index: substrate_index,
@@ -239,25 +268,20 @@ StartupEvents.registry("block", event => {
             ingredient: ingredient,
             outputItem: outputItem
         })
-        event.create(`substrate_${id}`)
-            .soundType("glass")
-            .color(0, c1)
-            .color(1, c2)
-            .hardness(0.1)
-            .box(.25, 0, .25, .75, 14.0 / 16.0, .75, false)
-            .model("cabin:block/" + model)
-            .displayName(name)
-            .renderType("cutout")
-            .waterlogged()
-        // .item(rarity(model == "catalyst" ? 'uncommon' : 'common')
-        // 	.color(0, c1)
-        // 	.color(1, c2)
-        // )
+        let substrate = substrateblock(c1, c2, `substrate_${id}`, name, "cabin:block/" + model)
+
         substrate_index++
+        return substrate
     }
 
-    let reagent = (c1, c2, id, prefix, ingredient, outputItem) => substrate_base(c1, c2, id, `${prefix} Reagent`, "substrate", ingredient, outputItem)
-    let catalyst = (c1, c2, id, prefix, ingredient) => substrate_base(c1, c2, id, `${prefix} Catalyst`, "catalyst", ingredient)
+    let reagent = (c1, c2, id, prefix, ingredient, outputItem) => {
+        return createSubstrate(c1, c2, id, `${prefix} Reagent`, "substrate", ingredient, outputItem)
+    }
+    let catalyst = (c1, c2, id, prefix, ingredient) => {
+        let substrate = createSubstrate(c1, c2, id, `${prefix} Catalyst`, "catalyst", ingredient)
+        substrate.item(item=>{item.rarity("uncommon")})
+        return substrate
+    }
 
     reagent(0x5F5F5F, 0x8E8E8E, "andesite", "Andesite", "minecraft:andesite")
     reagent(0x7F7F7F, 0xD4D4D4, "diorite", "Diorite", "minecraft:diorite")
@@ -309,71 +333,18 @@ StartupEvents.registry("block", event => {
     catalyst(0x3EDBF0, 0xC0FEFC, "gem", "Gemstone")
     category()
 
-    event.create("substrate_chaos")
-        .soundType("glass")
-        .color(0, 0xb200ed)
-        .color(1, 0xff66cc)
-        .hardness(0.1)
-        .box(.25, 0, .25, .75, 14.0 / 16.0, .75, false)
-        .model("cabin:block/chaos_catalyst")
-        .renderType("cutout")
-        .waterlogged()
-    // .item(e => e.rarity('rare')
-    // 	.color(0, 0xb200ed)
-    // 	.color(1, 0xff66cc)
-    // )
+    substrateblock(0xb200ed, 0xff66cc, "substrate_chaos", "Chaos Catalyst", "cabin:block/chaos_catalyst")
+        .item(item => item.rarity("rare"))
 
-    event.create("substrate_silicon")
-        .soundType("glass")
-        .color(0, 0x474449)
-        .color(1, 0x967DA0)
-        .hardness(0.1)
-        .box(.25, 0, .25, .75, 14.0 / 16.0, .75, false)
-        .model("cabin:block/substrate")
-        .renderType("cutout")
-        .waterlogged()
-    // .item(e => e.rarity('rare')
-    // 	.color(0, 0x474449)
-    // 	.color(1, 0x967DA0)
-    // )
+    substrateblock(0x474449, 0x967DA0, "substrate_silicon", "Silicon Reagent", "cabin:block/substrate")
+        .item(item => item.rarity("rare"))
 
-    event.create("substrate_silver")
-        .soundType("glass")
-        .color(0, 0x9FADB4)
-        .color(1, 0xBECCD2)
-        .hardness(0.1)
-        .box(.25, 0, .25, .75, 14.0 / 16.0, .75, false)
-        .model("cabin:block/substrate")
-        .renderType("cutout")
-        .waterlogged()
-    // .item(e =>  e.rarity('rare')
-    // 	.color(0, 0x9FADB4)
-    // 	.color(1, 0xBECCD2)
-    // )
+    substrateblock(0x9FADB4, 0xBECCD2, "substrate_silver", "Silver Reagent", "cabin:block/substrate")
+        .item(item=>item.rarity("rare"))
 
-    event.create("accellerator_glowstone")
-        .soundType("glass")
-        .color(0, 0xFFBC5E)
-        .hardness(0.1)
-        .box(.125, 0, .125, .875, 10.0 / 16.0, .875, false)
-        .model("cabin:block/accellerator")
-        .renderType("cutout")
-        .waterlogged()
-        .item(e => e
-            .color(0, 0xFFBC5E)
-        )
+    acceleratorBlock(0xFFBC5E, "accellerator_glowstone", "Glowstone Accelerator", "cabin:block/accellerator")
 
-    event.create("accellerator_redstone")
-        .soundType("glass")
-        .color(0, 0xAA0F01)
-        .hardness(0.1)
-        .box(.125, 0, .125, .875, 10.0 / 16.0, .875, false)
-        .model("cabin:block/accellerator")
-        .renderType("cutout")
-        .waterlogged()
-        .item(e => e
-            .color(0, 0xAA0F01)
-        )
+    acceleratorBlock(0xAA0F01, "accellerator_redstone", "Redstone Accelerator", "cabin:block/accellerator")
 })
 
 StartupEvents.registry("fluid", event => {

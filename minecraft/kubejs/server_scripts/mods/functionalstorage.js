@@ -1,15 +1,20 @@
 if(Platform.isLoaded("functionalstorage")) {
     ServerEvents.recipes(event => {
-        zincMachine(event, Item.of("functionalstorage:storage_controller", 1), MC("diamond"))
-        zincMachine(event, Item.of("functionalstorage:controller_extension", 1), MC("gold_ingot"))
-        zincMachine(event, Item.of("functionalstorage:simple_compacting_drawer", 1), CR("mechanical_piston"))
-        zincMachine(event, Item.of("functionalstorage:compacting_drawer", 1), CR("sticky_mechanical_piston"))
-        enderiumMachine(event, Item.of("functionalstorage:fluid_1", 4))
-        enderiumMachine(event, Item.of("functionalstorage:fluid_2", 4))
-        enderiumMachine(event, Item.of("functionalstorage:fluid_4", 4))
+        enderiumMachine(event, Item.of("functionalstorage:storage_controller", 1), "minecraft:diamond")
+        enderiumMachine(event, Item.of("functionalstorage:controller_extension", 1), "minecraft:gold_ingot")
         enderiumMachine(event, Item.of("functionalstorage:ender_drawer", 1))
 
+        zincMachine(event, Item.of("functionalstorage:simple_compacting_drawer", 1), "create:mechanical_piston")
+        zincMachine(event, Item.of("functionalstorage:compacting_drawer", 1), "create:sticky_mechanical_piston")
+
+        enderiumMachine(event, Item.of("kubejs:fluid_drawer_casing", 1), 'thermal:fluid_cell')
+        createMachine("kubejs:fluid_drawer_casing", event, "functionalstorage:fluid_1")
+        createMachine("kubejs:fluid_drawer_casing", event, "functionalstorage:fluid_2")
+        createMachine("kubejs:fluid_drawer_casing", event, "functionalstorage:fluid_4")
+
         event.remove({id:"functionalstorage:oak_drawer_alternate_x1"})
+        event.remove({id:"functionalstorage:oak_drawer_alternate_x2"})
+        event.remove({id:"functionalstorage:oak_drawer_alternate_x4"})
         // framed drawers
         event.remove({id:"functionalstorage:compacting_framed_drawer"})
         event.remove({id:"functionalstorage:framed_storage_controller"})
@@ -25,40 +30,40 @@ if(Platform.isLoaded("functionalstorage")) {
         event.shaped(Item.of("functionalstorage:framed_simple_compacting_drawer", 1), pattern,
             {I:"#forge:nuggets/iron", D:"functionalstorage:simple_compacting_drawer"})
 
-            event.remove({ id:"functionalstorage:copper_upgrade" })
-            event.remove({ id:"functionalstorage:gold_upgrade" })
-            event.remove({ id:"functionalstorage:diamond_upgrade" })
-            event.remove({ id:"functionalstorage:netherite_upgrade" })
-            
-            let upgradePattern = ["IBI", "CDC", "IBI"]
-            
-            event.shaped(Item.of("functionalstorage:copper_upgrade", 2), upgradePattern, {
-                B: "#forge:storage_blocks/andesite_alloy",
-                C: "#forge:chests/wooden",
-                D: "#functionalstorage:drawer",
-                I: "#forge:ingots/zinc"
-            })
-            
-            event.shaped(Item.of("functionalstorage:gold_upgrade", 2), upgradePattern, {
-                B: "functionalstorage:copper_upgrade",
-                C: "#forge:chests/wooden",
-                D: "#functionalstorage:drawer",
-                I: "#forge:ingots/amethyst_bronze"
-            })
+        event.remove({ id: "functionalstorage:copper_upgrade" })
+        event.remove({ id: "functionalstorage:gold_upgrade" })
+        event.remove({ id: "functionalstorage:diamond_upgrade" })
+        event.remove({ id: "functionalstorage:netherite_upgrade" })
 
-            event.shaped(Item.of("functionalstorage:diamond_upgrade", 2), upgradePattern, {
-                B: "functionalstorage:gold_upgrade",
-                C: "#forge:chests/wooden",
-                D: "#functionalstorage:drawer",
-                I: "#forge:ingots/lumium"
-            })
+        let upgradePattern = ["IBI", "CDC", "IBI"]
 
-            event.shaped(Item.of("functionalstorage:netherite_upgrade", 2), upgradePattern, {
-                B: "functionalstorage:diamond_upgrade",
-                C: "#forge:chests/wooden",
-                D: "#functionalstorage:drawer",
-                I: "#forge:ingots/hepatizon"
-            })
+        event.shaped(Item.of("functionalstorage:copper_upgrade", 2), upgradePattern, {
+            B: "#forge:storage_blocks/andesite_alloy",
+            C: "#forge:chests/wooden",
+            D: "#functionalstorage:drawer",
+            I: "#forge:ingots/zinc"
+        })
+
+        event.shaped(Item.of("functionalstorage:gold_upgrade", 2), upgradePattern, {
+            B: "functionalstorage:copper_upgrade",
+            C: "#forge:chests/wooden",
+            D: "#functionalstorage:drawer",
+            I: "#forge:ingots/amethyst_bronze"
+        })
+
+        event.shaped(Item.of("functionalstorage:diamond_upgrade", 2), upgradePattern, {
+            B: "functionalstorage:gold_upgrade",
+            C: "#forge:chests/wooden",
+            D: "#functionalstorage:drawer",
+            I: "#forge:ingots/lumium"
+        })
+
+        event.shaped(Item.of("functionalstorage:netherite_upgrade", 2), upgradePattern, {
+            B: "functionalstorage:diamond_upgrade",
+            C: "#forge:chests/wooden",
+            D: "#functionalstorage:drawer",
+            I: "#forge:ingots/hepatizon"
+        })
 
         event.remove({ id:"functionalstorage:iron_downgrade" })
         donutCraft(event, Item.of("functionalstorage:iron_downgrade", 4), "#functionalstorage:drawer", "#forge:ingots/iron")
@@ -76,6 +81,12 @@ if(Platform.isLoaded("functionalstorage")) {
         })
         event.remove({ id:"functionalstorage:void_upgrade"})
         donutCraft(event, Item.of("functionalstorage:void_upgrade", 4), "#functionalstorage:drawer", "minecraft:obsidian")
+
+        event.remove({ id: "functionalstorage:puller_upgrade" })
+        event.remove({ id: "functionalstorage:pusher_upgrade" })
+        event.remove({ id: "functionalstorage:collector_upgrade" })
+
+        event.replaceInput({ id: "functionalstorage:linking_tool" }, "minecraft:diamond", "thermal:enderium_ingot")
     })
 
     ServerEvents.tags("block", event => {

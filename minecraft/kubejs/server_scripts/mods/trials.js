@@ -1,5 +1,9 @@
 // Trial Chamber backport
 if (Platform.isLoaded("trials")) {
+    ServerEvents.recipes(event => {
+        // Broken Item
+        event.remove({ id:"trials:crafter" })
+    })
     ServerEvents.lowPriorityData(event => {
 
         // Make a Trial Processor using IntegratedAPI and Lithostitched

@@ -1,45 +1,40 @@
-FTBQuestsEvents.customReward("custom_reward_id", event => {
-    let reward = event.getReward()
-    let id = reward.quest.getCodeString()
+FTBQuestsEvents.completed("252B9DD5BFB8184A", event => {
 
+    // let runCommand = (cmd) => {
+    //     event.server.scheduleInTicks(10, event.server, function (callback) {
+    //         callback.data.runCommandSilent(cmd)
+    //     })
+    // }
+    //     let message;
+    //     let refund = false;
 
-    let runCommand = (cmd) => {
-        event.server.scheduleInTicks(10, event.server, function (callback) {
-            callback.data.runCommandSilent(cmd)
-        })
-    }
+    //     if (event.player.level.dimension = 'minecraft:nether') {
+    //         let structureName = Platform.isLoaded("betterfortresses") ? "betterfortresses:fortress" : "fortress";
+    //         let playerLevel = event.player.getLevel().getDimension().getPath();
 
-    if (reward.hasTag("fortress")) {
-        let message;
-        let refund = false;
+    //         let structure = TagKey.create(Registry.CONFIGURED_STRUCTURE_FEATURE_REGISTRY, structureName);
+    //         let blockPos = new BlockPos(event.player.getX(), event.player.getY(), event.player.getZ());
+    //         let radius = 32;
 
-        if(event.player.level.dimension === "minecraft:the_nether") {
-            let structureName = Platform.isLoaded("betterfortresses") ? "betterfortresses:fortress" : "fortress";
-            let playerLevel = event.player.getLevel().getMinecraftLevel();
+    //         let position = playerLevel.findNearestMapFeature(structure, blockPos, radius, false);
 
-            let structure = TagKey.create(Registry.CONFIGURED_STRUCTURE_FEATURE_REGISTRY, structureName);
-            let blockPos = new BlockPos(event.player.getX(), event.player.getY(), event.player.getZ());
-            let radius = 32;
+    //         if (blockPos) {
+    //             message = `A Fortress was found at ${position.x} ${position.z}.`;
 
-            let position = playerLevel.findNearestMapFeature(structure, blockPos, radius, false);
+    //         } else {
+    //             message = "No fortress could be found. Your gold has been refunded.";
+    //             refund = true;
+    //         }
+    //     } else {
+    //         message = "The Locator cannot be used here. Your gold has been refunded.";
+    //         refund = true;
+    //     }
 
-            if (blockPos) {
-                message = `A Fortress was found at ${position.x} ${position.z}.`;
+    //     event.server.scheduleInTicks(10, event.server, function (callback) {
+    //         if (refund) {
+    //             event.player.give(Item.of("thermal:gold_coin", 2))
+    //         }
+    //         callback.data.runCommand(`/tell ${event.player.name.text} ${message}`)
+    //     })
 
-            } else {
-                message = "No fortress could be found. Your gold has been refunded.";
-                refund = true;
-            }
-        } else {
-            message = "The Locator cannot be used here. Your gold has been refunded.";
-            refund = true;
-        }
-
-        event.server.scheduleInTicks(10, event.server, function (callback) {
-            if (refund) {
-                event.player.give(Item.of("thermal:gold_coin", 2))
-            }
-            callback.data.runCommand(`/tell ${event.player.name.text} ${message}`)
-        })
-    }
 })

@@ -1,47 +1,55 @@
 // priority: 1
+
+wood_types.push("thermal:rubberwood")
 ServerEvents.recipes(event => {
     // filter augment recipe change
-    event.remove({ id: TE("augments/item_filter_augment") })
-    event.shapeless(TE("item_filter_augment"), [CR("filter"), TE("lapis_gear")])
+    event.remove({ id: "thermal:augments/item_filter_augment" })
+    event.shapeless("thermal:item_filter_augment", ["create:filter", "thermal:lapis_gear"])
     // Augments that do nothing in 1.18.2
-    event.remove({ id: TE("augments/rs_control_augment") })
-    event.remove({ id: TE("augments/side_config_augment") })
+    event.remove({ id: "thermal:augments/rs_control_augment" })
+    event.remove({ id: "thermal:augments/side_config_augment" })
     // Silver replacements
-    event.replaceInput({ id: TE("augments/rf_coil_storage_augment") }, F("#ingots/silver"), F("#ingots/iron"))
-    event.replaceInput({ id: TE("augments/rf_coil_xfer_augment") }, F("#ingots/silver"), F("#ingots/iron"))
-    event.replaceInput({ id: TE("augments/rf_coil_augment") }, F("#ingots/silver"), F("#ingots/iron"))
-    event.replaceInput({ id: TE("tools/detonator") }, F("#ingots/silver"), F("#ingots/lead"))
+    event.replaceInput({ id: "thermal:augments/rf_coil_storage_augment" }, "#forge:ingots/silver", "#forge:ingots/iron")
+    event.replaceInput({ id: "thermal:augments/rf_coil_xfer_augment" }, "#forge:ingots/silver", "#forge:ingots/iron")
+    event.replaceInput({ id: "thermal:augments/rf_coil_augment" }, "#forge:ingots/silver", "#forge:ingots/iron")
+    event.replaceInput({ id: "thermal:tools/detonator" }, "#forge:ingots/silver", "#forge:ingots/lead")
     // why are these even recipes?
-    event.remove({ id: TE("lightning_charge/zombified_piglin_from_pig")})
-    event.remove({ id: TE("lightning_charge/witch_from_villager")})
+    event.remove({ id: "thermal:lightning_charge/zombified_piglin_from_pig"})
+    event.remove({ id: "thermal:lightning_charge/witch_from_villager"})
     // duplicate storage block recipes
-    event.remove({ id: TE("storage/carrot_block") })
-    event.remove({ id: TE("storage/potato_block") })
-    event.remove({ id: TE("storage/beetroot_block") })
+    event.remove({ id: "thermal:storage/carrot_block" })
+    event.remove({ id: "thermal:storage/potato_block" })
+    event.remove({ id: "thermal:storage/beetroot_block" })
     // Obsidian pulverizing
-    thermalPulverizer(event, [CR("powdered_obsidian")], F("#obsidian"), 7000)
+    event.recipes.thermal.pulverizer(["create:powdered_obsidian"], "#forge:obsidian", 0, 8000)
     // Ender pearl pulverizing
-    event.replaceOutput({ id: TE("machines/pulverizer/pulverizer_ender_pearl") }, TE("ender_pearl_dust"), AE2("ender_dust"))
-    event.replaceOutput({ id: TE("earth_charge/ender_pearl_dust_from_ender_pearl") }, TE("ender_pearl_dust"), AE2("ender_dust"))
+    event.replaceOutput({ id: "thermal:machines/pulverizer/pulverizer_ender_pearl" }, "thermal:ender_pearl_dust", "ae2:ender_dust")
+    event.replaceOutput({ id: "thermal:earth_charge/ender_pearl_dust_from_ender_pearl" }, "thermal:ender_pearl_dust", "ae2:ender_dust")
     // Bitumen crushing recipes
-    event.recipes.createCrushing([Item.of(TE("bitumen")), Item.of(TE("bitumen"), 2).withChance(0.75), Item.of(TE("tar"), 1).withChance(0.75), Item.of(MC("sand")).withChance(0.25)], TE("oil_sand"))
-    event.recipes.createCrushing([Item.of(TE("bitumen")), Item.of(TE("bitumen"), 2).withChance(0.75), Item.of(TE("tar"), 1).withChance(0.75), Item.of(MC("red_sand")).withChance(0.25)], TE("oil_red_sand"))
+    event.recipes.create.crushing([Item.of("thermal:bitumen"), Item.of("thermal:bitumen", 2).withChance(0.75), Item.of("thermal:tar", 1).withChance(0.75), Item.of("minecraft:sand").withChance(0.25)], "thermal:oil_sand")
+    event.recipes.create.crushing([Item.of("thermal:bitumen"), Item.of("thermal:bitumen", 2).withChance(0.75), Item.of("thermal:tar", 1).withChance(0.75), Item.of("minecraft:red_sand").withChance(0.25)], "thermal:oil_red_sand")
     // ruby and sapphire block recipes
     let blockTemplate = [ "III", "III",	"III"	]
-    event.shaped(TE("ruby_block", 1), blockTemplate, { I: F("#gems/ruby")	})
-    event.shapeless(TE("ruby", 9), [F("#storage_blocks/ruby")])
-    event.shaped(TE("sapphire_block", 1), blockTemplate, { I: F("#gems/sapphire")	})
-    event.shapeless(TE("sapphire", 9), [F("#storage_blocks/sapphire")])
+    event.shaped(Item.of("thermal:ruby_block", 1), blockTemplate, { I: "#forge:gems/ruby"})
+    event.shapeless(Item.of("thermal:ruby", 9), ["#forge:storage_blocks/ruby"])
+    event.shaped(Item.of("thermal:sapphire_block", 1), blockTemplate, { I: "#forge:gems/sapphire"})
+    event.shapeless(Item.of("thermal:sapphire", 9), ["#forge:storage_blocks/sapphire"])
+    // Ruby and sapphire dusts from pulverizing
+    event.recipes.thermal.pulverizer("thermal:sapphire_dust", "thermal:sapphire", 0, 4000)
+    event.recipes.thermal.pulverizer("thermal:ruby_dust", "thermal:ruby", 0, 4000)
+    // Ruby and sapphire dusts from earth charges
+    event.shapeless(Item.of("thermal:ruby_dust"), ["#forge:gems/ruby", "thermal:earth_charge"])
+    event.shapeless(Item.of("thermal:sapphire_dust"), ["#forge:gems/sapphire", "thermal:earth_charge"])
     // Make molten glass with the cruicible
-    thermalCrucible(event, Fluid.of("tconstruct:molten_glass", 1000), F("#sand"), 6000)
-    thermalCrucible(event, Fluid.of("tconstruct:molten_glass", 1000), F("#glass/colorless"), 3000)
+    event.recipes.thermal.crucible(Fluid.of("tconstruct:molten_glass", 1000), "#forge:sand", 0, 6000)
+    event.recipes.thermal.crucible(Fluid.of("tconstruct:molten_glass", 1000), "#forge:glass/colorless", 0, 3000)
     // Gourmand fuel recipes for farmer's delight crates
-    event.custom({"type": "thermal:gourmand_fuel", "ingredient": {"item": FD("carrot_crate")}, "energy": 48000})
-    event.custom({"type": "thermal:gourmand_fuel", "ingredient": {"item": FD("potato_crate")}, "energy": 16000})
-    event.custom({"type": "thermal:gourmand_fuel", "ingredient": {"item": FD("beetroot_crate")}, "energy": 16000})
-    event.custom({"type": "thermal:gourmand_fuel", "ingredient": {"item": FD("cabbage_crate")}, "energy": 32000})
-    event.custom({"type": "thermal:gourmand_fuel", "ingredient": {"item": FD("onion_crate")}, "energy": 32000})
-    event.custom({"type": "thermal:gourmand_fuel", "ingredient": {"item": FD("tomato_crate")}, "energy": 16000})
+    event.custom({"type": "thermal:gourmand_fuel", "ingredient": {"item": "farmersdelight:carrot_crate"}, "energy": 48000})
+    event.custom({"type": "thermal:gourmand_fuel", "ingredient": {"item": "farmersdelight:potato_crate"}, "energy": 16000})
+    event.custom({"type": "thermal:gourmand_fuel", "ingredient": {"item": "farmersdelight:beetroot_crate"}, "energy": 16000})
+    event.custom({"type": "thermal:gourmand_fuel", "ingredient": {"item": "farmersdelight:cabbage_crate"}, "energy": 32000})
+    event.custom({"type": "thermal:gourmand_fuel", "ingredient": {"item": "farmersdelight:onion_crate"}, "energy": 32000})
+    event.custom({"type": "thermal:gourmand_fuel", "ingredient": {"item": "farmersdelight:tomato_crate"}, "energy": 16000})
     // Igneous Extruder recipes
     let bedrock_cobblegen = (adjacent, output) => {
         event.custom({
@@ -51,9 +59,9 @@ ServerEvents.recipes(event => {
             "result": { "item": output }
         })
     }
-    bedrock_cobblegen(MC("packed_ice"), MC("andesite"))
-    bedrock_cobblegen(AP("polished_packed_ice"), MC("granite"))
-    bedrock_cobblegen(AP("chiseled_packed_ice"), MC("diorite"))
+    bedrock_cobblegen("minecraft:packed_ice", "minecraft:andesite")
+    bedrock_cobblegen("architects_palette:polished_packed_ice", "minecraft:granite")
+    bedrock_cobblegen("architects_palette:chiseled_packed_ice", "minecraft:diorite")
     // Also add igneous extruder recipes for the 2 create stone gen recipes
     event.custom({
         "type": "thermal:rock_gen",
@@ -70,69 +78,33 @@ ServerEvents.recipes(event => {
     // thermal dynamics might be split into a compatability mod eventually
 
     // Energy duct recipe change
-    event.remove({ output: TE("energy_duct") })
+    event.remove({ output: "thermal:energy_duct" })
     event.shaped("8x thermal:energy_duct", [ "PMP" ], {
-        P: TE("invar_ingot"),
-        M: MC("redstone")
+        P: "thermal:invar_ingot",
+        M: "minecraft:redstone"
     })
 
-    // Thermal doesn't do compatibility anymore, so we have to port over recipes outselves.
-    // Fortunately for us, we can make a script to automatically port casting recipes into chiller recipes.
-    event.forEachRecipe([{ type: "tconstruct:casting_table" }], recipe => {
-        // recipe.json gives us some info that the recipe object cannot give us
-        let recipeJSON = JSON.parse(recipe.json)
+    // Remove existing insolator flower recipes since we're adding them back anyways
+    event.remove({ type: "thermal:insolator", input: "#minecraft:flowers", not:{ input:"#minecraft:saplings" } })
 
-        let inputCast;
-        let inputFluid;
-        let resultItem;
-
-        // If the recipe is not a casting recipe then we don't want to port it
-        if (!recipeJSON.cast) { return; }
-        // We also don't want to port any recipes where the cast is consumed (sand casting recipes)
-        if (recipeJSON.cast_consumed) { return }
-
-        // Figure out what Thermal cast we should use based on the original tconstruct cast
-        switch (recipeJSON.cast.tag) {
-        case "tconstruct:casts/multi_use/ingot":
-            inputCast = "thermal:chiller_ingot_cast";
-            break;
-        case "tconstruct:casts/multi_use/rod":
-            inputCast = "thermal:chiller_rod_cast";
-            break;
-        default: return;
+    Ingredient.of("#minecraft:flowers").itemIds.forEach(flower => {
+        // Automatically adds all flowers as thermal insolator recipes. We're blacklisting special cases like leaves and saplings which are occasionally tagged as flowers for some reason
+        if( !( Ingredient.of("#minecraft:saplings").test(flower) || Ingredient.of("#minecraft:leaves").test(flower) ) ) {
+            event.custom({
+                "type": "thermal:insolator",
+                "ingredient": {
+                    "item": flower
+                },
+                "result": [
+                    {
+                        "item": flower,
+                        "chance": 2
+                    }
+                ],
+                "experience": 0
+            })
         }
-
-        // Port the fluid ingredient
-        if (recipeJSON.fluid.name) {
-            inputFluid = {fluid:recipeJSON.fluid.name, amount:recipeJSON.fluid.amount};
-        } else if (recipeJSON.fluid.tag) {
-            inputFluid = {fluid_tag:recipeJSON.fluid.tag, amount:recipeJSON.fluid.amount};
-        }
-
-        // Unlike other recipes types, tconstruct recipes accept item tags as outputs.
-        // Output items can be prioritised by mod in the Mantle server config.
-        if (typeof recipeJSON.result === "string") {
-            resultItem = {item:recipeJSON.result, count:1};
-        } else {
-            resultItem = {item:getPreferredItemFromTag(recipeJSON.result.tag), count:1};
-        }
-
-        // We don't want this recipe
-        if (resultItem.item == "tconstruct:cheese_ingot") {return;}
-
-        // Creating the ported recipe
-        event.custom({
-            type:"thermal:chiller",
-            ingredients:[inputFluid, inputCast],
-            result:[resultItem],
-            energy:5000
-        }).id(`kubejs:chiller/${recipe.getId().replace(":", "/")}`)
     })
-    // Ball recipes aren't so easy to port so we'll just make them manually
-    thermalChiller(event, MC("slime_ball"), [Fluid.of("tconstruct:earth_slime", 250), TE("chiller_ball_cast")], 5000).id("kubejs:chiller/slime_ball");
-    thermalChiller(event, TC("sky_slime_ball"), [Fluid.of("tconstruct:sky_slime", 250), TE("chiller_ball_cast")], 5000).id("kubejs:chiller/sky_slime_ball");
-    thermalChiller(event, TC("ender_slime_ball"), [Fluid.of("tconstruct:ender_slime", 250), TE("chiller_ball_cast")], 5000).id("kubejs:chiller/ender_slime_ball");
-    thermalChiller(event, TC("blood_slime_ball"), [Fluid.of("tconstruct:blood", 250), TE("chiller_ball_cast")], 5000).id("kubejs:chiller/blood_slime_ball");
 
     // port melting recipes for dusts, ingots and gems
     const TICMETALS = [
@@ -168,7 +140,7 @@ ServerEvents.recipes(event => {
         "slimesteel",
         "soulsteel",
         "steel",
-        "tin",
+        // "tin",
         "tungsten",
         "uranium"// ,
         // "zinc"
@@ -187,31 +159,59 @@ ServerEvents.recipes(event => {
                 ingredients:{tag: `forge:dusts/${metal}`},
                 result:{fluid: `tconstruct:molten_${metal}`, amount: 90},
                 energy:5000
-            }).id(`kubejs:crucible/tconstruct/smeltery/melting/metal/${metal}/dust`)
+            }).id(`kubejs:crucible/${metal}/dust`)
         }
     })
-    TICMETALS.concat(["copper", "gold", "iron", "lead", "nickel", "zinc"])
-    TICMETALS.forEach(metal=>{
-        if (Ingredient.of(`#forge:ingots/${metal}`).first != Item.empty) {
-            event.custom({
-                type:"thermal:crucible",
-                ingredients:{tag: `forge:ingots/${metal}`},
-                result:{fluid: `tconstruct:molten_${metal}`, amount: 90},
-                energy:5000
-            }).id(`kubejs:crucible/tconstruct/smeltery/melting/metal/${metal}/ingot`)
+    TICMETALS.concat(["copper", "gold", "iron", "lead", "nickel", "zinc"]).forEach(metal=>{
+        let ingotTag = `forge:ingots/${metal}`
+        let rodTag = `forge:rods/${metal}`
+
+        let fluid = `tconstruct:molten_${metal}`
+
+        if (Ingredient.of("#" + ingotTag).first != Item.empty) {
+            event.recipes.thermal.crucible(Fluid.of(fluid, 90), "#" + ingotTag, 0, 5000).id(`kubejs:crucible/${metal}/ingot`)
+
+            event.recipes.thermal.chiller(getPreferredItemFromTag(ingotTag), [Fluid.of(fluid, 90), "thermal:chiller_ingot_cast"]).id(`kubejs:chiller/${metal}/ingot`)
+        }
+        if (Ingredient.of("#" + rodTag).first != Item.empty) {
+            event.recipes.thermal.chiller(getPreferredItemFromTag(rodTag), [Fluid.of(fluid, 45), "thermal:chiller_rod_cast"]).id(`kubejs:chiller/${metal}/rod`)
         }
     })
     TICGEMS.forEach(gem=>{
+        let gemTag = `forge:gems/${gem}`
+
+        let fluid = `tconstruct:molten_${gem}`
+
         if (Ingredient.of(`#forge:gems/${gem}`).first != Item.empty) {
-            event.custom({
-                type:"thermal:crucible",
-                ingredients:{tag: `forge:gems/${gem}`},
-                result:{fluid: `tconstruct:molten_${gem}`, amount: 100},
-                energy:5000
-            }).id(`kubejs:crucible/tconstruct/smeltery/melting/${gem}/gem`)
+            event.recipes.thermal.crucible(Fluid.of(fluid, 100), "#" + gemTag, 0, 5000).id(`kubejs:crucible/${gem}/gem`)
         }
     })
+
+    const OTHER_INGOTS = [
+        {name: "brick", fluid: "tconstruct:molten_clay"},
+        {name: "seared_brick", fluid: "tconstruct:seared_stone"},
+        {name: "scorched_brick", fluid: "tconstruct:scorched_stone"},
+        {name: "netherite_scrap", fluid: "tconstruct:molten_debris"}
+    ]
+    OTHER_INGOTS.forEach(material=>{
+        let name = material.name
+        let ingotTag = "forge:ingots/" + material.name
+        let fluid = material.fluid
+
+        if (Ingredient.of("#" + ingotTag).first != Item.empty) {
+            event.recipes.thermal.crucible(Fluid.of(fluid, 90), "#" + ingotTag, 0, 5000).id(`kubejs:crucible/${name}`)
+
+            event.recipes.thermal.chiller(getPreferredItemFromTag(ingotTag), [Fluid.of(fluid, 90), "thermal:chiller_ingot_cast"]).id(`kubejs:chiller/${name}`)
+        }
+    })
+
+    // Ball recipes
+    event.recipes.thermal.chiller("minecraft:slime_ball", [Fluid.of("tconstruct:earth_slime", 250), "thermal:chiller_ball_cast"]).id("kubejs:chiller/slime_ball");
+    event.recipes.thermal.chiller("tconstruct:sky_slime_ball", [Fluid.of("tconstruct:sky_slime", 250), "thermal:chiller_ball_cast"]).id("kubejs:chiller/sky_slime_ball");
+    event.recipes.thermal.chiller("tconstruct:ender_slime_ball", [Fluid.of("tconstruct:ender_slime", 250), "thermal:chiller_ball_cast"]).id("kubejs:chiller/ender_slime_ball");
+    event.recipes.thermal.chiller("tconstruct:blood_slime_ball", [Fluid.of("tconstruct:blood", 250), "thermal:chiller_ball_cast"]).id("kubejs:chiller/blood_slime_ball");
 })
+
 
 ServerEvents.lowPriorityData(event => {
     addChiselingRecipe(event, "kubejs:chiseling_recipes/thermal/beetroot_block", ["farmersdelight:beetroot_crate", "thermal:beetroot_block"])

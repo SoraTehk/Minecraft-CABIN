@@ -1,4 +1,5 @@
 {
+	consume_items: true
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "professions"
@@ -9,6 +10,7 @@
 	quest_links: [ ]
 	quests: [
 		{
+			can_repeat: true
 			dependencies: ["59B17CA4AA6D0DD4"]
 			description: ["{cabin.quest.1E26046FA8177616.description1}"]
 			hide_dependency_lines: true
@@ -61,7 +63,6 @@
 			}
 			id: "1E26046FA8177616"
 			rewards: [{
-				auto: "enabled"
 				id: "556BBA8B09E4BA0C"
 				item: "kubejs:profession_card_mining"
 				type: "item"
@@ -79,6 +80,7 @@
 			y: -8.0d
 		}
 		{
+			can_repeat: true
 			dependencies: ["59B17CA4AA6D0DD4"]
 			description: ["{cabin.quest.12B37E99B1D3837E.description1}"]
 			hide_dependency_lines: true
@@ -142,7 +144,6 @@
 			}
 			id: "12B37E99B1D3837E"
 			rewards: [{
-				auto: "enabled"
 				id: "4F0E97B8E88BF530"
 				item: "kubejs:profession_card_farming"
 				type: "item"
@@ -160,6 +161,7 @@
 			y: -8.0d
 		}
 		{
+			can_repeat: true
 			dependencies: ["59B17CA4AA6D0DD4"]
 			description: ["{cabin.quest.3A48FDC224D029BF.description1}"]
 			hide_dependency_lines: true
@@ -212,7 +214,6 @@
 			}
 			id: "3A48FDC224D029BF"
 			rewards: [{
-				auto: "enabled"
 				id: "570B46650865045E"
 				item: "kubejs:profession_card_carpentry"
 				type: "item"
@@ -230,6 +231,7 @@
 			y: -8.0d
 		}
 		{
+			can_repeat: true
 			dependencies: ["59B17CA4AA6D0DD4"]
 			description: ["{cabin.quest.66DA9BE9277FABF1.description1}"]
 			hide_dependency_lines: true
@@ -242,7 +244,6 @@
 			}
 			id: "66DA9BE9277FABF1"
 			rewards: [{
-				auto: "enabled"
 				id: "382E25CBB362EB84"
 				item: "kubejs:profession_card_cooking"
 				type: "item"
@@ -260,6 +261,7 @@
 			y: -8.0d
 		}
 		{
+			can_repeat: true
 			dependencies: ["59B17CA4AA6D0DD4"]
 			description: ["{cabin.quest.683AA93BE7DEA512.description1}"]
 			hide_dependency_lines: true
@@ -318,7 +320,6 @@
 			}
 			id: "683AA93BE7DEA512"
 			rewards: [{
-				auto: "enabled"
 				id: "1617766BFFC620D2"
 				item: "kubejs:profession_card_masonry"
 				type: "item"
@@ -336,6 +337,7 @@
 			y: -8.0d
 		}
 		{
+			can_repeat: true
 			dependencies: ["59B17CA4AA6D0DD4"]
 			description: ["{cabin.quest.66DDDE912A191E57.description1}"]
 			hide_dependency_lines: true
@@ -388,7 +390,6 @@
 			}
 			id: "66DDDE912A191E57"
 			rewards: [{
-				auto: "enabled"
 				id: "242009705F048500"
 				item: "kubejs:profession_card_hunting"
 				type: "item"
@@ -488,6 +489,7 @@
 			y: -4.0d
 		}
 		{
+			can_repeat: true
 			dependencies: ["59B17CA4AA6D0DD4"]
 			description: ["{cabin.quest.6C0EC278451434AC.description1}"]
 			hide_dependency_lines: true
@@ -500,7 +502,6 @@
 			}
 			id: "6C0EC278451434AC"
 			rewards: [{
-				auto: "enabled"
 				id: "70312C750F6E2115"
 				item: "kubejs:profession_card_fishing"
 				type: "item"
@@ -543,6 +544,7 @@
 			y: -3.5d
 		}
 		{
+			can_repeat: true
 			dependencies: ["59B17CA4AA6D0DD4"]
 			description: ["{cabin.quest.32C46B11BDAD7632.description1}"]
 			hide_dependency_lines: true
@@ -555,7 +557,6 @@
 			}
 			id: "32C46B11BDAD7632"
 			rewards: [{
-				auto: "enabled"
 				id: "2E450774C09EF266"
 				item: "kubejs:profession_card_smithing"
 				type: "item"
@@ -701,7 +702,6 @@
 			icon: "minecraft:music_disc_13"
 			id: "436DA1A1AB8C0734"
 			rewards: [{
-				auto: "enabled"
 				count: 32
 				icon: "kubejs:silver_coin"
 				id: "76F8080C0E176A08"
@@ -1137,25 +1137,13 @@
 				}
 			}
 			id: "76E3B76D47A1F889"
-			rewards: [
-				{
-					auto: "enabled"
-					count: 10
-					icon: "kubejs:silver_coin"
-					id: "72ADE787CA674127"
-					item: "thermal:silver_coin"
-					type: "item"
-				}
-				{
-					auto: "no_toast"
-					icon: "thermal:machine_cycle_augment"
-					id: "77DE41861FF4DDCB"
-					tags: ["reset"]
-					team_reward: true
-					title: "{cabin.reward.77DE41861FF4DDCB}"
-					type: "custom"
-				}
-			]
+			rewards: [{
+				count: 10
+				icon: "kubejs:silver_coin"
+				id: "72ADE787CA674127"
+				item: "thermal:silver_coin"
+				type: "item"
+			}]
 			subtitle: "{cabin.quest.09DC2E2BE2BE32F4.subtitle}"
 			tasks: [
 				{

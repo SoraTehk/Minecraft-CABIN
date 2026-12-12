@@ -15,7 +15,7 @@
 				""
 				"{cabin.quest.727B43FD95C4A512.description2}"
 			]
-			hide_until_deps_visible: true
+			hide_until_deps_complete: true
 			icon: "kubejs:kinetic_mechanism"
 			id: "727B43FD95C4A512"
 			rewards: [{
@@ -35,12 +35,15 @@
 		}
 		{
 			dependencies: ["727B43FD95C4A512"]
-			description: ["{cabin.quest.0AF5F19F5D9FB5C9.description1}"]
+			description: [
+				"{cabin.quest.0AF5F19F5D9FB5C9.description1}"
+				""
+				"{cabin.quest.0AF5F19F5D9FB5C9.description2}"
+			]
 			hide_dependency_lines: true
 			id: "0AF5F19F5D9FB5C9"
 			shape: "circle"
 			tasks: [{
-				consume_items: false
 				id: "4F4219EDA9C5F9F7"
 				item: "minecraft:sand"
 				type: "item"
@@ -106,7 +109,6 @@
 			subtitle: "{cabin.quest.1861E583C9DAA0BA.subtitle}"
 			tasks: [
 				{
-					consume_items: false
 					id: "68D808533C34AB5C"
 					item: "ae2:certus_quartz_crystal"
 					type: "item"
@@ -129,7 +131,6 @@
 			id: "2FFFE1C5366930BB"
 			tasks: [
 				{
-					consume_items: false
 					id: "1A9DB3A538856229"
 					item: "minecraft:water_bucket"
 					type: "item"
@@ -157,7 +158,6 @@
 			subtitle: "{cabin.quest.4F95D5136E944ADB.subtitle}"
 			tasks: [
 				{
-					consume_items: false
 					id: "69C6513B25BB6ABA"
 					item: "ae2:sky_dust"
 					type: "item"
@@ -183,7 +183,6 @@
 			subtitle: "{cabin.quest.1256352748B93449.subtitle}"
 			tasks: [
 				{
-					consume_items: false
 					id: "36E36D584FCBC358"
 					item: "kubejs:volatile_sky_solution_bucket"
 					type: "item"
@@ -214,7 +213,6 @@
 			subtitle: "{cabin.quest.619E34A7DE48B991.subtitle}"
 			tasks: [
 				{
-					consume_items: false
 					id: "5F47790124641B2D"
 					item: "thermal:redstone_bucket"
 					type: "item"
@@ -243,7 +241,7 @@
 			subtitle: "{cabin.quest.2167272204B6627B.subtitle}"
 			tasks: [{
 				id: "75C982848F2CEA85"
-				title: "{cabin.task.75C982848F2CEA85}"
+				title: "{cabin.task.0842082756DA73FE}"
 				type: "checkmark"
 			}]
 			title: "{cabin.quest.2167272204B6627B.title}"
@@ -261,7 +259,6 @@
 			subtitle: "{cabin.quest.5351AF6CA73CB8E0.subtitle}"
 			tasks: [
 				{
-					consume_items: false
 					id: "163B1579092E6BD3"
 					item: "create:electron_tube"
 					type: "item"
@@ -289,7 +286,6 @@
 			subtitle: "{cabin.quest.24FFFE0FC9EAEF8D.subtitle}"
 			tasks: [
 				{
-					consume_items: false
 					id: "23DAE14596F025DF"
 					item: "ae2:charged_certus_quartz_crystal"
 					type: "item"
@@ -317,7 +313,6 @@
 			subtitle: "{cabin.quest.0E46C1FCE5AEB1DF.subtitle}"
 			tasks: [
 				{
-					consume_items: false
 					id: "7E68B8C4958FB0B5"
 					item: "minecraft:cobblestone"
 					type: "item"
@@ -343,7 +338,6 @@
 			subtitle: "{cabin.quest.19715EBCBBA1B4AD.subtitle}"
 			tasks: [
 				{
-					consume_items: false
 					id: "4DF52040884AB28D"
 					item: "create:precision_mechanism"
 					type: "item"
@@ -389,7 +383,6 @@
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
-				consume_items: false
 				id: "4C32A887DA89A75C"
 				item: "kubejs:brass_machine"
 				type: "item"
@@ -406,7 +399,6 @@
 			subtitle: "{cabin.quest.1139F2E4E6FCFE29.subtitle}"
 			tasks: [
 				{
-					consume_items: false
 					id: "517441AE19EF30E2"
 					item: "minecraft:gravel"
 					type: "item"
@@ -429,7 +421,6 @@
 			subtitle: "{cabin.quest.53735DC4231AB566.subtitle}"
 			tasks: [
 				{
-					consume_items: false
 					id: "591D709D1E4EE97A"
 					item: "minecraft:iron_nugget"
 					type: "item"
@@ -458,7 +449,6 @@
 			subtitle: "{cabin.quest.06B061C0EE94BC90.subtitle}"
 			tasks: [
 				{
-					consume_items: false
 					id: "0AD0021818A0BB33"
 					item: "create:polished_rose_quartz"
 					type: "item"
@@ -488,7 +478,6 @@
 			shape: "circle"
 			subtitle: "{cabin.quest.3C50B4556375178E.subtitle}"
 			tasks: [{
-				consume_items: false
 				id: "24070D354D67A3DF"
 				item: "kubejs:infernal_mechanism"
 				type: "item"
@@ -509,13 +498,12 @@
 				"{cabin.quest.1D9D65FBD06DD481.description2}"
 			]
 			hide_dependency_lines: true
-			hide_until_deps_visible: true
+			hide_until_deps_complete: true
 			icon: "minecraft:lava_bucket"
 			id: "1D9D65FBD06DD481"
 			subtitle: "{cabin.quest.1D9D65FBD06DD481.subtitle}"
 			tasks: [
 				{
-					consume_items: false
 					id: "4A9BF979E823D4CB"
 					item: "minecraft:lava_bucket"
 					type: "item"
@@ -542,7 +530,6 @@
 			subtitle: "{cabin.quest.239C64263B91350D.subtitle}"
 			tasks: [
 				{
-					consume_items: false
 					id: "7BBC2AAED0A77FDC"
 					item: "tconstruct:liquid_soul_bucket"
 					type: "item"
@@ -568,13 +555,12 @@
 				"{cabin.quest.223BB57AD0239511.description2}"
 			]
 			hide_dependency_lines: true
-			hide_until_deps_visible: true
+			hide_until_deps_complete: true
 			icon: "minecraft:twisting_vines"
 			id: "223BB57AD0239511"
 			subtitle: "{cabin.quest.223BB57AD0239511.subtitle}"
 			tasks: [
 				{
-					consume_items: false
 					id: "70EA8B8349BC13D1"
 					item: "minecraft:twisting_vines"
 					type: "item"
@@ -600,13 +586,12 @@
 				"{cabin.quest.7E59B7DC239E621E.description2}"
 			]
 			hide_dependency_lines: true
-			hide_until_deps_visible: true
+			hide_until_deps_complete: true
 			icon: "minecraft:weeping_vines"
 			id: "7E59B7DC239E621E"
 			subtitle: "{cabin.quest.7E59B7DC239E621E.subtitle}"
 			tasks: [
 				{
-					consume_items: false
 					id: "57EC8E4703FADF5E"
 					item: "minecraft:weeping_vines"
 					type: "item"
@@ -631,7 +616,6 @@
 			id: "6D8BB2D6A75ABB16"
 			shape: "circle"
 			tasks: [{
-				consume_items: false
 				id: "7DF53EF0CF55B5D7"
 				item: {
 					Count: 1
@@ -673,7 +657,6 @@
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
-				consume_items: false
 				id: "5D828A5601F86224"
 				item: "kubejs:zinc_machine"
 				type: "item"
@@ -712,11 +695,10 @@
 			]
 			description: ["{cabin.quest.5DCF9C8212AA3BE3.description1}"]
 			hide_dependency_lines: true
-			hide_until_deps_visible: true
+			hide_until_deps_complete: true
 			id: "5DCF9C8212AA3BE3"
 			shape: "circle"
 			tasks: [{
-				consume_items: false
 				id: "3BBAFB33D9E2BB24"
 				item: "create:blaze_burner"
 				type: "item"
@@ -732,12 +714,12 @@
 			]
 			description: ["{cabin.quest.6C029983EE2035A5.description1}"]
 			hide_dependency_lines: true
+			hide_until_deps_complete: true
 			icon: "minecraft:nether_wart"
 			id: "6C029983EE2035A5"
 			subtitle: "{cabin.quest.6C029983EE2035A5.subtitle}"
 			tasks: [
 				{
-					consume_items: false
 					id: "521A61FF9969B19A"
 					item: "minecraft:nether_wart"
 					type: "item"
@@ -763,7 +745,6 @@
 			subtitle: "{cabin.quest.2131996D22A87667.subtitle}"
 			tasks: [
 				{
-					consume_items: false
 					id: "62442CDD0E1A7A52"
 					item: {
 						Count: 1
@@ -792,12 +773,12 @@
 			]
 			description: ["{cabin.quest.4B891E9ED8DE6BB2.description1}"]
 			hide_dependency_lines: true
+			hide_until_deps_complete: true
 			icon: "minecraft:glow_berries"
 			id: "4B891E9ED8DE6BB2"
 			subtitle: "{cabin.quest.4B891E9ED8DE6BB2.subtitle}"
 			tasks: [
 				{
-					consume_items: false
 					id: "2B6EEE26029DDB2A"
 					item: "minecraft:glow_berries"
 					type: "item"
@@ -826,7 +807,6 @@
 			id: "44540B11F341AE09"
 			subtitle: "{cabin.quest.44540B11F341AE09.subtitle}"
 			tasks: [{
-				consume_items: false
 				id: "11E3919F63C8BAF9"
 				item: "kubejs:logistic_mechanism"
 				type: "item"
@@ -842,12 +822,12 @@
 			]
 			description: ["{cabin.quest.1A06FA866B74E75B.description1}"]
 			hide_dependency_lines: true
+			hide_until_deps_complete: true
 			icon: "kubejs:liquid_pulp_bucket"
 			id: "1A06FA866B74E75B"
 			subtitle: "{cabin.quest.1A06FA866B74E75B.subtitle}"
 			tasks: [
 				{
-					consume_items: false
 					id: "46D9FB5D9254BA03"
 					item: "kubejs:liquid_pulp_bucket"
 					type: "item"
@@ -889,7 +869,6 @@
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
-				consume_items: false
 				id: "467FDE7905DFECE9"
 				item: "kubejs:lead_machine"
 				type: "item"

@@ -1,4 +1,4 @@
-filename = 'Aquaculture-1.20.1-2.5.4.jar'
+filename = 'Aquaculture-1.20.1-2.5.7.jar'
 name = 'Aquaculture 2'
 side = ''
 x-prismlauncher-dependencies = []
@@ -6,14 +6,14 @@ x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
 x-prismlauncher-lock-update = true
 x-prismlauncher-mc-versions = [ '1.20.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = 'Aquaculture-1.20.1-2.5.4.jar'
+x-prismlauncher-version-number = 'Aquaculture-1.20.1-2.5.7.jar'
 
 [download]
-hash = 'b9b08176ced2545a76aeec670391538f57f4de7c'
+hash = '308a0e92401e29bdb9cae24532a3b07a1bf6e757'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 6236166
+file-id = 7331172
 project-id = 60028

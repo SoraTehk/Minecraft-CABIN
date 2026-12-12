@@ -1,24 +1,24 @@
-filename = 'ProjectRed-1.20.1-4.20.1-beta+4-illumination.jar'
+filename = 'ProjectRed-1.20.1-4.21.0-illumination.jar'
 name = 'Project Red - Illumination'
 side = ''
 x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
 x-prismlauncher-lock-update = true
 x-prismlauncher-mc-versions = [ '1.20.1' ]
-x-prismlauncher-release-type = 'Beta'
-x-prismlauncher-version-number = 'ProjectRed-1.20.1-4.20.1-beta+4-illumination.jar'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'ProjectRed-1.20.1-4.21.0-illumination.jar'
 
 [download]
-hash = 'fc4690f86c08631789c235d3d6d25b8311241e3f'
+hash = 'a1818c65f001d2dd7bfb16fab3c8c94c9abb0fbb'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 6107615
+file-id = 6868147
 project-id = 229046
 
 [[x-prismlauncher-dependencies]]
-addonId = '228702'
+addonId = '242818'
 type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
@@ -26,5 +26,5 @@ addonId = '258426'
 type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
-addonId = '242818'
+addonId = '228702'
 type = 'REQUIRED'
