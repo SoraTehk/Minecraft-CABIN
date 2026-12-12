@@ -1,0 +1,19 @@
+filename = 'ldlib-forge-1.20.1-1.0.35.jar'
+name = 'LDLib'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'LDLib 1.20.1-1.0.35-forge'
+
+[download]
+hash = '80d7046b25011d56d0fefa3acdd7afa8042a58c7'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6203898
+project-id = 626676

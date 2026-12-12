@@ -1,0 +1,30 @@
+filename = 'ProjectRed-1.20.1-4.20.1-beta+4-integration.jar'
+name = 'Project Red - Integration'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = 'ProjectRed-1.20.1-4.20.1-beta+4-integration.jar'
+
+[download]
+hash = 'ccfb284290046d1e97734fe189ad0d9e2a42780d'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6107616
+project-id = 229045
+
+[[x-prismlauncher-dependencies]]
+addonId = '242818'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '228702'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '258426'
+type = 'REQUIRED'

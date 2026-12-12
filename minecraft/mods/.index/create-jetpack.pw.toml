@@ -1,0 +1,26 @@
+filename = 'create_jetpack-forge-4.4.0.jar'
+name = 'Create Jetpack'
+side = ''
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Forge 4.4.0'
+
+[download]
+hash = '12ecb98078c45ff13e01fd8fa3c0767c2378fffd'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6274806
+project-id = 655608
+
+[[x-prismlauncher-dependencies]]
+addonId = '351264'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '328085'
+type = 'REQUIRED'

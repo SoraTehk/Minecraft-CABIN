@@ -1,0 +1,19 @@
+filename = 'ExtremeSoundMuffler-3.48-forge-1.20.1.jar'
+name = 'Extreme sound muffler - (Neo)Forge'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Extreme sound muffler 3.48 - Forge 1.20.1'
+
+[download]
+hash = '14987b083e123e885cc356aef156ddb4560bba1d'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 5498979
+project-id = 363363

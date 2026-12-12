@@ -1,0 +1,30 @@
+filename = 'emi_loot-0.7.5+1.20.1+fix1+forge.jar'
+name = 'EMI Loot'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'emi_loot-0.7.5+1.20.1+fix1+forge.jar'
+
+[download]
+hash = '4ffcd5c3626eeb95a0be8c65cda1e51328aad6bf'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6157014
+project-id = 681783
+
+[[x-prismlauncher-dependencies]]
+addonId = '1005914'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1091274'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '580555'
+type = 'REQUIRED'

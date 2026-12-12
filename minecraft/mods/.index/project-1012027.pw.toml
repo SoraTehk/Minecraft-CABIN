@@ -1,0 +1,30 @@
+filename = 'Trials-2.3.3.jar'
+name = 'project-1012027'
+side = ''
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Trials Chambers [Backport] V2.3.3'
+
+[download]
+hash = '606bf9c8cb50b6f8560f892af70387db037f2ca7'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6008720
+project-id = 1012027
+
+[[x-prismlauncher-dependencies]]
+addonId = '250498'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '847583'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '602059'
+type = 'OPTIONAL'

@@ -1,0 +1,31 @@
+# Caches & logs
+/logs/
+/crash-reports/
+/screenshots/
+/saves/
+/server-resource-packs/
+
+/.mixin.out/
+/modernfix/
+/.fabric/
+/fancymenu_data/
+
+# Caches & logs (server)
+/_server/logs/
+/_server/crash-reports/
+
+/_server/modernfix/
+
+# Local data
+/config/embeddium-fingerprint.json
+
+# What a player's games leave behind
+# Extreme Sound Muffler
+/ESM/
+# FTB Chunks
+/local/ftbchunks/data/
+# Server list's backup
+/servers.dat_old
+
+# Written by Prism at every launch
+/icon.png
