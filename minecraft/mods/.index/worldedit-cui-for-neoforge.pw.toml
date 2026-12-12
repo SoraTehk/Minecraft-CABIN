@@ -1,0 +1,19 @@
+filename = 'WorldEditCUI-NeoForge-1.20.1-01.jar'
+name = 'WorldEdit CUI for NeoForge'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'WorldEditCUI-NeoForge-1.20.1+01.jar'
+
+[download]
+hash = 'e0e4b4b0ae9c201497d61682106047a6ebaa75c9'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9739356
+project-id = 1821995
