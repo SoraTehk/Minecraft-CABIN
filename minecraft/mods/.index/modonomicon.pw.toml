@@ -1,20 +1,20 @@
-filename = 'modonomicon-1.20.1-forge-1.77.6.jar'
+filename = 'modonomicon-1.20.1-forge-1.79.3.jar'
 name = 'Modonomicon'
 side = ''
 x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
 x-prismlauncher-lock-update = true
 x-prismlauncher-mc-versions = [ '1.20', '1.20.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = 'modonomicon-1.20.1-forge-1.77.6.jar'
+x-prismlauncher-version-number = 'modonomicon-1.20.1-forge-1.79.3.jar'
 
 [download]
-hash = '6dc377631b94d7ea0996c22ecf2bde1ce5b55a7a'
+hash = 'bf2254dfd0d92345b7c7ed9082afb3e6b542ac2a'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 6181667
+file-id = 7446143
 project-id = 538392
 
 [[x-prismlauncher-dependencies]]

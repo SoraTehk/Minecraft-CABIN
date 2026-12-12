@@ -1,4 +1,5 @@
 {
+	consume_items: true
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	default_repeatable_quest: true
@@ -11,6 +12,7 @@
 	quest_links: [ ]
 	quests: [
 		{
+			can_repeat: false
 			description: [
 				"{cabin.quest.6AC1CED0D341150E.description1}"
 				""
@@ -34,7 +36,6 @@
 			icon: { Count: 2, id: "thermal:gold_coin" }
 			id: "3B548F2C060C2229"
 			rewards: [{
-				auto: "enabled"
 				id: "0A6DEF2E19943F9F"
 				item: "kubejs:trade_card_exchange_currencies"
 				type: "item"
@@ -56,7 +57,6 @@
 			icon: "minecraft:dirt"
 			id: "1A27F6CC5196D116"
 			rewards: [{
-				auto: "enabled"
 				id: "73B5632934CB5398"
 				item: "kubejs:trade_card_dirt"
 				type: "item"
@@ -80,7 +80,6 @@
 			icon: "minecraft:sand"
 			id: "4C0F811C1D2495CC"
 			rewards: [{
-				auto: "enabled"
 				id: "4D3AAC1C8DC9CEEF"
 				item: "kubejs:trade_card_sand"
 				type: "item"
@@ -104,7 +103,6 @@
 			icon: "minecraft:gravel"
 			id: "6AE7090EB52A51B3"
 			rewards: [{
-				auto: "enabled"
 				id: "092706A1932A2BC2"
 				item: "kubejs:trade_card_gravel"
 				type: "item"
@@ -128,7 +126,6 @@
 			icon: "minecraft:clay"
 			id: "0315668E30F2F6E5"
 			rewards: [{
-				auto: "enabled"
 				id: "5DC9D20E6BC4A51C"
 				item: "kubejs:trade_card_clay"
 				type: "item"
@@ -152,7 +149,6 @@
 			icon: "minecraft:ice"
 			id: "36B5C3ECFD38670E"
 			rewards: [{
-				auto: "enabled"
 				id: "5626AD1C3B237DBF"
 				item: "kubejs:trade_card_ice"
 				type: "item"
@@ -176,7 +172,6 @@
 			icon: "minecraft:blackstone"
 			id: "1509D36A982217C6"
 			rewards: [{
-				auto: "enabled"
 				id: "5A7B73A55C927126"
 				item: "kubejs:trade_card_blackstone"
 				type: "item"
@@ -200,7 +195,6 @@
 			icon: "tconstruct:grout"
 			id: "1BA3EF0818CA7F64"
 			rewards: [{
-				auto: "enabled"
 				id: "0D2D48CDD087D4FA"
 				item: "kubejs:trade_card_grout"
 				type: "item"
@@ -224,7 +218,6 @@
 			icon: "minecraft:cobblestone"
 			id: "0DEFAE2746209F1A"
 			rewards: [{
-				auto: "enabled"
 				id: "268F87140B2BE1A5"
 				item: "kubejs:trade_card_cobblestone"
 				type: "item"
@@ -248,7 +241,6 @@
 			icon: "minecraft:granite"
 			id: "2C10D18D55335B7E"
 			rewards: [{
-				auto: "enabled"
 				id: "2E3F385127229261"
 				item: "kubejs:trade_card_granite"
 				type: "item"
@@ -272,7 +264,6 @@
 			icon: "minecraft:diorite"
 			id: "5F0B4CBE299954C4"
 			rewards: [{
-				auto: "enabled"
 				id: "17357E149CEB22EB"
 				item: "kubejs:trade_card_diorite"
 				type: "item"
@@ -296,7 +287,6 @@
 			icon: "minecraft:andesite"
 			id: "262F369CE9CA7C87"
 			rewards: [{
-				auto: "enabled"
 				id: "57557C8A54D21B68"
 				item: "kubejs:trade_card_andesite"
 				type: "item"
@@ -320,7 +310,6 @@
 			icon: "create:limestone"
 			id: "47FB0491BAB19B90"
 			rewards: [{
-				auto: "enabled"
 				id: "798D923EE57A6442"
 				item: "kubejs:trade_card_limestone"
 				type: "item"
@@ -344,7 +333,6 @@
 			icon: "create:scoria"
 			id: "41709386017FD959"
 			rewards: [{
-				auto: "enabled"
 				id: "16054B2D679D6012"
 				item: "kubejs:trade_card_scoria"
 				type: "item"
@@ -368,7 +356,6 @@
 			icon: "minecraft:obsidian"
 			id: "5D4F2FFCBD0B0F8E"
 			rewards: [{
-				auto: "enabled"
 				id: "6EC8FA21CEFFBB20"
 				item: "kubejs:trade_card_obsidian"
 				type: "item"
@@ -392,7 +379,6 @@
 			icon: "biomesoplenty:dead_log"
 			id: "222EEB7DB1D98484"
 			rewards: [{
-				auto: "enabled"
 				id: "203B1118E5E16C63"
 				item: "kubejs:trade_card_dead_log"
 				type: "item"
@@ -416,7 +402,6 @@
 			icon: "minecraft:oak_log"
 			id: "5504C6597C74637B"
 			rewards: [{
-				auto: "enabled"
 				id: "41B4166C32732193"
 				item: "kubejs:trade_card_oak_log"
 				type: "item"
@@ -440,7 +425,6 @@
 			icon: "minecraft:birch_log"
 			id: "35F97137A46C1F3C"
 			rewards: [{
-				auto: "enabled"
 				id: "153D65A8A0BB38FA"
 				item: "kubejs:trade_card_birch_log"
 				type: "item"
@@ -464,7 +448,6 @@
 			icon: "minecraft:spruce_log"
 			id: "5923347D1827DA83"
 			rewards: [{
-				auto: "enabled"
 				id: "795C72A7059A47C2"
 				item: "kubejs:trade_card_spruce_log"
 				type: "item"
@@ -488,7 +471,6 @@
 			icon: "minecraft:jungle_log"
 			id: "7F7ACF3B774E9D0E"
 			rewards: [{
-				auto: "enabled"
 				id: "7A2F2E7AFBF5E2C0"
 				item: "kubejs:trade_card_jungle_log"
 				type: "item"
@@ -512,7 +494,6 @@
 			icon: "minecraft:acacia_log"
 			id: "6C6A43E08FBC8D53"
 			rewards: [{
-				auto: "enabled"
 				id: "32FB1ED239878B55"
 				item: "kubejs:trade_card_acacia_log"
 				type: "item"
@@ -536,7 +517,6 @@
 			icon: "minecraft:dark_oak_log"
 			id: "585788A4494AC124"
 			rewards: [{
-				auto: "enabled"
 				id: "1854BD659ABE0EC5"
 				item: "kubejs:trade_card_dark_oak_log"
 				type: "item"
@@ -560,7 +540,6 @@
 			icon: "minecraft:crimson_stem"
 			id: "24328C973480E4E8"
 			rewards: [{
-				auto: "enabled"
 				id: "4DDDA8FE8957E1B3"
 				item: "kubejs:trade_card_crimson_stem"
 				type: "item"
@@ -584,7 +563,6 @@
 			icon: "minecraft:warped_stem"
 			id: "725FFE8BD6E45F96"
 			rewards: [{
-				auto: "enabled"
 				id: "2EFE654C949DA5E2"
 				item: "kubejs:trade_card_warped_stem"
 				type: "item"
@@ -608,7 +586,6 @@
 			icon: "minecraft:iron_ingot"
 			id: "07081911727142C8"
 			rewards: [{
-				auto: "enabled"
 				id: "04EFE1B1037D4425"
 				item: "kubejs:trade_card_iron_ingot"
 				type: "item"
@@ -632,7 +609,6 @@
 			icon: "create:zinc_ingot"
 			id: "69B107895D3CA0B2"
 			rewards: [{
-				auto: "enabled"
 				id: "5D700D1565692EE1"
 				item: "kubejs:trade_card_zinc_ingot"
 				type: "item"
@@ -656,7 +632,6 @@
 			icon: "minecraft:copper_ingot"
 			id: "74F96A8D400FD059"
 			rewards: [{
-				auto: "enabled"
 				id: "5FDA4963F53EC5F5"
 				item: "kubejs:trade_card_copper_ingot"
 				type: "item"
@@ -680,7 +655,6 @@
 			icon: "thermal:nickel_ingot"
 			id: "6D8E4C9DCFFB2C90"
 			rewards: [{
-				auto: "enabled"
 				id: "645226D860AF3F5E"
 				item: "kubejs:trade_card_nickel_ingot"
 				type: "item"
@@ -704,7 +678,6 @@
 			icon: "thermal:lead_ingot"
 			id: "3FC1029AF9BB245E"
 			rewards: [{
-				auto: "enabled"
 				id: "5FB6D6D6595BFA31"
 				item: "kubejs:trade_card_lead_ingot"
 				type: "item"
@@ -728,7 +701,6 @@
 			icon: "minecraft:gold_ingot"
 			id: "417DD17A5C96CEE2"
 			rewards: [{
-				auto: "enabled"
 				id: "5DF7A47F2DF28050"
 				item: "kubejs:trade_card_gold_ingot"
 				type: "item"
@@ -752,7 +724,6 @@
 			icon: "create:andesite_alloy"
 			id: "7B5B7BB304E14C6D"
 			rewards: [{
-				auto: "enabled"
 				id: "086F1AC96402FBDE"
 				item: "kubejs:trade_card_andesite_alloy"
 				type: "item"
@@ -776,7 +747,6 @@
 			icon: "minecraft:amethyst_shard"
 			id: "01F3EDC327B63908"
 			rewards: [{
-				auto: "enabled"
 				id: "7FDA0A2FE7C3CC29"
 				item: "kubejs:trade_card_amethyst"
 				type: "item"
@@ -800,7 +770,6 @@
 			icon: "create:brass_ingot"
 			id: "040A0552921E1115"
 			rewards: [{
-				auto: "enabled"
 				id: "5BBBE855F52ED029"
 				item: "kubejs:trade_card_brass_ingot"
 				type: "item"
@@ -824,7 +793,6 @@
 			icon: "thermal:invar_ingot"
 			id: "2D022872F99F9907"
 			rewards: [{
-				auto: "enabled"
 				id: "302C6F91CA94F1E1"
 				item: "kubejs:trade_card_invar_ingot"
 				type: "item"
@@ -848,7 +816,6 @@
 			icon: "minecraft:coal"
 			id: "0DA48CA15E17157D"
 			rewards: [{
-				auto: "enabled"
 				id: "2EBABA88E1067F51"
 				item: "kubejs:trade_card_coal"
 				type: "item"
@@ -872,7 +839,6 @@
 			icon: "minecraft:flint"
 			id: "70FDB8C2F2C4A825"
 			rewards: [{
-				auto: "enabled"
 				id: "3E183FFAFED2D1D9"
 				item: "kubejs:trade_card_flint"
 				type: "item"
@@ -896,7 +862,6 @@
 			icon: "thermal:cinnabar"
 			id: "78ECB6EB48347D08"
 			rewards: [{
-				auto: "enabled"
 				id: "48E779E7241F8B64"
 				item: "kubejs:trade_card_cinnabar"
 				type: "item"
@@ -920,7 +885,6 @@
 			icon: "minecraft:redstone"
 			id: "21CC162C06BBFAE6"
 			rewards: [{
-				auto: "enabled"
 				id: "288A91044CFC9BEA"
 				item: "kubejs:trade_card_redstone_dust"
 				type: "item"
@@ -944,7 +908,6 @@
 			icon: "minecraft:diamond"
 			id: "00EBF8DED4E51A4F"
 			rewards: [{
-				auto: "enabled"
 				id: "703407B7CF1C8911"
 				item: "kubejs:trade_card_diamond"
 				type: "item"
@@ -968,7 +931,6 @@
 			icon: "minecraft:lapis_lazuli"
 			id: "258C779897D1AEF0"
 			rewards: [{
-				auto: "enabled"
 				id: "0351079CD0288700"
 				item: "kubejs:trade_card_lapis_lazuli"
 				type: "item"
@@ -992,7 +954,6 @@
 			icon: "minecraft:emerald"
 			id: "38CD5CE18FE09D23"
 			rewards: [{
-				auto: "enabled"
 				id: "14762B422E1D7D3B"
 				item: "kubejs:trade_card_emerald"
 				type: "item"
@@ -1016,7 +977,6 @@
 			icon: "thermal:sulfur"
 			id: "1C104893F5481A58"
 			rewards: [{
-				auto: "enabled"
 				id: "1F521871F7BF5D3B"
 				item: "kubejs:trade_card_sulfur"
 				type: "item"
@@ -1040,7 +1000,6 @@
 			icon: "thermal:apatite"
 			id: "7509D8FA29C6AB31"
 			rewards: [{
-				auto: "enabled"
 				id: "2FC89C2C89DA4253"
 				item: "kubejs:trade_card_apatite"
 				type: "item"
@@ -1064,7 +1023,6 @@
 			icon: "thermal:niter"
 			id: "3A4A3B749FBDBEF1"
 			rewards: [{
-				auto: "enabled"
 				id: "2064E44195ACEC5B"
 				item: "kubejs:trade_card_niter"
 				type: "item"
@@ -1088,7 +1046,6 @@
 			icon: "minecraft:quartz"
 			id: "1D6150F2480B976E"
 			rewards: [{
-				auto: "enabled"
 				id: "13C6D81EC3938304"
 				item: "kubejs:trade_card_nether_quartz"
 				type: "item"
@@ -1112,7 +1069,6 @@
 			icon: "ae2:certus_quartz_crystal"
 			id: "48F72CFAB336FE73"
 			rewards: [{
-				auto: "enabled"
 				id: "4DE00DE8BF5936C9"
 				item: "kubejs:trade_card_certus_quartz"
 				type: "item"
@@ -1136,7 +1092,6 @@
 			icon: "ae2:fluix_crystal"
 			id: "4A678C0BE97177DB"
 			rewards: [{
-				auto: "enabled"
 				id: "08DDDFEFD8A7C4D7"
 				item: "kubejs:trade_card_fluix_quartz"
 				type: "item"
@@ -1160,7 +1115,6 @@
 			icon: "thermal:cured_rubber"
 			id: "488A4B4A3295CF10"
 			rewards: [{
-				auto: "enabled"
 				id: "22DD9D3AF87567E2"
 				item: "kubejs:trade_card_cured_rubber"
 				type: "item"
@@ -1184,7 +1138,6 @@
 			icon: "minecraft:scaffolding"
 			id: "49634E835B948A4F"
 			rewards: [{
-				auto: "enabled"
 				id: "4E2898367E1E0619"
 				item: "kubejs:trade_card_scaffolding"
 				type: "item"
@@ -1208,7 +1161,6 @@
 			icon: "minecraft:white_wool"
 			id: "20CB646041616191"
 			rewards: [{
-				auto: "enabled"
 				id: "36A65ACB4695944E"
 				item: "kubejs:trade_card_wool"
 				type: "item"
@@ -1232,7 +1184,6 @@
 			icon: "minecraft:sponge"
 			id: "58E93229D6552D4B"
 			rewards: [{
-				auto: "enabled"
 				id: "53B0394912B56DD3"
 				item: "kubejs:trade_card_sponge"
 				type: "item"
@@ -1256,7 +1207,6 @@
 			icon: "minecraft:cobweb"
 			id: "3C45250D863E65CB"
 			rewards: [{
-				auto: "enabled"
 				id: "4CD2BDCF1A0AF73B"
 				item: "kubejs:trade_card_cobweb"
 				type: "item"
@@ -1280,7 +1230,6 @@
 			icon: "farmersdelight:rice_bag"
 			id: "7BDF86B9E3E607C5"
 			rewards: [{
-				auto: "enabled"
 				id: "3A5740C10BBF0430"
 				item: "kubejs:trade_card_rice"
 				type: "item"
@@ -1304,7 +1253,6 @@
 			icon: "farmersdelight:straw"
 			id: "59EBD3DADD002D3A"
 			rewards: [{
-				auto: "enabled"
 				id: "78B01F12E7EDFC53"
 				item: "kubejs:trade_card_straw"
 				type: "item"
@@ -1328,7 +1276,6 @@
 			icon: "biomesoplenty:glowshroom"
 			id: "7F4D9F958EBDEAF8"
 			rewards: [{
-				auto: "enabled"
 				id: "6056A6105CB0C763"
 				item: "kubejs:trade_card_glowshroom"
 				type: "item"
@@ -1352,7 +1299,6 @@
 			icon: "biomesoplenty:bramble"
 			id: "737E670DC8AD5E19"
 			rewards: [{
-				auto: "enabled"
 				id: "7B54EAB8073173F1"
 				item: "kubejs:trade_card_bramble"
 				type: "item"
@@ -1376,7 +1322,6 @@
 			icon: "biomesoplenty:barley"
 			id: "1EF5AB1D7882167F"
 			rewards: [{
-				auto: "enabled"
 				id: "3EE0DCF1E01DE583"
 				item: "kubejs:trade_card_barley"
 				type: "item"
@@ -1400,7 +1345,6 @@
 			icon: "biomesoplenty:watergrass"
 			id: "576E0B50F2015C9E"
 			rewards: [{
-				auto: "enabled"
 				id: "05836F075B2DD93C"
 				item: "kubejs:trade_card_watergrass"
 				type: "item"
@@ -1424,7 +1368,6 @@
 			icon: "biomesoplenty:reed"
 			id: "3CA6DD7C5516A330"
 			rewards: [{
-				auto: "enabled"
 				id: "5DF1491360FCF3FA"
 				item: "kubejs:trade_card_reed"
 				type: "item"
@@ -1448,7 +1391,6 @@
 			icon: "biomesoplenty:huge_clover_petal"
 			id: "6C6C1C2E7CA882BD"
 			rewards: [{
-				auto: "enabled"
 				id: "07C4BD06D929D08A"
 				item: "kubejs:trade_card_clover_petal"
 				type: "item"
@@ -1472,7 +1414,6 @@
 			icon: "biomesoplenty:spanish_moss"
 			id: "3E27961386364EDF"
 			rewards: [{
-				auto: "enabled"
 				id: "1D32702F20FE8AAB"
 				item: "kubejs:trade_card_spanish_moss"
 				type: "item"
@@ -1496,7 +1437,6 @@
 			icon: "biomesoplenty:willow_vine"
 			id: "286C553AD3E15266"
 			rewards: [{
-				auto: "enabled"
 				id: "0A9B1BF968F82301"
 				item: "kubejs:trade_card_willow_vine"
 				type: "item"
@@ -1520,7 +1460,6 @@
 			icon: "biomesoplenty:cattail"
 			id: "70B164A5F22452CA"
 			rewards: [{
-				auto: "enabled"
 				id: "1BD8FA059ED750C8"
 				item: "kubejs:trade_card_cattail"
 				type: "item"
@@ -1544,7 +1483,6 @@
 			icon: "minecraft:sugar_cane"
 			id: "5BB058D52AA40751"
 			rewards: [{
-				auto: "enabled"
 				id: "3D70673520E3563B"
 				item: "kubejs:trade_card_sugar_cane"
 				type: "item"
@@ -1568,7 +1506,6 @@
 			icon: "minecraft:kelp"
 			id: "4C068341DD17068B"
 			rewards: [{
-				auto: "enabled"
 				id: "51D175FD782BBBB1"
 				item: "kubejs:trade_card_kelp"
 				type: "item"
@@ -1592,7 +1529,6 @@
 			icon: "minecraft:bamboo"
 			id: "3A86EA1C2AD21C29"
 			rewards: [{
-				auto: "enabled"
 				id: "1C92DCE87F116947"
 				item: "kubejs:trade_card_bamboo"
 				type: "item"
@@ -1616,7 +1552,6 @@
 			icon: "minecraft:sweet_berries"
 			id: "33B5C951B4AE8322"
 			rewards: [{
-				auto: "enabled"
 				id: "68F58624A48FD804"
 				item: "kubejs:trade_card_sweet_berries"
 				type: "item"
@@ -1640,7 +1575,6 @@
 			icon: "minecraft:vine"
 			id: "57CD030DE2CD7715"
 			rewards: [{
-				auto: "enabled"
 				id: "10F61F3602889BF0"
 				item: "kubejs:trade_card_vines"
 				type: "item"
@@ -1664,7 +1598,6 @@
 			icon: "create:tree_fertilizer"
 			id: "0726837174BCED3D"
 			rewards: [{
-				auto: "enabled"
 				id: "24A86054AF92BE82"
 				item: "kubejs:trade_card_tree_fertilizer"
 				type: "item"
@@ -1688,7 +1621,6 @@
 			icon: "supplementaries:daub"
 			id: "091671443430B31B"
 			rewards: [{
-				auto: "enabled"
 				id: "16A5440919178342"
 				item: "kubejs:trade_card_daub"
 				type: "item"
@@ -1712,7 +1644,6 @@
 			icon: "tconstruct:clear_glass"
 			id: "7DFB9DD1A1BB63E4"
 			rewards: [{
-				auto: "enabled"
 				id: "2944EA4C610DACB4"
 				item: "kubejs:trade_card_clear_glass"
 				type: "item"
@@ -1736,7 +1667,6 @@
 			icon: "create:copper_shingles"
 			id: "1A2E4E06037E009A"
 			rewards: [{
-				auto: "enabled"
 				id: "26925EEB466FCEBD"
 				item: "kubejs:trade_card_copper_shingles"
 				type: "item"
@@ -1760,7 +1690,6 @@
 			icon: "architects_palette:algal_bricks"
 			id: "011F64B48766234B"
 			rewards: [{
-				auto: "enabled"
 				id: "72F40F26027377A2"
 				item: "kubejs:trade_card_algal_bricks"
 				type: "item"
@@ -1784,7 +1713,6 @@
 			icon: "architects_palette:olivestone_bricks"
 			id: "2C9012E65F43EC72"
 			rewards: [{
-				auto: "enabled"
 				id: "4F7BF38D3490B8C2"
 				item: "kubejs:trade_card_olivestone_bricks"
 				type: "item"
@@ -1808,7 +1736,6 @@
 			icon: "architects_palette:sunmetal_block"
 			id: "4202EDD798183934"
 			rewards: [{
-				auto: "enabled"
 				id: "32A8DF7DE9B0A29A"
 				item: "kubejs:trade_card_sunmetal"
 				type: "item"
@@ -1832,7 +1759,6 @@
 			icon: "architects_palette:plating_block"
 			id: "3D7AD3AF3857F7D9"
 			rewards: [{
-				auto: "enabled"
 				id: "72E68D6D7A7E8F25"
 				item: "kubejs:trade_card_plating_block"
 				type: "item"
@@ -1856,7 +1782,6 @@
 			icon: "architects_palette:twisted_planks"
 			id: "1D4B76A3C724C40D"
 			rewards: [{
-				auto: "enabled"
 				id: "22523CAC4C6C6970"
 				item: "kubejs:trade_card_twisted_planks"
 				type: "item"
@@ -1880,7 +1805,6 @@
 			icon: "architects_palette:osseous_bricks"
 			id: "01428232944D8BE9"
 			rewards: [{
-				auto: "enabled"
 				id: "1E7F2B3B05EA97E2"
 				item: "kubejs:trade_card_osseous_bricks"
 				type: "item"
@@ -1904,7 +1828,6 @@
 			icon: "tconstruct:seared_stone"
 			id: "3A7A2C8D56500426"
 			rewards: [{
-				auto: "enabled"
 				id: "50F49365A310C7AF"
 				item: "kubejs:trade_card_seared_stone"
 				type: "item"
@@ -1928,7 +1851,6 @@
 			icon: "tconstruct:scorched_stone"
 			id: "70EBB5E32545ACEC"
 			rewards: [{
-				auto: "enabled"
 				id: "2212B9D7C3CE5596"
 				item: "kubejs:trade_card_scorched_stone"
 				type: "item"
@@ -1952,7 +1874,6 @@
 			icon: "minecraft:lantern"
 			id: "10D5B3EF6A77B918"
 			rewards: [{
-				auto: "enabled"
 				id: "2D46F83411D1BE3E"
 				item: "kubejs:trade_card_lantern"
 				type: "item"
@@ -1976,7 +1897,6 @@
 			icon: "minecraft:soul_lantern"
 			id: "6BC9B96B2C6684DC"
 			rewards: [{
-				auto: "enabled"
 				id: "7902C2C3CA649D96"
 				item: "kubejs:trade_card_soul_lantern"
 				type: "item"
@@ -1995,14 +1915,12 @@
 			y: 19.5d
 		}
 		{
-			can_repeat: true
 			disable_toast: true
-			icon: "createdeco:brass_sheet_metal"
+			icon: "quark:myalite"
 			id: "44CDD45033A93614"
 			rewards: [{
-				auto: "enabled"
 				id: "45FEF3A32F7766AD"
-				item: "kubejs:trade_card_brass_sheet_metal"
+				item: "kubejs:trade_card_myalite"
 				type: "item"
 			}]
 			shape: "hexagon"
@@ -2021,12 +1939,11 @@
 		{
 			can_repeat: true
 			disable_toast: true
-			icon: "createdeco:industrial_iron_sheet_metal"
+			icon: "quark:jasper"
 			id: "7B7A161B4BAB89AD"
 			rewards: [{
-				auto: "enabled"
 				id: "2E705AE0E825C6B5"
-				item: "kubejs:trade_card_industrial_iron_sheet_metal"
+				item: "kubejs:trade_card_jasper"
 				type: "item"
 			}]
 			shape: "hexagon"
@@ -2048,7 +1965,6 @@
 			icon: "minecraft:slime_ball"
 			id: "522D9970B8C43046"
 			rewards: [{
-				auto: "enabled"
 				id: "576ECF50EAF96452"
 				item: "kubejs:trade_card_slime_ball"
 				type: "item"
@@ -2072,7 +1988,6 @@
 			icon: "minecraft:string"
 			id: "11B239EF3DAE4463"
 			rewards: [{
-				auto: "enabled"
 				id: "7B223CF62CA3E5E3"
 				item: "kubejs:trade_card_string"
 				type: "item"
@@ -2096,7 +2011,6 @@
 			icon: "minecraft:feather"
 			id: "339BC75AD23B70D7"
 			rewards: [{
-				auto: "enabled"
 				id: "1522E7E6CC270122"
 				item: "kubejs:trade_card_feather"
 				type: "item"
@@ -2120,7 +2034,6 @@
 			icon: "minecraft:gunpowder"
 			id: "52CCFCE2733F76BC"
 			rewards: [{
-				auto: "enabled"
 				id: "2A5CE406A8184B62"
 				item: "kubejs:trade_card_gunpowder"
 				type: "item"
@@ -2144,7 +2057,6 @@
 			icon: "minecraft:leather"
 			id: "42F951B44FB2BFE3"
 			rewards: [{
-				auto: "enabled"
 				id: "74F3E9B2AFC611AE"
 				item: "kubejs:trade_card_leather"
 				type: "item"
@@ -2168,7 +2080,6 @@
 			icon: "minecraft:ink_sac"
 			id: "108550230A95C7D4"
 			rewards: [{
-				auto: "enabled"
 				id: "505F6AE0E7831D5A"
 				item: "kubejs:trade_card_ink_sac"
 				type: "item"
@@ -2192,7 +2103,6 @@
 			icon: "minecraft:experience_bottle"
 			id: "1BF763E3FD8C2245"
 			rewards: [{
-				auto: "enabled"
 				id: "4C973FACE23E9458"
 				item: "kubejs:trade_card_experience"
 				type: "item"
@@ -2216,7 +2126,6 @@
 			icon: "minecraft:shulker_shell"
 			id: "1F05704C3B1FA528"
 			rewards: [{
-				auto: "enabled"
 				id: "303058DFD6FFB21A"
 				item: "kubejs:trade_card_shulker_shell"
 				type: "item"
@@ -2240,7 +2149,6 @@
 			icon: "minecraft:spider_eye"
 			id: "0C6B2EEE280F7667"
 			rewards: [{
-				auto: "enabled"
 				id: "27371A9101CF9D19"
 				item: "kubejs:trade_card_spider_eye"
 				type: "item"
@@ -2264,7 +2172,6 @@
 			icon: "minecraft:ender_pearl"
 			id: "46F150CC9BE2D856"
 			rewards: [{
-				auto: "enabled"
 				id: "1F0E6C70D37E2509"
 				item: "kubejs:trade_card_ender_pearl"
 				type: "item"
@@ -2288,7 +2195,6 @@
 			icon: "minecraft:rotten_flesh"
 			id: "76287BDB2E9B7BC8"
 			rewards: [{
-				auto: "enabled"
 				id: "7C5CB53B93CA20F6"
 				item: "kubejs:trade_card_rotten_flesh"
 				type: "item"
@@ -2312,7 +2218,6 @@
 			icon: "minecraft:blaze_rod"
 			id: "685DD2A4DFF56193"
 			rewards: [{
-				auto: "enabled"
 				id: "17E28B4A42E7977B"
 				item: "kubejs:trade_card_blaze_rod"
 				type: "item"
@@ -2336,7 +2241,6 @@
 			icon: "minecraft:bone"
 			id: "433E103CD81712C1"
 			rewards: [{
-				auto: "enabled"
 				id: "3AE918FEFE0A3CB9"
 				item: "kubejs:trade_card_bone"
 				type: "item"
@@ -2360,7 +2264,6 @@
 			icon: "minecraft:prismarine_shard"
 			id: "29696B4965010CED"
 			rewards: [{
-				auto: "enabled"
 				id: "2D8C5A5E22AB7A9A"
 				item: "kubejs:trade_card_prismarine_shard"
 				type: "item"
@@ -2384,7 +2287,6 @@
 			icon: "minecraft:prismarine_crystals"
 			id: "7C7B81ABFC586379"
 			rewards: [{
-				auto: "enabled"
 				id: "77F93921DB94E45A"
 				item: "kubejs:trade_card_prismarine_crystals"
 				type: "item"
@@ -2408,7 +2310,6 @@
 			icon: "reliquary:witch_hat"
 			id: "4864E6BA6AE2B49B"
 			rewards: [{
-				auto: "enabled"
 				id: "3BFE36CE8DEED04B"
 				item: "kubejs:trade_card_witch_hat"
 				type: "item"
@@ -2432,7 +2333,6 @@
 			icon: "reliquary:zombie_heart"
 			id: "2714FE0125D3E953"
 			rewards: [{
-				auto: "enabled"
 				id: "2683AEBC65309590"
 				item: "kubejs:trade_card_zombie_heart"
 				type: "item"
@@ -2456,7 +2356,6 @@
 			icon: "reliquary:squid_beak"
 			id: "395978A711E14931"
 			rewards: [{
-				auto: "enabled"
 				id: "08D7DF6BC677E813"
 				item: "kubejs:trade_card_squid_beak"
 				type: "item"
@@ -2480,7 +2379,6 @@
 			icon: "reliquary:rib_bone"
 			id: "23F9DB562ED7C2F6"
 			rewards: [{
-				auto: "enabled"
 				id: "5B6DB6D9D5226D0E"
 				item: "kubejs:trade_card_rib_bone"
 				type: "item"
@@ -2504,7 +2402,6 @@
 			icon: "reliquary:catalyzing_gland"
 			id: "4764EAB921EE1F19"
 			rewards: [{
-				auto: "enabled"
 				id: "3045E27533693F14"
 				item: "kubejs:trade_card_catalyzing_gland"
 				type: "item"
@@ -2528,7 +2425,6 @@
 			icon: "reliquary:chelicerae"
 			id: "2E10D7FE1BC4FDBB"
 			rewards: [{
-				auto: "enabled"
 				id: "4F8FF287C3AC4EB4"
 				item: "kubejs:trade_card_chelicerae"
 				type: "item"
@@ -2552,7 +2448,6 @@
 			icon: "reliquary:slime_pearl"
 			id: "67B45D6767F8BFD9"
 			rewards: [{
-				auto: "enabled"
 				id: "3DD074848EA13D6A"
 				item: "kubejs:trade_card_slime_pearl"
 				type: "item"
@@ -2576,7 +2471,6 @@
 			icon: "reliquary:bat_wing"
 			id: "5491C5600D7F039A"
 			rewards: [{
-				auto: "enabled"
 				id: "1F9F748792E58E29"
 				item: "kubejs:trade_card_bat_wing"
 				type: "item"
@@ -2600,7 +2494,6 @@
 			icon: "reliquary:withered_rib"
 			id: "4BD2016AFC2A2035"
 			rewards: [{
-				auto: "enabled"
 				id: "1DF2FEEF65D1FE87"
 				item: "kubejs:trade_card_withered_rib"
 				type: "item"
@@ -2624,7 +2517,6 @@
 			icon: "reliquary:molten_core"
 			id: "59474208A27099BF"
 			rewards: [{
-				auto: "enabled"
 				id: "716125125B3BC02C"
 				item: "kubejs:trade_card_molten_core"
 				type: "item"
@@ -2648,7 +2540,6 @@
 			icon: "reliquary:eye_of_the_storm"
 			id: "6FF65841E3EA0FCD"
 			rewards: [{
-				auto: "enabled"
 				id: "70F1845989BF7E3D"
 				item: "kubejs:trade_card_eye_of_the_storm"
 				type: "item"
@@ -2672,7 +2563,6 @@
 			icon: "reliquary:frozen_core"
 			id: "0CF82AABD5E05A0D"
 			rewards: [{
-				auto: "enabled"
 				id: "4AA8F100108F0558"
 				item: "kubejs:trade_card_frozen_core"
 				type: "item"
@@ -2696,7 +2586,6 @@
 			icon: "reliquary:nebulous_heart"
 			id: "73EEAE66CC2014E9"
 			rewards: [{
-				auto: "enabled"
 				id: "327EA87B6F1EB3B3"
 				item: "kubejs:trade_card_nebulous_heart"
 				type: "item"
@@ -2720,7 +2609,6 @@
 			icon: "reliquary:guardian_spike"
 			id: "662583DB97721FE8"
 			rewards: [{
-				auto: "enabled"
 				id: "138ED529F3D10981"
 				item: "kubejs:trade_card_guardian_spike"
 				type: "item"
@@ -2744,7 +2632,6 @@
 			icon: "trials:breeze_rod"
 			id: "210A3F8C44AAD89A"
 			rewards: [{
-				auto: "enabled"
 				id: "00ECC786C2F2BD74"
 				item: "kubejs:trade_card_breeze_rod"
 				type: "item"
@@ -2768,7 +2655,6 @@
 			icon: "create:blaze_cake"
 			id: "3CEC6538990D89C3"
 			rewards: [{
-				auto: "enabled"
 				id: "2523CFB9FE014C2B"
 				item: "kubejs:trade_card_blaze_cake"
 				type: "item"
@@ -2797,13 +2683,11 @@
 			id: "4DFE4FD3B504AF4B"
 			rewards: [
 				{
-					auto: "enabled"
 					id: "26C6A3ACA1B59772"
 					item: "thermal:machine_press"
 					type: "item"
 				}
 				{
-					auto: "no_toast"
 					id: "271E7F49C6719B0B"
 					item: "thermal:dynamo_stirling"
 					type: "item"
@@ -2823,12 +2707,11 @@
 			y: 12.25d
 		}
 		{
-			icon: "createdeco:iron_sheet_metal"
+			icon: "quark:shale"
 			id: "136DA2C41AD2EE31"
 			rewards: [{
-				auto: "enabled"
 				id: "1B9ABC1FB22D5A5F"
-				item: "kubejs:trade_card_iron_sheet_metal"
+				item: "kubejs:trade_card_shale"
 				type: "item"
 			}]
 			shape: "hexagon"
@@ -2849,7 +2732,6 @@
 			icon: "minecraft:glow_berries"
 			id: "3CD739455666E2A8"
 			rewards: [{
-				auto: "enabled"
 				id: "392B8B372A0EFB42"
 				item: "kubejs:trade_card_glow_berries"
 				type: "item"
@@ -2872,7 +2754,6 @@
 			id: "1D4AA0F29FA698F2"
 			rewards: [
 				{
-					auto: "enabled"
 					id: "24F734399AE4D396"
 					item: "kubejs:trade_card_glow_lichen"
 					type: "item"
@@ -2902,7 +2783,6 @@
 			icon: "minecraft:moss_block"
 			id: "5D6C7D1C371A4D6E"
 			rewards: [{
-				auto: "enabled"
 				id: "027915A405B20646"
 				item: "kubejs:trade_card_moss_block"
 				type: "item"
@@ -2924,7 +2804,6 @@
 			icon: "biomesoplenty:glowing_moss_block"
 			id: "2E692532C4C69001"
 			rewards: [{
-				auto: "enabled"
 				id: "3734299704FB3F86"
 				item: "kubejs:trade_card_glowing_moss_block"
 				type: "item"
@@ -2946,7 +2825,6 @@
 			icon: "minecraft:glow_ink_sac"
 			id: "12D18A30803D57D6"
 			rewards: [{
-				auto: "enabled"
 				id: "17462E7C5F835004"
 				item: "kubejs:trade_card_glow_ink_sac"
 				type: "item"
@@ -2970,7 +2848,6 @@
 			icon: "minecraft:cobbled_deepslate"
 			id: "7722ADDCAD9987BD"
 			rewards: [{
-				auto: "enabled"
 				id: "4BC62D1FB35515D6"
 				item: "kubejs:trade_card_cobbled_deepslate"
 				type: "item"
@@ -2995,7 +2872,6 @@
 			id: "6E3216E644289961"
 			rewards: [
 				{
-					auto: "enabled"
 					id: "28C9BA04E5E7E281"
 					item: "kubejs:trade_card_honeycomb_block"
 					type: "item"
@@ -3025,7 +2901,6 @@
 			icon: "thermal:bitumen"
 			id: "53A0ED15395EE1C9"
 			rewards: [{
-				auto: "enabled"
 				id: "7B2ED7C22E8D675B"
 				item: "kubejs:trade_card_bitumen"
 				type: "item"
@@ -3049,7 +2924,6 @@
 			icon: "minecraft:cherry_log"
 			id: "52C7EF47A0423CAB"
 			rewards: [{
-				auto: "enabled"
 				id: "0F61EDD703FCC266"
 				item: "kubejs:trade_card_cherry_log"
 				type: "item"
@@ -3071,7 +2945,6 @@
 			icon: "minecraft:sculk"
 			id: "25D02F1FB231C466"
 			rewards: [{
-				auto: "enabled"
 				id: "3C7C6226724A6520"
 				item: "kubejs:trade_card_sculk"
 				type: "item"
@@ -3093,7 +2966,6 @@
 			icon: "minecraft:pink_petals"
 			id: "3C79A7679BA1AA3C"
 			rewards: [{
-				auto: "enabled"
 				id: "3A35385CDE57FC2D"
 				item: "kubejs:trade_card_pink_petals"
 				type: "item"
@@ -3115,7 +2987,6 @@
 			icon: "minecraft:big_dripleaf"
 			id: "5F32791B5284E321"
 			rewards: [{
-				auto: "enabled"
 				id: "068A1A1CEB5E7F76"
 				item: "kubejs:trade_card_big_dripleaf"
 				type: "item"

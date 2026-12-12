@@ -1,33 +1,33 @@
-filename = 'amendments-1.20-1.2.19.jar'
+filename = 'amendments-1.20-2.2.5.jar'
 name = 'Amendments'
 side = ''
 x-prismlauncher-loaders = [ 'forge' ]
 x-prismlauncher-lock-update = true
 x-prismlauncher-mc-versions = [ '1.20.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = 'amendments-1.20-1.2.19.jar'
+x-prismlauncher-version-number = 'amendments-1.20-2.2.5.jar'
 
 [download]
-hash = '495a3a96b1e3c66485ff0b41f71516a8e37d80bf'
+hash = '5d5a1d7d2d2dd37c578fdea2495757baaa624092'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 6259599
+file-id = 7470401
 project-id = 896746
+
+[[x-prismlauncher-dependencies]]
+addonId = '412082'
+type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
 addonId = '404578'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
-addonId = '627824'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = '412082'
-type = 'OPTIONAL'
+addonId = '499980'
+type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
 addonId = '398521'
@@ -46,5 +46,5 @@ addonId = '382216'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
-addonId = '499980'
-type = 'REQUIRED'
+addonId = '627824'
+type = 'OPTIONAL'

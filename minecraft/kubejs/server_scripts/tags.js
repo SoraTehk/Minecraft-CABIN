@@ -8,7 +8,7 @@ ServerEvents.tags("item", event => {
     event.remove("forge:storage_blocks/copper", "minecraft:cut_copper");
 
     colours.forEach(element => {
-        event.get(F("glazed_terracotta")).add(MC(`${element}_glazed_terracotta`))
+        event.get("forge:glazed_terracotta").add(`minecraft:${element}_glazed_terracotta`)
     });
 
     global.trades.forEach(element => {
@@ -23,32 +23,32 @@ ServerEvents.tags("item", event => {
         event.get("forge:tools/axes").add(axe)
     });
 
-    event.get("forge:vines").add(MC("vine"))
+    event.get("forge:vines").add("minecraft:vine")
 
     // These items aren't obtainable at the moment.
     // This tag lets these items be melted into iron using the smeltery
 
     // This tag lets these items be turned into circuit scraps and be melted into invar
     event.get("kubejs:circuit_press")
-        .add(AE2("name_press"))
-        .add(AE2("silicon_press"))
-        .add(AE2("logic_processor_press"))
-        .add(AE2("engineering_processor_press"))
-        .add(AE2("calculation_processor_press"))
+        .add("ae2:name_press")
+        .add("ae2:silicon_press")
+        .add("ae2:logic_processor_press")
+        .add("ae2:engineering_processor_press")
+        .add("ae2:calculation_processor_press")
 
     event.get("forbidden_arcanus:modifier/eternal_incompatible")
         .add(/exchangers:.*/)
         .add(/reliquary:.*/)
         .add(/waterstrainer:.*/)
-        .add(OC("#miners/ores"))
-        .add(PR_C("draw_plate"))
-        .add(PR_C("multimeter"))
+        .add("#occultism:miners/ores")
+        .add("projectred_core:draw_plate")
+        .add("projectred_core:multimeter")
 
     // crafting tools for the chapters
     event.get("kubejs:saws").add("cb_microblock:stone_saw").add("cb_microblock:iron_saw").add("cb_microblock:diamond_saw")
-    event.get("kubejs:screwdrivers").add(PR_C("screwdriver"))
-    event.get("kubejs:chromatic_resonators").add(KJ("chromatic_resonator"))
-    event.get("kubejs:flash_drives").add(KJ("flash_drive"))
+    event.get("kubejs:screwdrivers").add("projectred_core:screwdriver")
+    event.get("kubejs:chromatic_resonators").add("kubejs:chromatic_resonator")
+    event.get("kubejs:flash_drives").add("kubejs:flash_drive")
 
     event.get("kubejs:machines").add("kubejs:andesite_machine").add("kubejs:copper_machine").add("kubejs:gold_machine").add("kubejs:brass_machine").add("kubejs:zinc_machine").add("kubejs:lead_machine").add("thermal:machine_frame").add("kubejs:enderium_machine").add("ae2:controller")
 
@@ -58,142 +58,147 @@ ServerEvents.tags("item", event => {
 
     event.add("kubejs:strainer/sands", "minecraft:sand")
 
+    event.get("kubejs:cake_slices")
+        .add("farmersdelight:cake_slice")
+
+    event.remove("tconstruct:anvil_metal", "thermal:bronze_block")
+
     // Create Deco laser lamps
     let decoLampColours = ["yellow", "red", "green", "blue"]
     let decoLampMaterials = ["andesite", "brass", "iron", "copper", "industrial_iron", "zinc"]
     for (let i = 0;i < decoLampColours.length;++i) {
         for (let j = 0;j < decoLampMaterials.length;++j) {
             let lamp = `createdeco:${decoLampColours[i]}_${decoLampMaterials[j]}_lamp`
-            event.add("kubejs:alchemical_laser_lamp", lamp)
-            event.add(`kubejs:alchemical_laser_lamp/${decoLampColours[i]}`, lamp)
+            event.add("kubejs:alchemical_laser_lamps", lamp)
+            event.add(`kubejs:alchemical_laser_lamps/${decoLampColours[i]}`, lamp)
         }
     }
 
     // Ad Astra laser lamps
     for (let i = 0;i < colours.length;++i) {
         let lamp = `ad_astra:${colours[i]}_industrial_lamp`;
-        event.add("kubejs:alchemical_laser_lamp", lamp)
-        event.add(`kubejs:alchemical_laser_lamp/${colours[i]}`, lamp)
+        event.add("kubejs:alchemical_laser_lamps", lamp)
+        event.add(`kubejs:alchemical_laser_lamps/${colours[i]}`, lamp)
         lamp = `ad_astra:small_${colours[i]}_industrial_lamp`;
-        event.add("kubejs:alchemical_laser_lamp", lamp)
-        event.add(`kubejs:alchemical_laser_lamp/${colours[i]}`, lamp)
+        event.add("kubejs:alchemical_laser_lamps", lamp)
+        event.add(`kubejs:alchemical_laser_lamps/${colours[i]}`, lamp)
     }
 
     // This tag prevents items from being consumed in press (market) recipes
     event.get("thermal:crafting/dies").add("#kubejs:transaction_cards")
     event.get("thermal:crafting/dies").add("kubejs:missingno")
 
-    event.get("thermal:crafting/casts").add(KJ("three_cast")).add(KJ("eight_cast")).add(KJ("plus_cast")).add(KJ("minus_cast")).add(KJ("multiply_cast")).add(KJ("divide_cast")).add(KJ("#circuit_press"))
+    event.get("thermal:crafting/casts").add("kubejs:three_cast").add("kubejs:eight_cast").add("kubejs:plus_cast").add("kubejs:minus_cast").add("kubejs:multiply_cast").add("kubejs:divide_cast").add("#kubejs:circuit_press")
 
     event.get("create:upright_on_belt")
-        .add(AE2("red_paint_ball"))
-        .add(AE2("yellow_paint_ball"))
-        .add(AE2("green_paint_ball"))
-        .add(AE2("blue_paint_ball"))
-        .add(AE2("magenta_paint_ball"))
-        .add(AE2("black_paint_ball"))
+        .add("ae2:red_paint_ball")
+        .add("ae2:yellow_paint_ball")
+        .add("ae2:green_paint_ball")
+        .add("ae2:blue_paint_ball")
+        .add("ae2:magenta_paint_ball")
+        .add("ae2:black_paint_ball")
 
     // Items in the treasure tags are given as loot from treasure pots
     event.get("kubejs:treasure1")
-        .add(MC("cobweb"))
-        .add(MC("dandelion"))
-        .add(MC("poppy"))
-        .add(MC("jungle_sapling"))
-        .add(MC("brown_mushroom"))
-        .add(MC("red_mushroom"))
-        .add(MC("bamboo"))
-        .add(MC("ladder"))
-        .add(MC("chain"))
-        .add(MC("flower_pot"))
-        .add(MC("painting"))
-        .add(MC("iron_nugget"))
-        .add(MC("gold_nugget"))
-        .add(CR("copper_nugget"))
-        .add(CR("zinc_nugget"))
-        .add(MC("charcoal"))
-        .add(MC("rotten_flesh"))
-        .add(MC("pumpkin_seeds"))
-        .add(MC("melon_seeds"))
-        .add(MC("bone_meal"))
-        .add(MC("paper"))
-        .add(FD("raw_pasta"))
-        .add(AP("algal_blend"))
-        .add(FD("tree_bark"))
-        .add(CR("cogwheel"))
-        .add(KJ("sky_slimy_fern_leaf"))
-        .add(KJ("earth_slimy_fern_leaf"))
-        .add(KJ("ender_slimy_fern_leaf"))
-        .add(TE("rubber"))
-        .add(TE("phytogro"))
-        .add(CR("andesite_alloy"))
-        .add(MC("poisonous_potato"))
+        .add("minecraft:cobweb")
+        .add("minecraft:dandelion")
+        .add("minecraft:poppy")
+        .add("minecraft:jungle_sapling")
+        .add("minecraft:brown_mushroom")
+        .add("minecraft:red_mushroom")
+        .add("minecraft:bamboo")
+        .add("minecraft:ladder")
+        .add("minecraft:chain")
+        .add("minecraft:flower_pot")
+        .add("minecraft:painting")
+        .add("minecraft:iron_nugget")
+        .add("minecraft:gold_nugget")
+        .add("create:copper_nugget")
+        .add("create:zinc_nugget")
+        .add("minecraft:charcoal")
+        .add("minecraft:rotten_flesh")
+        .add("minecraft:pumpkin_seeds")
+        .add("minecraft:melon_seeds")
+        .add("minecraft:bone_meal")
+        .add("minecraft:paper")
+        .add("farmersdelight:raw_pasta")
+        .add("architects_palette:algal_blend")
+        .add("farmersdelight:tree_bark")
+        .add("create:cogwheel")
+        .add("kubejs:sky_slimy_fern_leaf")
+        .add("kubejs:earth_slimy_fern_leaf")
+        .add("kubejs:ender_slimy_fern_leaf")
+        .add("thermal:rubber")
+        .add("thermal:phytogro")
+        .add("create:andesite_alloy")
+        .add("minecraft:poisonous_potato")
 
     event.get("kubejs:treasure2")
-        .add(MC("lantern"))
-        .add(MC("redstone"))
-        .add(MC("bow"))
-        .add(FD("rice"))
-        .add(SP("copper_lantern"))
-        .add(SP("brass_lantern"))
-        .add(SP("sconce"))
-        .add(SP("rope_arrow"))
-        .add(SP("slingshot"))
-        .add(SP("flax_seeds"))
-        .add(SP("bomb"))
-        .add(FD("sweet_berry_cookie"))
-        .add(FD("cabbage_seeds"))
-        .add(FD("tomato_seeds"))
-        .add(MC("scute"))
-        .add(MC("iron_ingot"))
-        .add(MC("copper_ingot"))
-        .add(CR("zinc_ingot"))
-        .add(TE("rosin"))
-        .add(MC("spider_eye"))
-        .add(MC("nether_brick"))
-        .add(MC("beetroot_seeds"))
-        .add(MC("book"))
-        .add(MC("name_tag"))
-        .add(FD("rope"))
-        .add(CR("cinder_flour"))
-        .add(TC("seared_brick"))
-        .add(FD("canvas"))
-        .add(TE("cinnabar"))
-        .add(TE("sulfur"))
-        .add(TE("niter"))
-        .add(TE("apatite"))
-        .add(MC("compass"))
-        .add(MC("experience_bottle"))
-        .add(MC("golden_carrot"))
+        .add("minecraft:lantern")
+        .add("minecraft:redstone")
+        .add("minecraft:bow")
+        .add("farmersdelight:rice")
+        .add("supplementaries:copper_lantern")
+        .add("supplementaries:brass_lantern")
+        .add("supplementaries:sconce")
+        .add("supplementaries:rope_arrow")
+        .add("supplementaries:slingshot")
+        .add("supplementaries:flax_seeds")
+        .add("supplementaries:bomb")
+        .add("farmersdelight:sweet_berry_cookie")
+        .add("farmersdelight:cabbage_seeds")
+        .add("farmersdelight:tomato_seeds")
+        .add("minecraft:scute")
+        .add("minecraft:iron_ingot")
+        .add("minecraft:copper_ingot")
+        .add("create:zinc_ingot")
+        .add("thermal:rosin")
+        .add("minecraft:spider_eye")
+        .add("minecraft:nether_brick")
+        .add("minecraft:beetroot_seeds")
+        .add("minecraft:book")
+        .add("minecraft:name_tag")
+        .add("farmersdelight:rope")
+        .add("create:cinder_flour")
+        .add("tconstruct:seared_brick")
+        .add("farmersdelight:canvas")
+        .add("thermal:cinnabar")
+        .add("thermal:sulfur")
+        .add("thermal:niter")
+        .add("thermal:apatite")
+        .add("minecraft:compass")
+        .add("minecraft:experience_bottle")
+        .add("minecraft:golden_carrot")
     // .add('antiqueatlas:empty_antique_atlas')
 
     // Treasure3 is only given from quartz pots
     event.get("kubejs:treasure3")
-        .add(MC("skeleton_skull"))
-        .add(MC("clock"))
-        .add(MC("diamond"))
-        .add(MC("lapis_lazuli"))
-        .add(MC("zombie_head"))
-        .add(CR("rose_quartz"))
-        .add(CR("brass_hand"))
-        .add(MC("saddle"))
-        .add(AE2("certus_quartz_crystal"))
-        .add(AE2("fluix_crystal"))
-        .add(TE("ice_charge"))
-        .add(TE("lightning_charge"))
-        .add(TE("earth_charge"))
-        .add(PR_C("red_ingot"))
-        .add(TE("ruby"))
-        .add(TE("sapphire"))
-        .add(CR("peculiar_bell"))
-        .add(MC("spectral_arrow"))
-        .add(MC("gold_ingot"))
-        .add(MC("magma_cream"))
-        .add(MC("ghast_tear"))
-        .add(MC("quartz"))
-        .add(MC("prismarine_shard"))
-        .add(MC("prismarine_crystals"))
-        .add(MC("chorus_fruit"))
-        .add(MC("blaze_powder"))
+        .add("minecraft:skeleton_skull")
+        .add("minecraft:clock")
+        .add("minecraft:diamond")
+        .add("minecraft:lapis_lazuli")
+        .add("minecraft:zombie_head")
+        .add("create:rose_quartz")
+        .add("create:brass_hand")
+        .add("minecraft:saddle")
+        .add("ae2:certus_quartz_crystal")
+        .add("ae2:fluix_crystal")
+        .add("thermal:ice_charge")
+        .add("thermal:lightning_charge")
+        .add("thermal:earth_charge")
+        .add("projectred_core:red_ingot")
+        .add("thermal:ruby")
+        .add("thermal:sapphire")
+        .add("create:peculiar_bell")
+        .add("minecraft:spectral_arrow")
+        .add("minecraft:gold_ingot")
+        .add("minecraft:magma_cream")
+        .add("minecraft:ghast_tear")
+        .add("minecraft:quartz")
+        .add("minecraft:prismarine_shard")
+        .add("minecraft:prismarine_crystals")
+        .add("minecraft:chorus_fruit")
+        .add("minecraft:blaze_powder")
 
     event.get("kubejs:ore_processing/metal/dusts")
         .add("#forge:dusts/copper")
@@ -204,7 +209,7 @@ ServerEvents.tags("item", event => {
         .add("#forge:dusts/nickel")
 
     // This tag auto adds the beacon_payment_items tag which we don't want
-    event.remove(CR("create_ingots"), CR("andesite_alloy"))
+    event.remove("create:create_ingots", "create:andesite_alloy")
 })
 
 ServerEvents.tags("block", event => {
@@ -215,22 +220,22 @@ ServerEvents.tags("block", event => {
     for (let i = 0;i < decoLampColours.length;++i) {
         for (let j = 0;j < decoLampMaterials.length;++j) {
             let lamp = `createdeco:${decoLampColours[i]}_${decoLampMaterials[j]}_lamp`
-            event.add("kubejs:alchemical_laser_lamp", lamp)
-            event.add(`kubejs:alchemical_laser_lamp/${decoLampColours[i]}`, lamp)
+            event.add("kubejs:alchemical_laser_lamps", lamp)
+            event.add(`kubejs:alchemical_laser_lamps/${decoLampColours[i]}`, lamp)
         }
     }
 
     // Ad Astra laser lamps
     for (let i = 0;i < colours.length;++i) {
         let lamp = `ad_astra:${colours[i]}_industrial_lamp`;
-        event.add("kubejs:alchemical_laser_lamp", lamp)
-        event.add(`kubejs:alchemical_laser_lamp/${colours[i]}`, lamp)
+        event.add("kubejs:alchemical_laser_lamps", lamp)
+        event.add(`kubejs:alchemical_laser_lamps/${colours[i]}`, lamp)
         lamp = `ad_astra:small_${colours[i]}_industrial_lamp`;
-        event.add("kubejs:alchemical_laser_lamp", lamp)
-        event.add(`kubejs:alchemical_laser_lamp/${colours[i]}`, lamp)
+        event.add("kubejs:alchemical_laser_lamps", lamp)
+        event.add(`kubejs:alchemical_laser_lamps/${colours[i]}`, lamp)
     }
 
-    event.remove("minecraft:beacon_base_blocks", "thermal:bronze_block")
+    event.remove("tconstruct:anvil_metal", "thermal:bronze_block")
 
     // Not sure if anything checks for this block tag but don't want to risk it.
     event.remove("forge:storage_blocks/copper", "minecraft:cut_copper");
@@ -268,9 +273,35 @@ ServerEvents.tags("block", event => {
     event.add("create:wrench_pickup", "supplementaries:wind_vane")
     event.add("create:wrench_pickup", "supplementaries:faucet")
 
+    event.add("create:wrench_pickup", "#kubejs:alchemical_laser_lamps")
+
     event.add("create:wrench_pickup", "cb_multipart:multipart")
 
-    // I really don't know why these blocks are missing the pressure plate tag
-    // All the other pressure plates from quark and forbidden have the tag.
-    event.add("minecraft:pressure_plates", "forbidden_arcanus:polished_darkstone_pressure_plate")
+    // Add tags to copper grates to allow fans to process through them
+    event.get("create:fan_transparent")
+        .add(/trials:copper_grate*/)
+        .add(/trials:waxed_copper_grate*/)
+        .add(/kubejs:trial_copper_grate*/)
+
+    // Add tags to basic vanilla-like chests and inventories to allow function with create contraptions
+    event.get("create:chest_mounted_storage")
+        .add(/^quark:.*_chest$|^everycomp:q.*_chest$/)
+
+    event.get("create:simple_mounted_storage")
+        .add(/^farmersdelight:.*_cabinet$|^everycomp:fd.*_cabinet$/)
+        // AE2 Sky stone chests (These don't work with the create:chest_mounted_storage tag for some reason so they are here instead)
+        .add("ae2:sky_stone_chest")
+        .add("ae2:smooth_sky_stone_chest")
+})
+
+
+ServerEvents.tags("block_entity_type", event => {
+
+    // Add tags to basic vanilla-like chests and inventories to allow function with tinker's side inventory feature on crafting stations
+    event.get("tconstruct:side_inventories")
+        .add("quark:variant_chest")
+        .add("quark:variant_trapped_chest")
+        .add(/^everycomp:q.*_chest$/)
+        .add("farmersdelight:cabinet")
+        .add("ae2:sky_chest")
 })

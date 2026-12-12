@@ -6,6 +6,7 @@
 	icon: "minecraft:oak_sapling"
 	id: "1F9517DCFB1DB297"
 	order_index: 0
+	progression_mode: "linear"
 	quest_links: [ ]
 	quests: [
 		{
@@ -183,7 +184,7 @@
 				disable_toast: true
 				icon: "kubejs:abstruse_mechanism"
 				id: "4BC5C43C7B23CA16"
-				stat: "minecraft:play_one_minute"
+				stat: "minecraft:play_time"
 				title: "{cabin.task.4BC5C43C7B23CA16}"
 				type: "stat"
 				value: 1
@@ -204,7 +205,6 @@
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
-				consume_items: false
 				icon: "minecraft:oak_log"
 				id: "7F88BABEC9889C76"
 				item: {
@@ -241,7 +241,7 @@
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
-				dimension: "beyond_earth:moon"
+				dimension: "ad_astra:moon"
 				icon: {
 					Count: 1
 					id: "ad_astra:tier_1_rocket"
@@ -462,43 +462,36 @@
 			shape: "circle"
 			tasks: [
 				{
-					consume_items: false
 					id: "57A71A62204AE230"
 					item: "create:mechanical_press"
 					type: "item"
 				}
 				{
-					consume_items: false
 					id: "0EEFF99A7BD064E4"
 					item: "create:mechanical_saw"
 					type: "item"
 				}
 				{
-					consume_items: false
 					id: "4A5B209B42D89DFF"
 					item: "create:encased_fan"
 					type: "item"
 				}
 				{
-					consume_items: false
 					id: "32214700E91A67D3"
 					item: "create:wrench"
 					type: "item"
 				}
 				{
-					consume_items: false
 					id: "6530AB7AA277197D"
 					item: "create:mechanical_mixer"
 					type: "item"
 				}
 				{
-					consume_items: false
 					id: "1900BA945C62D0CC"
 					item: "tconstruct:seared_melter"
 					type: "item"
 				}
 				{
-					consume_items: false
 					id: "534BB31978C1E95B"
 					item: "create:millstone"
 					type: "item"

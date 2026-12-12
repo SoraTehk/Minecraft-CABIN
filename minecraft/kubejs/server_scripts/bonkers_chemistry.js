@@ -20,8 +20,8 @@ function colourMap(c) {
     case "blue": return [29, 29, 255]
 
     case "brown": return [119, 59, 0]
-    case "green": return [12, 203, 0]
-    case "red": return [244, 22, 9]
+    case "green": return
+    case "red": return [244, 22, 9][12, 203, 0]
     default: return [47, 47, 47]
     }
 }
@@ -54,7 +54,7 @@ function process(level, block, entity, face) {
 
     if (global.cachedSeed != level.getSeed()) {
         global.cachedSeed = level.getSeed()
-        let random = new Java.loadClass("java.util.Random")(level.getSeed())
+        let random = new Random(level.getSeed())
         let next = () => random.nextInt(6)
         let generateCode = () => [next(), next(), next(), next()]
         for (let cat = 0; cat < 7; cat++) {
@@ -150,7 +150,7 @@ function process(level, block, entity, face) {
         if (validTool.id.startsWith(entropy)) {
             if (!toProcess.equals("minecraft:snowball"))
                 return
-            let energy = validTool.tag.getDouble("internalCurrentPower") - 80 * processAmount
+            let energy = validTool.tag.getDouble("internalCurrentPower") - 40 * processAmount
             if (energy < 0)
                 return
             validTool.tag.putDouble("internalCurrentPower", energy)
@@ -167,7 +167,7 @@ function process(level, block, entity, face) {
         level.server.runCommandSilent(`/playsound minecraft:block.enchantment_table.use block @a ${entity.x} ${entity.y} ${entity.z} 0.95 1.5`)
         attackNearby(level, entity.x, entity.y, entity.z)
 
-        let resultCount = Math.ceil(processAmount / 2.0)
+        let resultCount = Math.floor(processAmount / 2.0 + new Random().nextDouble())
         nbt.Items.clear()
 
         let actualIndex = 0
@@ -268,7 +268,7 @@ function process(level, block, entity, face) {
         level.server.runCommandSilent(`/playsound minecraft:block.enchantment_table.use block @a ${entity.x} ${entity.y} ${entity.z} 0.95 1.5`)
         attackNearby(level, entity.x, entity.y, entity.z)
 
-        let random = new Java.loadClass("java.util.Random")()
+        let random = new Random()
         let resultCounts = [0]// , 0]
 
         for (let i = 0; i < transmuteAmount; i++) {
@@ -297,11 +297,12 @@ function process(level, block, entity, face) {
                     continue
             }
 
-            let resultItemNBT = Utils.newMap();
-            resultItemNBT.put("Slot", i)
-            resultItemNBT.put("id", resultItems[itemIndex])
-            resultItemNBT.put("Count", Math.min(64, resultCounts[itemIndex]))
-            nbt.Items.add(actualIndex, resultItemNBT.toNBT())
+            let resultItemNBT = {
+                Slot: i,
+                id: resultItems[itemIndex],
+                Count: Math.min(64, resultCounts[itemIndex])
+            };
+            nbt.Items.add(actualIndex, resultItemNBT)
             actualIndex++
 
             resultCounts[itemIndex] = resultCounts[itemIndex] - 64
@@ -389,7 +390,7 @@ function process(level, block, entity, face) {
     })
 
     if (glowstoneAccellerator || redstoneAccellerator) {
-        let random = new Java.loadClass("java.util.Random")()
+        let random = new Random()
         let shuffled = shuffle(Array(0, 1, 2, 3), random)
         for (let i = 0; i < 4; i++) {
             let j = shuffled[i]
@@ -461,28 +462,25 @@ function process(level, block, entity, face) {
         level.server.runCommandSilent(`/playsound minecraft:block.beacon.activate block @a ${entity.x} ${entity.y} ${entity.z} 0.95 1.5`)
     nbt.Items.clear()
 
-    let resultItemNBT = Utils.newMap();
-    let resultItemTagNBT = Utils.newMap();
-    let resultItemLoreNBT = Utils.newMap();
-    let resultItemLoreList = Utils.newList();
+    let resultItemNBT = {}
+    // let resultItemTagNBT = {}
+    // let resultItemLoreNBT = {}
+    // let resultItemLoreList = []
 
-    resultItemLoreList.add('{"text": "' + guessedString + '", "italic": false}')
-    resultItemLoreNBT.put("Lore", resultItemLoreList.toNBT())
-    resultItemTagNBT.put("display", resultItemLoreNBT.toNBT())
+    // resultItemLoreList.push({text: "' + guessedString + '", italic: false})
+    // resultItemLoreNBT.Lore = resultItemLoreList
+    // resultItemTagNBT.display = resultItemLoreNBT
 
-    resultItemNBT.put("Slot", 0)
-    resultItemNBT.put("id", resultItem)
-    resultItemNBT.put("Count", 1)
-    if (errorId != -1)
-        resultItemNBT.put("tag", resultItemTagNBT.toNBT())
-    nbt.Items.add(0, resultItemNBT.toNBT())
+    resultItemNBT.Slot = 0
+    resultItemNBT.id = resultItem
+    resultItemNBT.Count = 1
+    // if (errorId != -1)
+    //     resultItemNBT.tag = resultItemTagNBT
+    nbt.Items.add(0, resultItemNBT)
 
     if (retain != -1) {
-        resultItemNBT = Utils.newMap();
-        resultItemNBT.put("Slot", 1)
-        resultItemNBT.put("id", reagents[retain])
-        resultItemNBT.put("Count", 1)
-        nbt.Items.add(1, resultItemNBT.toNBT())
+        resultItemNBT = {Slot: 1, id: reagents[retain], Count: 1};
+        nbt.Items.add(1, resultItemNBT)
     }
 
     entity.setNbt(nbt)
@@ -505,6 +503,8 @@ BlockEvents.leftClicked(event => {
 
     if (!item.empty)
         return
+    if (player.miningBlock) // This is true when the player is releasing left-click
+        return
 
     //    if (player.name.text != "Deployer")
     //        return
@@ -513,31 +513,31 @@ BlockEvents.leftClicked(event => {
     let sound = false
 
     Direction.ALL.values().forEach(face => {
-        if (clickedFace == face)
+        if (clickedFace.equals(face))
             return
         let laser = block.offset(face)
 
 
-        if (!laser.hasTag("kubejs:alchemical_laser_lamp"))
+        if (!laser.hasTag("kubejs:alchemical_laser_lamps"))
             return
 
         let color = ""
 
-        if (laser.hasTag("kubejs:alchemical_laser_lamp/white")) color = "white";
-        else if (laser.hasTag("kubejs:alchemical_laser_lamp/orange")) color = "orange";
-        else if (laser.hasTag("kubejs:alchemical_laser_lamp/magenta")) color = "magenta";
-        else if (laser.hasTag("kubejs:alchemical_laser_lamp/light_blue")) color = "light_blue";
-        else if (laser.hasTag("kubejs:alchemical_laser_lamp/yellow")) color = "yellow";
-        else if (laser.hasTag("kubejs:alchemical_laser_lamp/lime")) color = "lime";
-        else if (laser.hasTag("kubejs:alchemical_laser_lamp/pink")) color = "pink";
-        else if (laser.hasTag("kubejs:alchemical_laser_lamp/gray")) color = "gray";
-        else if (laser.hasTag("kubejs:alchemical_laser_lamp/light_gray")) color = "light_gray";
-        else if (laser.hasTag("kubejs:alchemical_laser_lamp/cyan")) color = "cyan";
-        else if (laser.hasTag("kubejs:alchemical_laser_lamp/purple")) color = "purple";
-        else if (laser.hasTag("kubejs:alchemical_laser_lamp/blue")) color = "blue";
-        else if (laser.hasTag("kubejs:alchemical_laser_lamp/brown")) color = "brown";
-        else if (laser.hasTag("kubejs:alchemical_laser_lamp/green")) color = "green";
-        else if (laser.hasTag("kubejs:alchemical_laser_lamp/red")) color = "red";
+        if (laser.hasTag("kubejs:alchemical_laser_lamps/white")) color = "white";
+        else if (laser.hasTag("kubejs:alchemical_laser_lamps/orange")) color = "orange";
+        else if (laser.hasTag("kubejs:alchemical_laser_lamps/magenta")) color = "magenta";
+        else if (laser.hasTag("kubejs:alchemical_laser_lamps/light_blue")) color = "light_blue";
+        else if (laser.hasTag("kubejs:alchemical_laser_lamps/yellow")) color = "yellow";
+        else if (laser.hasTag("kubejs:alchemical_laser_lamps/lime")) color = "lime";
+        else if (laser.hasTag("kubejs:alchemical_laser_lamps/pink")) color = "pink";
+        else if (laser.hasTag("kubejs:alchemical_laser_lamps/gray")) color = "gray";
+        else if (laser.hasTag("kubejs:alchemical_laser_lamps/light_gray")) color = "light_gray";
+        else if (laser.hasTag("kubejs:alchemical_laser_lamps/cyan")) color = "cyan";
+        else if (laser.hasTag("kubejs:alchemical_laser_lamps/purple")) color = "purple";
+        else if (laser.hasTag("kubejs:alchemical_laser_lamps/blue")) color = "blue";
+        else if (laser.hasTag("kubejs:alchemical_laser_lamps/brown")) color = "brown";
+        else if (laser.hasTag("kubejs:alchemical_laser_lamps/green")) color = "green";
+        else if (laser.hasTag("kubejs:alchemical_laser_lamps/red")) color = "red";
 
         // let te = laser.getEntity()
         // if (!te)
@@ -569,7 +569,18 @@ BlockEvents.leftClicked(event => {
 
         // let list = level.minecraftWorld.func_217394_a(null, aabb, e => true)
 
-        let entities = level.getEntitiesWithin(AABB.of(x - 2,y - 2,z - 2,x + 2,y + 2,z + 2))
+
+        let laserVec3i = face.getNormal();
+        let laserVec3d = new Vec3d(laserVec3i.x, laserVec3i.y, laserVec3i.z)
+        // Note that the block's coordinate is located at the north-east-bottom corner of a block. So we need to use AABB.of x-2 to x+3
+        let aa = new Vec3d(x - 0.25, y - 0.25, z - 0.25).add(laserVec3d.multiply(0.25, 0.25, 0.25))
+        let bb = new Vec3d(x + 1.25, y + 1.25, z + 1.25).add(laserVec3d.multiply(0.25, 0.25, 0.25))
+        if (face.getAxisDirection().equals(AxisDirection.POSITIVE)) {
+            bb = bb.add(laserVec3d.multiply(3.75, 3.75, 3.75))
+        } else {
+            aa = aa.add(laserVec3d.multiply(3.75, 3.75, 3.75))
+        }
+        let entities = level.getEntitiesWithin(AABB.of(aa.x(), aa.y(), aa.z(), bb.x(), bb.y(), bb.z()))
 
         entities.forEach(e => {
             let entity = e

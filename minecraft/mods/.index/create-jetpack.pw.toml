@@ -1,20 +1,20 @@
-filename = 'create_jetpack-forge-4.4.0.jar'
+filename = 'create_jetpack-forge-4.4.6.jar'
 name = 'Create Jetpack'
 side = ''
 x-prismlauncher-loaders = [ 'forge' ]
 x-prismlauncher-lock-update = true
 x-prismlauncher-mc-versions = [ '1.20.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = 'Forge 4.4.0'
+x-prismlauncher-version-number = 'Forge 4.4.6'
 
 [download]
-hash = '12ecb98078c45ff13e01fd8fa3c0767c2378fffd'
+hash = '066572eef380c5d3d34138110cf0c70c55c487bd'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 6274806
+file-id = 7285444
 project-id = 655608
 
 [[x-prismlauncher-dependencies]]

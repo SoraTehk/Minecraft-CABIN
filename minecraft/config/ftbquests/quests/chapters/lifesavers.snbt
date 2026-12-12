@@ -2,10 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "lifesavers"
-	group: "331B6409EF6A7840"
+	group: "3BE4B4DE6A6F6C40"
 	icon: "minecraft:totem_of_undying"
 	id: "0D0BC5B3F6623669"
-	order_index: 8
+	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
@@ -26,19 +26,16 @@
 			}]
 			tasks: [
 				{
-					consume_items: false
 					id: "19CF5DA7A8547E17"
 					item: "projectred_core:platformed_plate"
 					type: "item"
 				}
 				{
-					consume_items: false
 					id: "457F0290A225EEA9"
 					item: "projectred_transmission:red_alloy_wire"
 					type: "item"
 				}
 				{
-					consume_items: false
 					id: "17B93B8634BC1C2D"
 					item: {
 						Count: 1
@@ -64,7 +61,6 @@
 				type: "item"
 			}]
 			tasks: [{
-				consume_items: false
 				icon: "create:blue_toolbox"
 				id: "5E687A6CBD96D0EF"
 				item: {
@@ -104,7 +100,6 @@
 				type: "item"
 			}]
 			tasks: [{
-				consume_items: false
 				id: "180D1CB1BB7EB0AA"
 				item: {
 					Count: 1
@@ -128,7 +123,6 @@
 				type: "item"
 			}]
 			tasks: [{
-				consume_items: false
 				id: "31FE3FAF6909CB19"
 				item: {
 					Count: 1
@@ -152,7 +146,6 @@
 				type: "item"
 			}]
 			tasks: [{
-				consume_items: false
 				id: "72F2D3B586A81A2B"
 				item: "farmersdelight:stove"
 				type: "item"
@@ -170,7 +163,6 @@
 				type: "item"
 			}]
 			tasks: [{
-				consume_items: false
 				id: "4BE0CCD6F383D961"
 				item: {
 					Count: 1
@@ -439,7 +431,6 @@
 				type: "item"
 			}]
 			tasks: [{
-				consume_items: false
 				id: "039DD9EBD46B2C23"
 				item: {
 					Count: 1
@@ -497,7 +488,6 @@
 				type: "item"
 			}]
 			tasks: [{
-				consume_items: false
 				id: "0710C744349D2090"
 				item: {
 					Count: 1
@@ -522,7 +512,6 @@
 				type: "item"
 			}]
 			tasks: [{
-				consume_items: false
 				id: "7AD38BD1318A493B"
 				item: {
 					Count: 1
@@ -544,7 +533,6 @@
 				type: "item"
 			}]
 			tasks: [{
-				consume_items: false
 				id: "33523F8FED81A922"
 				item: "sophisticatedstorage:basic_to_iron_tier_upgrade"
 				type: "item"
@@ -562,7 +550,6 @@
 				type: "item"
 			}]
 			tasks: [{
-				consume_items: false
 				id: "103E6982FCFE8B6C"
 				item: "create:schematicannon"
 				type: "item"
@@ -584,14 +571,13 @@
 				type: "item"
 			}]
 			tasks: [{
-				consume_items: false
 				id: "006D992D77A782EF"
 				item: "create:crafting_blueprint"
 				type: "item"
 			}]
 			title: "{cabin.quest.6D900619B1967D72.title}"
-			x: -2.0d
-			y: -3.0d
+			x: 4.0d
+			y: 1.0d
 		}
 		{
 			description: [
@@ -606,7 +592,6 @@
 				type: "item"
 			}]
 			tasks: [{
-				consume_items: false
 				id: "461F9FF1732B308F"
 				item: "prettypipes:pipe"
 				type: "item"
@@ -629,7 +614,6 @@
 				type: "item"
 			}]
 			tasks: [{
-				consume_items: false
 				id: "4912723B6A264380"
 				item: "thermal:energy_duct"
 				type: "item"
@@ -648,7 +632,6 @@
 				type: "item"
 			}]
 			tasks: [{
-				consume_items: false
 				id: "39E13E85803FA5DA"
 				item: "torchmaster:megatorch"
 				type: "item"
@@ -673,7 +656,7 @@
 				type: "item"
 			}]
 			title: "{cabin.quest.087659F192F41C6E.title}"
-			x: 2.0d
+			x: -8.0d
 			y: 1.0d
 		}
 		{
@@ -718,7 +701,6 @@
 				type: "item"
 			}]
 			tasks: [{
-				consume_items: false
 				id: "65A12D108D1E18AA"
 				item: "sophisticatedbackpacks:backpack"
 				type: "item"
@@ -739,7 +721,6 @@
 				type: "item"
 			}]
 			tasks: [{
-				consume_items: false
 				id: "09FD6301B7CF206E"
 				item: "thermal:fluid_duct"
 				type: "item"
@@ -775,7 +756,6 @@
 				type: "item"
 			}]
 			tasks: [{
-				consume_items: false
 				id: "42002EEA26A72016"
 				item: {
 					Count: 1
@@ -819,7 +799,6 @@
 				type: "item"
 			}]
 			tasks: [{
-				consume_items: false
 				id: "728C7440719BF00D"
 				item: {
 					Count: 1
@@ -830,6 +809,68 @@
 			}]
 			title: "{cabin.quest.78A8751AF86E0E32.title}"
 			x: -2.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"{cabin.quest.3A428CA43D545DB9.description1}"
+				""
+				"{cabin.quest.3A428CA43D545DB9.description2}"
+				""
+				"[\"\",{\"translate\":\"cabin.quest.3A428CA43D545DB9.rich_description1\"},{\"color\":\"gold\",\"underlined\":true,\"bold\":1,\"translate\":\"cabin.quest.3A428CA43D545DB9.rich_description2\",\"hoverEvent\":{\"action\":\"show_text\",\"contents\":{\"translate\":\"cabin.quest.3A428CA43D545DB9.rich_description.hover_text2\"}}},{\"translate\":\"cabin.quest.3A428CA43D545DB9.rich_description3\"}]"
+				""
+				"[\"\",{\"translate\":\"cabin.quest.3A428CA43D545DB9.rich_description4\"},{\"color\":\"gold\",\"underlined\":true,\"bold\":1,\"translate\":\"cabin.quest.3A428CA43D545DB9.rich_description5\",\"hoverEvent\":{\"action\":\"show_text\",\"contents\":{\"translate\":\"cabin.quest.3A428CA43D545DB9.rich_description.hover_text5\"}}},{\"translate\":\"cabin.quest.3A428CA43D545DB9.rich_description6\"}]"
+				""
+				"[\"\",{\"translate\":\"cabin.quest.3A428CA43D545DB9.rich_description7\"},{\"color\":\"gold\",\"underlined\":true,\"bold\":1,\"translate\":\"cabin.quest.3A428CA43D545DB9.rich_description8\",\"hoverEvent\":{\"action\":\"show_text\",\"contents\":{\"translate\":\"cabin.quest.3A428CA43D545DB9.rich_description.hover_text8\"}}},{\"translate\":\"cabin.quest.3A428CA43D545DB9.rich_description9\"},{\"color\":\"gold\",\"underlined\":true,\"bold\":1,\"translate\":\"cabin.quest.3A428CA43D545DB9.rich_description10\",\"hoverEvent\":{\"action\":\"show_text\",\"contents\":{\"translate\":\"cabin.quest.3A428CA43D545DB9.rich_description.hover_text10\"}}},{\"translate\":\"cabin.quest.3A428CA43D545DB9.rich_description11\"}]"
+				""
+				"{\"translate\":\"cabin.quest.3A428CA43D545DB9.rich_description12\"}"
+			]
+			id: "3A428CA43D545DB9"
+			rewards: [{
+				count: 4
+				id: "3ECC7FCF5DC069DE"
+				item: "minecraft:stick"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3B501EA544B81E73"
+				item: "minecraft:crafting_table"
+				type: "item"
+			}]
+			title: "{cabin.quest.3A428CA43D545DB9.title}"
+			x: -2.0d
+			y: -3.0d
+		}
+		{
+			description: [
+				"{cabin.quest.522065CE0A5CE9D2.description1}"
+				""
+				"{cabin.quest.522065CE0A5CE9D2.description2}"
+				""
+				"{cabin.quest.522065CE0A5CE9D2.description3}"
+			]
+			id: "522065CE0A5CE9D2"
+			rewards: [{
+				count: 4
+				id: "4462C2F952734045"
+				item: {
+					Count: 1
+					id: "aquaculture:worm"
+					tag: {
+						Damage: 0
+					}
+				}
+				random_bonus: 4
+				type: "item"
+			}]
+			tasks: [{
+				id: "7BC3D3EBF0897C0F"
+				item: "aquaculture:tackle_box"
+				title: "Any #minecraft:beds"
+				type: "item"
+			}]
+			title: "{cabin.quest.522065CE0A5CE9D2.title}"
+			x: 2.0d
 			y: 1.0d
 		}
 	]

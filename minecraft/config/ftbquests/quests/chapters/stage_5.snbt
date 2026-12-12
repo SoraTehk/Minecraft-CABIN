@@ -16,7 +16,7 @@
 				""
 				"{cabin.quest.5D0454F977C4F080.description3}"
 			]
-			hide_until_deps_visible: true
+			hide_until_deps_complete: true
 			icon: "kubejs:calculation_mechanism"
 			id: "5D0454F977C4F080"
 			rewards: [{
@@ -60,7 +60,6 @@
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
-				consume_items: false
 				disable_toast: true
 				icon: {
 					Count: 1
@@ -203,7 +202,6 @@
 			shape: "circle"
 			subtitle: "{cabin.quest.69311E02A8B3451D.subtitle}"
 			tasks: [{
-				consume_items: false
 				count: 8L
 				id: "2C98415D43457049"
 				item: "kubejs:computation_matrix"
@@ -247,7 +245,6 @@
 			subtitle: "{cabin.quest.70D563EF30E9CB97.subtitle}"
 			tasks: [
 				{
-					consume_items: false
 					id: "2A4A54EBAFBEB39F"
 					item: "kubejs:raw_logic_bucket"
 					type: "item"
@@ -274,7 +271,6 @@
 			subtitle: "{cabin.quest.5550A3E383EFEC90.subtitle}"
 			tasks: [
 				{
-					consume_items: false
 					id: "343E4ED28EA67219"
 					item: "kubejs:three"
 					type: "item"
@@ -300,7 +296,6 @@
 			subtitle: "{cabin.quest.3126DE83A6741671.subtitle}"
 			tasks: [
 				{
-					consume_items: false
 					id: "18BB7C8E32701CB6"
 					item: "kubejs:eight"
 					type: "item"
@@ -326,7 +321,6 @@
 			subtitle: "{cabin.quest.2441491CB5D5E57D.subtitle}"
 			tasks: [
 				{
-					consume_items: false
 					id: "6FF94B3F20E69F43"
 					item: "kubejs:zero"
 					type: "item"
@@ -352,7 +346,6 @@
 			subtitle: "{cabin.quest.42B5C0102B22F389.subtitle}"
 			tasks: [
 				{
-					consume_items: false
 					id: "61A3EF7882F2A31E"
 					item: "kubejs:one"
 					type: "item"
@@ -378,7 +371,6 @@
 			subtitle: "{cabin.quest.5358E5F7FB59DD60.subtitle}"
 			tasks: [
 				{
-					consume_items: false
 					id: "2AD655BD7E1A0EBF"
 					item: "kubejs:two"
 					type: "item"
@@ -404,7 +396,6 @@
 			subtitle: "{cabin.quest.55F959A18E904D6C.subtitle}"
 			tasks: [
 				{
-					consume_items: false
 					id: "54FEAD9C942788CF"
 					item: "kubejs:four"
 					type: "item"
@@ -430,7 +421,6 @@
 			subtitle: "{cabin.quest.7927B6162577FA7B.subtitle}"
 			tasks: [
 				{
-					consume_items: false
 					id: "0B94D4B1C2A131DA"
 					item: "kubejs:five"
 					type: "item"
@@ -456,7 +446,6 @@
 			subtitle: "{cabin.quest.1C6657984648B0D4.subtitle}"
 			tasks: [
 				{
-					consume_items: false
 					id: "0127797E6B5249A2"
 					item: "kubejs:six"
 					type: "item"
@@ -482,7 +471,6 @@
 			subtitle: "{cabin.quest.4A16CE3BC111280F.subtitle}"
 			tasks: [
 				{
-					consume_items: false
 					id: "7FA25AD87CBD6B62"
 					item: "kubejs:seven"
 					type: "item"
@@ -508,7 +496,6 @@
 			subtitle: "{cabin.quest.7D808F15BEDD7A7B.subtitle}"
 			tasks: [
 				{
-					consume_items: false
 					id: "2F81E83410906BB5"
 					item: "kubejs:nine"
 					type: "item"
@@ -535,7 +522,6 @@
 			subtitle: "{cabin.quest.3CBED6B591BCEDEA.subtitle}"
 			tasks: [
 				{
-					consume_items: false
 					id: "245415CFAEFCA7ED"
 					item: "ae2:matter_ball"
 					type: "item"
@@ -559,7 +545,6 @@
 			id: "6A156D11D983661D"
 			shape: "circle"
 			tasks: [{
-				consume_items: false
 				id: "25532A2369192051"
 				item: "kubejs:matter_plastics"
 				type: "item"
@@ -594,7 +579,6 @@
 			id: "2BD76CB3F8BC215E"
 			shape: "circle"
 			tasks: [{
-				consume_items: false
 				id: "0F12D5A3157F61C4"
 				item: "thermal:heavy_oil_bucket"
 				type: "item"
@@ -609,7 +593,6 @@
 			id: "26DD1CA6A8D4E249"
 			shape: "circle"
 			tasks: [{
-				consume_items: false
 				id: "2EA66D1B4EEBFA62"
 				item: "thermal:refined_fuel_bucket"
 				type: "item"
@@ -629,7 +612,6 @@
 			shape: "circle"
 			subtitle: "{cabin.quest.25B76A897D97C9F1.subtitle}"
 			tasks: [{
-				consume_items: false
 				id: "5CAC7E6BDD460233"
 				item: "ad_astra:fuel_bucket"
 				type: "item"
@@ -645,7 +627,6 @@
 			id: "6F750A66D0A559DE"
 			shape: "circle"
 			tasks: [{
-				consume_items: false
 				id: "588732AF86BA6A8D"
 				item: "create:blaze_cake"
 				type: "item"
@@ -668,7 +649,6 @@
 			shape: "circle"
 			tasks: [
 				{
-					consume_items: false
 					id: "7E45D4E589606928"
 					item: {
 						Count: 1
@@ -680,7 +660,6 @@
 					type: "item"
 				}
 				{
-					consume_items: false
 					id: "00E67717F76ABA56"
 					item: {
 						Count: 1
@@ -692,7 +671,6 @@
 					type: "item"
 				}
 				{
-					consume_items: false
 					id: "3D1FB475F19FB099"
 					item: {
 						Count: 1
@@ -704,7 +682,6 @@
 					type: "item"
 				}
 				{
-					consume_items: false
 					id: "29F72399D75E555C"
 					item: {
 						Count: 1
@@ -728,7 +705,6 @@
 			shape: "circle"
 			subtitle: "{cabin.quest.3AD7553F3C8593F9.subtitle}"
 			tasks: [{
-				consume_items: false
 				id: "045DB251DB8BB97F"
 				item: "ad_astra:oxygen_loader"
 				type: "item"
@@ -761,25 +737,21 @@
 			subtitle: "{cabin.quest.4E85C8A2EEEB57C3.subtitle}"
 			tasks: [
 				{
-					consume_items: false
 					id: "69462AA912169E3B"
 					item: "kubejs:plus"
 					type: "item"
 				}
 				{
-					consume_items: false
 					id: "56E1C75AD6DF3119"
 					item: "kubejs:minus"
 					type: "item"
 				}
 				{
-					consume_items: false
 					id: "3BF3D9E9B3782EA3"
 					item: "kubejs:multiply"
 					type: "item"
 				}
 				{
-					consume_items: false
 					id: "5914CB0D1D6E839E"
 					item: "kubejs:divide"
 					type: "item"
@@ -825,9 +797,13 @@
 		}
 		{
 			dependencies: [
+				"3F1B9487F515D609"
 				"29CF41B34D00FE4D"
 				"6DC501212658D17B"
+				"0DB6C5E3A6A8DCE0"
+				"55DD1BA6C84857AE"
 			]
+			dependency_requirement: "one_completed"
 			description: [
 				"{cabin.quest.5B0727505DC791DF.description1}"
 				""
@@ -848,6 +824,7 @@
 				type: "item"
 			}]
 			shape: "hexagon"
+			size: 2.0d
 			subtitle: "{cabin.quest.5B0727505DC791DF.subtitle}"
 			tasks: [{
 				icon: "kubejs:navigation_computer"
@@ -868,12 +845,12 @@
 			invisible_until_tasks: 2
 			size: 0.066d
 			tasks: [{
-				dimension: "beyond_earth:earth_orbit"
+				dimension: "ad_astra:earth_orbit"
 				id: "1E9A31CD9922C4D4"
 				type: "dimension"
 			}]
-			x: 3.9600000000000004d
-			y: 8.184000000000001d
+			x: 4.9830000000000005d
+			y: 8.052000000000001d
 		}
 		{
 			disable_toast: true
@@ -882,12 +859,54 @@
 			invisible_until_tasks: 2
 			size: 0.066d
 			tasks: [{
-				dimension: "beyond_earth:moon_orbit"
+				dimension: "ad_astra:moon_orbit"
 				id: "07E1966C4161B858"
 				type: "dimension"
 			}]
-			x: 3.9600000000000004d
-			y: 8.118d
+			x: 4.9830000000000005d
+			y: 7.986000000000001d
+		}
+		{
+			disable_toast: true
+			id: "3F1B9487F515D609"
+			invisible: true
+			invisible_until_tasks: 2
+			size: 0.066d
+			tasks: [{
+				dimension: "ad_astra:mars_orbit"
+				id: "66D7010C274A0BD4"
+				type: "dimension"
+			}]
+			x: 4.9830000000000005d
+			y: 7.8870000000000005d
+		}
+		{
+			disable_toast: true
+			id: "0DB6C5E3A6A8DCE0"
+			invisible: true
+			invisible_until_tasks: 2
+			size: 0.066d
+			tasks: [{
+				dimension: "ad_astra:mercury_orbit"
+				id: "73D99A27A447C2B7"
+				type: "dimension"
+			}]
+			x: 5.082000000000001d
+			y: 8.052000000000001d
+		}
+		{
+			disable_toast: true
+			id: "55DD1BA6C84857AE"
+			invisible: true
+			invisible_until_tasks: 2
+			size: 0.066d
+			tasks: [{
+				dimension: "ad_astra:glacio_orbit"
+				id: "4878254BF48F2240"
+				type: "dimension"
+			}]
+			x: 5.082000000000001d
+			y: 7.986000000000001d
 		}
 	]
 	title: "{cabin.chapter.75CF8B6BAC6A01EF.title}"

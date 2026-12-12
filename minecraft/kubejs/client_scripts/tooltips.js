@@ -5,7 +5,7 @@ ItemEvents.tooltip(tooltip => {
     let not_consumed = (id) => tooltip.add(id, Text.translatable("item.kubejs.not_consumed_in_assembly"));
 
     tooltip.add("minecraft:redstone_ore", Text.translatable("item.minecraft.redstone_ore.tooltip"));
-    tooltip.add("minecraft:deepslate_redstone_ore", Text.translatable("item.minecraft.deepslate_redstone_ore.tooltip"));
+    tooltip.add("minecraft:deepslate_redstone_ore", Text.translatable("item.minecraft.redstone_ore.tooltip"));
     tooltip.add("supplementaries:ash", Text.translatable("item.supplementaries.ash.tooltip"));
     tooltip.add("functionalstorage:storage_controller", Text.translatable("item.functionalstorage.controller.tooltip"));
     tooltip.add("functionalstorage:controller_extension", Text.translatable("item.functionalstorage.controller_extension.tooltip"));
@@ -46,6 +46,8 @@ ItemEvents.tooltip(tooltip => {
     tooltip.add("kubejs:accellerator_redstone", Text.translatable("item.kubejs.accellerator_redstone.tooltip"));
     tooltip.add("kubejs:accellerator_glowstone", Text.translatable("item.kubejs.accellerator_glowstone.tooltip"));
 
+    tooltip.addAdvanced("ftbquests:book", (item, adv, text) => { text.add(2, Text.gray(Text.translatable("ftbquests.book.tooltip"))) })
+
     for (let i = 0; i < 15; i++) {
         tooltip.add(`kubejs:failed_alchemy_${i}`, Text.translatable("item.kubejs.failed_alchemy.tooltip"));
     }
@@ -57,18 +59,18 @@ ItemEvents.tooltip(tooltip => {
 
     tooltip.addAdvanced(["/^kubejs:.+machine$/", "thermal:machine_frame", "ae2:controller"], (item, adv, text) => {
         if (!tooltip.shift) {
-            text.add(1, Text.translatable("item.kubejs.shift.summary"));
+            text.add(1, Text.translatable("item.kubejs.shift"));
         } else {
-            text.add(1, Text.translatable("item.kubejs.shift.summary"));
+            text.add(1, Text.translatable("item.kubejs.shift.active"));
             text.add(2, Text.translatable("item.kubejs.machine.details"));
             text.add(3, Text.translatable("item.kubejs.machine.transformation"));
         }
     });
     tooltip.addAdvanced(["/^kubejs:trial.+$/"], (item, adv, text) => {
         if (!tooltip.shift) {
-            text.add(1, Text.translatable("item.kubejs.shift.summary"));
+            text.add(1, Text.translatable("item.kubejs.shift"));
         } else {
-            text.add(1, Text.translatable("item.kubejs.shift.summary"));
+            text.add(1, Text.translatable("item.kubejs.shift.active"));
             text.add(2, Text.translatable("item.kubejs.trial.details"));
             text.add(3, Text.translatable("item.kubejs.trial.special_info"));
         }
@@ -76,11 +78,40 @@ ItemEvents.tooltip(tooltip => {
 
     tooltip.addAdvanced(["occultism:spirit_fire"], (item, adv, text) => {
         if (!tooltip.shift) {
-            text.add(1, Text.translatable("item.kubejs.shift.summary"));
+            text.add(1, Text.translatable("item.kubejs.shift"));
         } else {
-            text.add(1, Text.translatable("item.kubejs.shift.summary"));
+            text.add(1, Text.translatable("item.kubejs.shift.active"));
             text.add(2, Text.translatable("item.spirit_fire.info"));
             text.add(3, Text.translatable("item.spirit_fire.creation"));
         }
     });
+
+    tooltip.addAdvanced(["mbd2:strainer"], (item, adv, text) => {
+        if (!tooltip.shift) {
+            text.add(1, Text.translatable("item.kubejs.shift"));
+        } else {
+            text.add(1, Text.translatable("item.kubejs.shift.active"));
+            text.add(2, Text.translatable("item.strainer.info"));
+            text.add(3, Text.translatable("item.strainer.details"));
+        }
+    });
+
+    tooltip.addAdvanced(["#thermal:dynamos"], (item, adv, text) => {
+        if (!tooltip.shift) {
+            text.add(1, Text.translatable("item.kubejs.shift"));
+        } else {
+            text.add(1, Text.translatable("item.kubejs.shift.active"));
+            text.add(2, Text.translatable("item.dynamo.info"));
+            text.add(3, Text.translatable("item.dynamo.placement"));
+            text.add(4, Text.translatable("item.dynamo.details"));
+        }
+    });
+
+    let deprecated = ["trials:crafter", 'functionalstorage:puller_upgrade', 'functionalstorage:pusher_upgrade', 'functionalstorage:collector_upgrade', 'sophisticatedstorage:hopper_upgrade', 'sophisticatedstorage:advanced_hopper_upgrade']
+    deprecated.forEach(item => { tooltip.add(item, Text.red(Text.translatable("cabin.trials.deprecation.tooltip"))) })
+
+    tooltip.add("thermal:silver_ingot", (Text.translatable("item.silver.tooltip")))
+
+    let travelers = [ 'tconstruct:travelers_shield', 'tconstruct:travelers_helmet', 'tconstruct:travelers_chestplate', 'tconstruct:travelers_leggings', 'tconstruct:travelers_boots' ];
+    travelers.forEach(item => { tooltip.add(item, Text.darkGray(Text.translatable("cabin.travelersgear.emi.borked"))); });
 });

@@ -1,28 +1,27 @@
-const QU = (id, x) => MOD("quark", id, x)
 if(Platform.isLoaded("quark")) {
 
     // Add quark wood types to the arrays of wood types
-    wood_types.push(QU("azalea"))
-    wood_types.push(QU("blossom"))
+    wood_types.push("quark:ancient")
+    wood_types.push("quark:azalea")
+    wood_types.push("quark:blossom")
 
     ServerEvents.recipes(event => {
         // Unwanted duplicate compressed block recipes
-        event.remove({ id: QU("building/crafting/compressed/charcoal_block")})
-        event.remove({ id: QU("building/crafting/compressed/sugar_cane_block")})
-        event.remove({ id: QU("building/crafting/compressed/gunpowder_sack")})
-        event.remove({ id: QU("building/crafting/compressed/apple_crate")})
-        event.remove({ id: QU("building/crafting/compressed/potato_crate")})
-        event.remove({ id: QU("building/crafting/compressed/carrot_crate")})
-        event.remove({ id: QU("building/crafting/compressed/beetroot_crate")})
-        event.remove({ id: QU("building/crafting/compressed/bamboo_block")})
+        event.remove({ id: "quark:building/crafting/compressed/charcoal_block"})
+        event.remove({ id: "quark:building/crafting/compressed/sugar_cane_block"})
+        event.remove({ id: "quark:building/crafting/compressed/gunpowder_sack"})
+        event.remove({ id: "quark:building/crafting/compressed/apple_crate"})
+        event.remove({ id: "quark:building/crafting/compressed/potato_crate"})
+        event.remove({ id: "quark:building/crafting/compressed/carrot_crate"})
+        event.remove({ id: "quark:building/crafting/compressed/beetroot_crate"})
+        event.remove({ id: "quark:building/crafting/compressed/bamboo_block"})
 
         // Tree resin
-        addTreeOutput(event, QU("blossom_log"), QU("blue_blossom_leaves"))
-        addTreeOutput(event, QU("blossom_log"), QU("lavender_blossom_leaves"))
-        addTreeOutput(event, QU("blossom_log"), QU("orange_blossom_leaves"))
-        addTreeOutput(event, QU("blossom_log"), QU("yellow_blossom_leaves"))
-        addTreeOutput(event, QU("blossom_log"), QU("red_blossom_leaves"))
-        addTreeOutput(event, QU("blossom_log"), QU("snowblossom_leaves"))
+        addTreeOutput(event, "quark:blossom_log", "quark:blue_blossom_leaves")
+        addTreeOutput(event, "quark:blossom_log", "quark:lavender_blossom_leaves")
+        addTreeOutput(event, "quark:blossom_log", "quark:orange_blossom_leaves")
+        addTreeOutput(event, "quark:blossom_log", "quark:yellow_blossom_leaves")
+        addTreeOutput(event, "quark:blossom_log", "quark:red_blossom_leaves")
 
         // Stone generation
         event.custom({
@@ -43,6 +42,9 @@ if(Platform.isLoaded("quark")) {
             "below": "minecraft:quartz_block",
             "result": { "item": "quark:jasper"}
         })
+
+        // Modify quark easy sticks recipe to prevent conflicts with decorative blocks wood beams
+        event.replaceInput({ id: "quark:tweaks/crafting/utility/misc/easy_sticks" }, "#minecraft:logs", "#kubejs:easy_sticks_logs")
     })
 
     ServerEvents.tags("block", event => {
@@ -51,6 +53,17 @@ if(Platform.isLoaded("quark")) {
         // I really don't know why these blocks are missing the pressure plate tag
         // All the other pressure plates from quark and forbidden have the tag.
         event.add("minecraft:pressure_plates", "quark:obsidian_pressure_plate")
+    })
+
+    ServerEvents.tags("item", event => {
+        // Create a new set of tags for logs ok to use for the easy sticks recipe
+        const easy_sticks = event.get("minecraft:logs").getObjectIds()
+        const easy_sticks_blacklist = Ingredient.of("/.*stripped.*/")
+        easy_sticks.forEach(easy_sticks => {
+            if (!easy_sticks_blacklist.test(easy_sticks)) event.add("kubejs:easy_sticks_logs", easy_sticks)
+        })
+        // We only want to remove stripped logs, not stripped wood
+        event.add("kubejs:easy_sticks_logs", "#forge:stripped_wood")
     })
 
     ServerEvents.lowPriorityData(event => {

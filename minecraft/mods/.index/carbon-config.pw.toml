@@ -1,4 +1,4 @@
-filename = 'CarbonConfig-1.20-1.2.6.jar'
+filename = 'CarbonConfig-1.20-1.2.8.1.jar'
 name = 'Carbon Config'
 side = 'both'
 x-prismlauncher-dependencies = []
@@ -6,14 +6,14 @@ x-prismlauncher-loaders = [ 'forge' ]
 x-prismlauncher-lock-update = true
 x-prismlauncher-mc-versions = [ '1.20', '1.20.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = 'CarbonConfig-1.20-1.2.6'
+x-prismlauncher-version-number = 'CarbonConfig-1.20-1.2.8.1'
 
 [download]
-hash = '98735aad3cc7f6643922d09b5f8ca05985fa3abd'
+hash = '1d1fb1f63409ecb64088507474033dbfe0d90755'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 5504503
+file-id = 7036762
 project-id = 898104

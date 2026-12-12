@@ -4,7 +4,9 @@
 const Registry = Java.loadClass("net.minecraft.core.Registry"); // registries, needed for almost everything involving Java classes
 // const BlockPos = Java.loadClass('net.minecraft.core.BlockPos'); //Block position. For some reason we don't need to import this?
 const TagKey = Java.loadClass("net.minecraft.tags.TagKey");
+const AxisDirection = Java.loadClass("net.minecraft.core.Direction$AxisDirection");
 
+const Random = Java.loadClass("java.util.Random")
 const InputItem = Java.loadClass("dev.latvian.mods.kubejs.item.InputItem")
 const OutputItem = Java.loadClass("dev.latvian.mods.kubejs.item.OutputItem")
 const InputFluid = Java.loadClass("dev.latvian.mods.kubejs.fluid.InputFluid")
@@ -14,35 +16,13 @@ const JsonObject = Java.loadClass("com.google.gson.JsonObject")
 
 const Level = Java.loadClass("net.minecraft.world.level.Level") // For some reason, Kubejs requires that you load this class to create explosions that damage blocks
 
-// Mod shortcuts
-const MOD = (domain, id, x) => (x ? `${x}x ` : "") + (id.startsWith("#") ? "#" : "") + domain + ":" + id.replace("#", "")
-
-const AA = (id, x) => MOD("ad_astra", id, x)
-const AE2 = (id, x) => MOD("ae2", id, x)
-const AL = (id, x) => MOD("alloyed", id, x)
-const AP = (id, x) => MOD("architects_palette", id, x)
-const CD = (id, x) => MOD("createdeco", id, x)
-const CR = (id, x) => MOD("create", id, x)
-const F = (id, x) => MOD("forge", id, x)
-const FA = (id, x) => MOD("forbidden_arcanus", id, x)
-const FD = (id, x) => MOD("farmersdelight", id, x)
-const EXP = (id, x) => MOD("expcaves", id, x)
-const KJ = (id, x) => MOD("kubejs", id, x)
-const MC = (id, x) => MOD("minecraft", id, x)
-const OC = (id, x) => MOD("occultism", id, x)
-const PR_C = (id, x) => MOD("projectred_core", id, x)
-const RQ = (id, x) => MOD("reliquary", id, x)
-const SP = (id, x) => MOD("supplementaries", id, x)
-const TC = (id, x) => MOD("tconstruct", id, x)
-const TE = (id, x) => MOD("thermal", id, x)
-
 const colours = ["white", "orange", "magenta", "light_blue", "lime", "pink", "purple", "light_gray", "gray", "cyan", "brown", "green", "blue", "red", "black", "yellow"]
 const native_metals = ["iron", "zinc", "lead", "copper", "nickel", "gold"]
 
-const wood_types = [MC("oak"), MC("spruce"), MC("birch"), MC("jungle"), MC("acacia"), MC("dark_oak"), MC("mangrove"), MC("cherry"), AP("twisted"), TC("greenheart"), TC("skyroot"), TC("bloodshroom"), MC("crimson"), MC("warped"), FA("fungyss"), FA("aurum"), FA("edelwood")]
+const wood_types = ["minecraft:oak", "minecraft:spruce", "minecraft:birch", "minecraft:jungle", "minecraft:acacia", "minecraft:dark_oak", "minecraft:mangrove", "minecraft:cherry", "minecraft:crimson", "minecraft:warped"]
 
 // None of the modded axes are registered for some reason
-const unregistered_axes = ["ae2:certus_quartz_axe", "ae2:nether_quartz_axe", "ae2:fluix_axe", "tconstruct:hand_axe", "tconstruct:mattock", "tconstruct:broad_axe", "thermal:flux_saw", "forbidden_arcanus:draco_arcanus_axe", "forbidden_arcanus:arcane_golden_axe", "forbidden_arcanus:reinforced_arcane_golden_axe"]
+const unregistered_axes = ["ae2:certus_quartz_axe", "ae2:nether_quartz_axe", "ae2:fluix_axe", "tconstruct:hand_axe", "tconstruct:mattock", "tconstruct:broad_axe", "thermal:flux_saw"]
 
 const donutCraft = (event, output, center, ring) => {
     return event.shaped(output, [
@@ -176,45 +156,6 @@ const toThermalOutputJson = (value) => {
 
     return json;
 }
-
-const thermalRecipe = (event, recipeType, inputCount, outputCount, inputIngredients, outputIngredients, energy, extraJson) => {
-    let json = extraJson || {}
-
-    json.type = recipeType
-    if (inputCount == 1) {
-        json.ingredient = toThermalInputJson(inputIngredients)
-    } else if (inputCount > 1) {
-        json.ingredients = (Array.isArray(inputIngredients) ? inputIngredients.map(toThermalInputJson) : toThermalInputJson(inputIngredients))
-    }
-    if (outputCount > 0) {
-        json.result = (Array.isArray(outputIngredients) ? outputIngredients.map(toThermalOutputJson) : toThermalOutputJson(outputIngredients))
-    }
-    if (energy) {
-        json.energy = energy
-    }
-    return event.custom(json)
-}
-
-const thermalBottler = (event, outputIngredients, inputIngredients, energy, extraJson) => { return thermalRecipe(event, "thermal:bottler", 2, 1, inputIngredients, outputIngredients, energy, extraJson) }
-const thermalCentrifuge = (event, outputIngredients, inputIngredients, energy, extraJson) => { return thermalRecipe(event, "thermal:centrifuge", 1, 5, inputIngredients, outputIngredients, energy, extraJson) }
-const thermalChiller = (event, outputIngredients, inputIngredients, energy, extraJson) => { return thermalRecipe(event, "thermal:chiller", 2, 1, inputIngredients, outputIngredients, energy, extraJson) }
-const thermalCrucible = (event, outputIngredients, inputIngredients, energy, extraJson) => { return thermalRecipe(event, "thermal:crucible", 1, 1, inputIngredients, outputIngredients, energy, extraJson) }
-const thermalCrystalizer = (event, outputIngredients, inputIngredients, energy, extraJson) => { return thermalRecipe(event, "thermal:crystallizer", 3, 1, inputIngredients, outputIngredients, energy, extraJson) }
-const thermalFurnace = (event, outputIngredients, inputIngredients, energy, extraJson) => { return thermalRecipe(event, "thermal:furnace", 1, 1, inputIngredients, outputIngredients, energy, extraJson) }
-const thermalInsolator = (event, outputIngredients, inputIngredients, energy, extraJson) => { return thermalRecipe(event, "thermal:insolator", 1, 4, inputIngredients, outputIngredients, energy, extraJson) }
-// const thermalPress = (event, outputIngredients, inputIngredients, energy, extraJson) => { return thermalRecipe(event, "thermal:press", 2, 2, inputIngredients, outputIngredients, energy, extraJson) }
-const thermalPulverizer = (event, outputIngredients, inputIngredients, energy, extraJson) => { return thermalRecipe(event, "thermal:pulverizer", 1, 4, inputIngredients, outputIngredients, energy, extraJson) }
-const thermalPyrolyzer = (event, outputIngredients, inputIngredients, energy, extraJson) => { return thermalRecipe(event, "thermal:pyrolyzer", 1, 5, inputIngredients, outputIngredients, energy, extraJson) }
-const thermalRefinery = (event, outputIngredients, inputIngredients, energy, extraJson) => { return thermalRecipe(event, "thermal:refinery", 1, 3, inputIngredients, outputIngredients, energy, extraJson) }
-// const thermalSawmill = (event, outputIngredients, inputIngredients, energy, extraJson) => { return thermalRecipe(event, "thermal:sawmill", 1, 4, inputIngredients, outputIngredients, energy, extraJson) }
-const thermalSmelter = (event, outputIngredients, inputIngredients, energy, extraJson) => { return thermalRecipe(event, "thermal:smelter", 3, 4, inputIngredients, outputIngredients, energy, extraJson) }
-
-const thermalNumismaticFuel = (event, inputIngredients, energy, extraJson) => { return thermalRecipe(event, "thermal:numismatic_fuel", 1, 0, inputIngredients, undefined, energy, extraJson) }
-
-/* sorry to break the immersion but this is just a reskinned sawmill */
-const thermalExtractor = (event, outputIngredients, inputIngredients, energy, extraJson) => { return thermalRecipe(event, "thermal:sawmill", 1, 4, inputIngredients, outputIngredients, energy, extraJson) }
-/* sorry to break the immersion but this is just a reskinned press */
-const thermalTradeStation = (event, outputIngredients, inputIngredients, energy, extraJson) => { return thermalRecipe(event, "thermal:press", 2, 2, inputIngredients, outputIngredients, energy, extraJson) }
 
 const addTreeOutput = (event, trunk, leaf, fluid) => {
     return event.custom({

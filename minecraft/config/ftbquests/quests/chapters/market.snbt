@@ -1,4 +1,5 @@
 {
+	consume_items: true
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "market"
@@ -38,24 +39,24 @@
 			]
 			icon: "create:blaze_burner"
 			id: "252B9DD5BFB8184A"
-			rewards: [
-				{
-					auto: "enabled"
-					icon: "create:blaze_burner"
-					id: "5CAE42EDC4CE4A1D"
-					tags: ["fortress"]
-					title: "{cabin.reward.5CAE42EDC4CE4A1D}"
-					type: "custom"
+			rewards: [{
+				id: "0B037E2AAC9844B5"
+				item: {
+					Count: 1
+					id: "supplementaries:cartographers_quill"
+					tag: {
+						decoration: "target_x"
+						display: {
+							Name: "{\"translate\":\"filled_map.fortress\"}"
+						}
+						maxSearchRadius: 6
+						skinKnown: 1b
+						targetStructure: "betterfortresses:fortress"
+						zoomLevel: 2
+					}
 				}
-				{
-					auto: "invisible"
-					icon: "thermal:machine_cycle_augment"
-					id: "654464FB386A729A"
-					tags: ["reset"]
-					title: "{cabin.reward.654464FB386A729A}"
-					type: "custom"
-				}
-			]
+				type: "item"
+			}]
 			subtitle: "{cabin.quest.093FB7B7FEC6B886.subtitle}"
 			tasks: [{
 				count: 2L
@@ -277,7 +278,6 @@
 			icon: "kubejs:silver_coin"
 			id: "5326F6482C45D22A"
 			rewards: [{
-				auto: "enabled"
 				count: 64
 				icon: "kubejs:silver_coin"
 				id: "26512E93CE404069"
@@ -299,10 +299,9 @@
 			can_repeat: true
 			dependencies: ["0F870BEA235D662D"]
 			description: ["{cabin.quest.1A566C74B1F7F050.description1}"]
-			icon: "kubejs:silver_coin"
+			icon: "thermal:gold_coin"
 			id: "1A566C74B1F7F050"
 			rewards: [{
-				auto: "enabled"
 				id: "66BE3DDEC92812C4"
 				item: "thermal:gold_coin"
 				type: "item"
@@ -739,7 +738,6 @@
 			icon: "minecraft:axolotl_bucket"
 			id: "6C00F2935F27C2AD"
 			rewards: [{
-				auto: "enabled"
 				id: "500098FD4762A38F"
 				item: "minecraft:axolotl_bucket"
 				type: "item"
@@ -768,7 +766,6 @@
 			icon: "minecraft:netherite_upgrade_smithing_template"
 			id: "093FB7B7FEC6B886"
 			rewards: [{
-				auto: "enabled"
 				id: "198DC310752F341F"
 				item: "minecraft:netherite_upgrade_smithing_template"
 				type: "item"
@@ -938,7 +935,7 @@
 			icon: "minecraft:minecart"
 			id: "117587D824D23D69"
 			rewards: [{
-				count: 128
+				count: 256
 				id: "738387AED344C59B"
 				item: "create:track"
 				type: "item"
@@ -1036,14 +1033,20 @@
 				}
 				{
 					count: 4
-					id: "4BCFE98EB9FF9DB4"
-					item: "minecraft:flowering_azalea"
+					id: "3E7E4B570C7EDF5F"
+					item: "minecraft:cherry_sapling"
 					type: "item"
 				}
 				{
 					count: 4
-					id: "3E7E4B570C7EDF5F"
-					item: "minecraft:cherry_sapling"
+					id: "6D61111C4CF926DE"
+					item: "minecraft:mangrove_propagule"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4BCFE98EB9FF9DB4"
+					item: "minecraft:flowering_azalea"
 					type: "item"
 				}
 				{
@@ -1071,13 +1074,11 @@
 			id: "003E0D1CE60B166A"
 			rewards: [
 				{
-					auto: "enabled"
 					id: "773C4F5E97BD82B8"
 					item: "minecraft:bee_nest"
 					type: "item"
 				}
 				{
-					auto: "no_toast"
 					count: 2
 					id: "0C8C369DEF6B0FD4"
 					item: "minecraft:bee_spawn_egg"
@@ -1194,8 +1195,9 @@
 			subtitle: "{cabin.quest.093FB7B7FEC6B886.subtitle}"
 			tasks: [{
 				count: 2L
+				icon: "kubejs:gold_coin"
 				id: "50824DA7246920CA"
-				item: { Count: 2, id: "thermal:gold_coin" }
+				item: "thermal:gold_coin"
 				type: "item"
 			}]
 			title: "{cabin.quest.42A7073F3681626C.title}"

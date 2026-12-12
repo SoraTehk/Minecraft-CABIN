@@ -337,7 +337,7 @@
 	[functional.soap]
 		enabled = true
 		#Dyed Bock types that cannot be cleaned with soap
-		clean_blacklist = ["minecraft:glazed_terracotta", "botania:mystical_flower", "mna:chimerite_crystal", "botania:floating_flower", ",minecraft:mushroom", "botania:mushroom", "botania:tall_mystical_flower", "botania:petal_block", "morered:network_cable", "xycraft_world:glowing_shiny_aurey_block", "xycraft_world:shiny_aurey_block", "xycraft_world:rgb_lamp", "xycraft_world:glowing_rgb_viewer", "xycraft_world:glowing_matte_rgb_block", "xycraft_world:rgb_lamp_pole"]
+		clean_blacklist = ["minecraft:glazed_terracotta", "botania:mystical_flower", "mna:chimerite_crystal", "botania:floating_flower", ",minecraft:mushroom", "botania:mushroom", "botania:tall_mystical_flower", "botania:petal_block", "morered:network_cable", "xycraft_world:glowing_shiny_aurey_block", "xycraft_world:shiny_aurey_block", "xycraft_world:rgb_lamp", "xycraft_world:glowing_rgb_viewer", "xycraft_world:glowing_matte_rgb_block", "xycraft_world:rgb_lamp_pole", "create:valve_handle", "create:toolbox"]
 
 		#This is a map of special blocks that can be cleaned with soap
 		[functional.soap.special_blocks]
@@ -345,6 +345,8 @@
 			"quark:dirty_glass" = "minecraft:glass"
 			"minecraft:sticky_piston" = "minecraft:piston"
 			"quark:dirty_glass_pane" = "minecraft:glass_pane"
+			"#kubejs:valve_handles_dyed" = "create:copper_valve_handle"
+			"#kubejs:toolboxes_dyed" = "create:brown_toolbox"
 
 	[functional.cannon]
 		enabled = true
@@ -357,8 +359,16 @@
 		#Time for a cannon to be able to fire again after it has been fired
 		#Range: 0 ~ 500
 		cooldown = 60
-		cannonball = true
 		music_disc_heave_ho = true
+
+		[functional.cannon.cannonball]
+			enabled = true
+			#Cannonball power scaling. Higher values will make cannonballs have more energy. Reminder that the damage and breaking power of a cannonball is proportional to its energy (speed squared) times this constant
+			#Range: 0.0 ~ 100.0
+			power_scaling = 3.5
+			#Radius of the 'explosion' when a cannonball hits a block. Set to 0 to disable
+			#Range: 0.0 ~ 10.0
+			break_radius = 1.1
 
 	[functional.present]
 		enabled = true
