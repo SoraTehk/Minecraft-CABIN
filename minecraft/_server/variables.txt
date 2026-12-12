@@ -114,5 +114,5 @@ CLEANUP="run.sh,run.bat,*installer.jar,*installer.jar.log,server.jar,.mixin.out,
 ###
 LINK_FOLDERS="config,defaultconfigs,kubejs,ldlib"
 COPY_FILES="config/quark-common.toml"
-CLIENT_ONLY_MODS="BetterAdvancements-*.jar,Controlling-forge-*.jar,createbetterfps-*.jar,CTM-*.jar,CullLessLeaves-Reforged-*.jar,drippyloadingscreen_forge_*.jar,embeddium-*.jar,entityculling-forge-*.jar,fancymenu_forge_*.jar,farsight-*.jar,FpsReducer2-forge-*.jar,ImmediatelyFast-Forge-*.jar,LegendaryTooltips-*.jar,MouseTweaks-forge-*.jar,oculus-mc1.20.1-*.jar,ResourcePackOverrides-*.jar,SimpleDiscordRichPresence-forge-*.jar,tconjei-*.jar,ToastControl-*.jar"
+CLIENT_ONLY_MODS="BetterAdvancements-*.jar,Controlling-forge-*.jar,createbetterfps-*.jar,CTM-*.jar,CullLessLeaves-Reforged-*.jar,drippyloadingscreen_forge_*.jar,embeddium-*.jar,entityculling-forge-*.jar,fancymenu_forge_*.jar,farsight-*.jar,FpsReducer2-forge-*.jar,ImmediatelyFast-Forge-*.jar,LegendaryTooltips-*.jar,MouseTweaks-forge-*.jar,oculus-mc1.20.1-*.jar,ResourcePackOverrides-*.jar,SimpleDiscordRichPresence-forge-*.jar,tconjei-*.jar,ToastControl-*.jar,keywizard-*.jar,WorldEditCUI-*.jar"
 SHARED_LIBRARIES=""
