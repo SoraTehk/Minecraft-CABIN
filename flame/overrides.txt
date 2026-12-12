@@ -1,7 +1,8 @@
 config/ad_astra.jsonc
 config/ae2/common.json
 config/aiimprovements-common.toml
-config/appliedenergistics2/common.json
+config/alltheleaks.json
+config/amendments-common.toml
 config/aquaculture-common.toml
 config/architects_palette-common.toml
 config/balanced_flight.toml
@@ -26,6 +27,7 @@ config/betterfortresses/forge-1_20/README.txt
 config/betterfortresses/README.txt
 config/betterfortresses-forge-1_18_2.toml
 config/betterfortresses-forge-1_20.toml
+config/betterjungletemples-forge-1_20.toml
 config/bettermineshafts/forge-1_18_2/README.txt
 config/bettermineshafts/README.txt
 config/bettermineshafts-forge-1_18.toml
@@ -47,8 +49,6 @@ config/betterstrongholds-forge-1_18.toml
 config/betterstrongholds-forge-1_20.toml
 config/betterwitchhuts-forge-1_18_2.toml
 config/betterwitchhuts-forge-1_20.toml
-config/beyond_earth/planets.json
-config/beyond_earth-common.toml
 config/biomesoplenty/biome_toggles.json
 config/biomesoplenty/gameplay.toml
 config/biomesoplenty/generation.toml
@@ -56,7 +56,6 @@ config/blockswap/block_swap.json5
 config/blockswap/known_states/minecraft/deepslate_redstone_ore.json5
 config/blockswap/known_states/minecraft/redstone_ore.json5
 config/blockswap/missing_block_ids.json5
-config/buddycards-common.toml
 config/bwncr-common.toml
 config/carbonconfig.cfg
 config/ccl.cfg
@@ -69,6 +68,7 @@ config/create-client.toml
 config/create-common.toml
 config/createaddition-common.toml
 config/createdeco-common.toml
+config/createdieselgenerators-common.toml
 config/create_central_kitchen-common.toml
 config/create_jetpack-common.toml
 config/cristellib/dumped_packs/pack.png
@@ -76,45 +76,44 @@ config/cristellib/minecraftED.json5
 config/cristellib/minecraftP.json5
 config/ctm.toml
 config/culinaryconstruct-server.toml
+config/cull-less-leaves.json
 config/cupboard.json
 config/curios-common.toml
 config/custom-micromaterials.cfg
 config/darkmodeeverywhere-client.toml
 config/decorative_blocks-common.toml
 config/dice-common.toml
+config/drippyloadingscreen/options.txt
 config/dungeon_crawl.toml
 config/embeddium-mixins.properties
 config/embeddium-options.json
 config/emi_loot_config.toml
 config/EnderStorage.cfg
+config/entityculling.json
 config/entity_texture_features.json
-config/esendphantoms-common.toml
 config/everycomp-common.toml
 config/everycomp-entries.toml
 config/everycomp-hazardous.properties
 config/exchangers-common.toml
-config/expcaves_common.toml
 config/explorerscompass-common.toml
 config/extendedgears-common.toml
 config/fairylights-common.toml
 config/fancymenu/assets/acey_loading.gif
+config/fancymenu/assets/button.bg.png
+config/fancymenu/assets/clipboard.png
 config/fancymenu/assets/splash.txt
+config/fancymenu/assets/title.png
 config/fancymenu/config.txt
 config/fancymenu/customizablemenus.txt
-config/fancymenu/customization/inventory_screen_layout.txt
+config/fancymenu/customization/extras.txt
 config/fancymenu/customization/mainmenu.txt
 config/fancymenu/customization/startup.txt
 config/fancymenu/custom_gui_screens.txt
+config/fancymenu/custom_locals/cabin/en_us.local
 config/fancymenu/extensions/fmaudio/config.cfg
 config/fancymenu/extensions/fmaudio/locals/en_us.local
+config/fancymenu/layout_editor/widgets/element_layer_control.lewidget
 config/fancymenu/legacy_checklist.txt
-config/fancymenu/locals/de_de.local
-config/fancymenu/locals/en_us.local
-config/fancymenu/locals/pl_pl.local
-config/fancymenu/locals/pt_br.local
-config/fancymenu/locals/ru_ru.local
-config/fancymenu/locals/uk_ua.local
-config/fancymenu/locals/zh_cn.local
 config/fancymenu/menu_identifiers.db
 config/fancymenu/minecraftwindow/icons/icon16x16.png
 config/fancymenu/minecraftwindow/icons/icon32x32.png
@@ -126,15 +125,16 @@ config/fancymenu/panoramas/default/panorama/panorama_3.png
 config/fancymenu/panoramas/default/panorama/panorama_4.png
 config/fancymenu/panoramas/default/panorama/panorama_5.png
 config/fancymenu/panoramas/default/properties.txt
+config/fancymenu/slideshows/cabin/images/test1.png
+config/fancymenu/slideshows/cabin/images/test2.png
+config/fancymenu/slideshows/cabin/properties.txt
 config/fancymenu/ui_themes/dark.json
 config/fancymenu/ui_themes/light.json
 config/fancymenu/user_variables.db
 config/farmersdelight-common.toml
 config/farsight.json
 config/ferritecore-mixin.toml
-config/forbidden_arcanus-common.toml
 config/forge-common.toml
-config/ftbqoptimizer.snbt
 config/ftbquests/quests/chapters/lifesavers.snbt
 config/ftbquests/quests/chapters/market.snbt
 config/ftbquests/quests/chapters/metallurgy.snbt
@@ -152,7 +152,9 @@ config/ftbquests/quests/chapter_groups.snbt
 config/ftbquests/quests/data.snbt
 config/ftbxmodcompat.snbt
 config/functionalstorage/functionalstorage-common.toml
-config/grapplemod.toml
+config/fzzy_config/keybinds.toml
+config/gravestonecurioscompat-common.toml
+config/guideme.toml
 config/jade/hide-blocks.json
 config/jade/hide-entities.json
 config/jade/jade.json
@@ -165,39 +167,36 @@ config/konkrete/locals/pl_pl.local
 config/konkrete/locals/pt_br.local
 config/leavesbegone-server.toml
 config/legendarytooltips-common.toml
+config/lithium.properties
+config/lithostitched.json
 config/lmft.json
 config/lootr-common.toml
 config/magicfeather-common.toml
+config/mbd2-common.toml
 config/modernfix-common.toml
+config/modernfix-mixins.properties
 config/modonomicon-common.toml
 config/moonlight-common.toml
 config/moreminecartsconfig.toml
 config/MouseTweaks.cfg
 config/naturescompass-common.toml
-config/portality/portality.toml
+config/nerb.yaml
 config/pregen/base.cfg
 config/ProjectRed.cfg
 config/quark-common.toml
 config/railways-common.toml
 config/randomium-common.toml
 config/reliquary-common.toml
-config/repurposed_structures-forge/biome_dimension_allow_disallow_configs.json5
-config/repurposed_structures-forge/dungeons.toml
-config/repurposed_structures-forge/modded_loot.toml
-config/repurposed_structures-forge/wells.toml
 config/resourceful-config-web.json
 json
 config/rightclickharvest.toml
-config/roughlyenoughitems/collapsible.json5
-config/roughlyenoughitems/favorites.json5
 config/rubber_duck-common.toml
 config/sdrp-common.json
 config/smoothchunk.json
 config/sophisticatedbackpacks-common.toml
 config/sophisticatedcore-common.toml
-config/storagedrawers-common.toml
-config/strainers.toml
-config/strawgolem.ini
+config/sophisticatedstorage-client.toml
+config/sophisticatedstorage-common.toml
 config/supplementaries-common.toml
 config/supplementaries-registry.toml
 config/tconstruct-common.toml
@@ -207,43 +206,82 @@ config/titanium/titanium-tags.toml
 config/titanium/titanium.toml
 config/toastcontrol-common.toml
 config/torchmaster.toml
-config/waterstrainer/waterstrainer.toml
-config/waterstrainer/waterstrainer_loottables.txt
 config/YungsBridges-forge-1_18.toml
 config/YungsExtras/forge-1_18/README.txt
 config/YungsExtras/forge-1_18/wishing_wells.json
 config/YungsExtras/README.txt
 config/YungsExtras-forge-1_18.toml
 config/zeta-common.toml
+defaultconfigs/archers_paradox-server.toml
+defaultconfigs/chiselsandbits-server.toml
+defaultconfigs/cofh_core-server.toml
+defaultconfigs/computercraft-server.toml
+defaultconfigs/constructionwand-server.toml
+defaultconfigs/create-server.toml
+defaultconfigs/curios-server.toml
+defaultconfigs/forge-server.toml
 defaultconfigs/ftbchunks/client-config.snbt
 defaultconfigs/ftbchunks/ftbchunks-world.snbt
+defaultconfigs/ftbchunks-world.snbt
 defaultconfigs/ftbessentials-server.snbt
-defaultconfigs/ftbessentials.snbt
 defaultconfigs/ftblibrary/ftblibrary-client.snbt
-defaultconfigs/ftbqoptimizer.snbt
 defaultconfigs/ftbquests/client-config.snbt
 defaultconfigs/ftbxmodcompat/ftbxmodcompat.snbt
 defaultconfigs/gravestone-server.toml
+defaultconfigs/inventorysorter-server.toml
+defaultconfigs/jei-server.toml
 defaultconfigs/mantle-server.toml
 defaultconfigs/occultism-server.toml
+defaultconfigs/pregen_seeds.json
 defaultconfigs/solcarrot-server.toml
 defaultconfigs/sophisticatedbackpacks-server.toml
 defaultconfigs/sophisticatedstorage-server.toml
+defaultconfigs/thermal-server.toml
+kubejs/assets/ae2/ae2guide/getting-started.md
+kubejs/assets/cabin/lang/de_de.json
 kubejs/assets/cabin/lang/en_us.json
 kubejs/assets/cabin/lang/es_es.json
 kubejs/assets/cabin/lang/fr_fr.json
+kubejs/assets/cabin/lang/ko_kr.json
 kubejs/assets/cabin/lang/pt_br.json
 kubejs/assets/cabin/lang/ru_ru.json
+kubejs/assets/cabin/lang/tok.json
+kubejs/assets/cabin/lang/tr_tr.json
+kubejs/assets/cabin/lang/uk_ua.json
 kubejs/assets/cabin/lang/zh_cn.json
+kubejs/assets/cabin/ponder/ash_generation.nbt
+kubejs/assets/cabin/ponder/laser_alchemy.nbt
+kubejs/assets/cabin/ponder/rocket_scene.nbt
+kubejs/assets/emi/aliases/drawerkey.json
+kubejs/assets/emi/recipe/filters/hidecategories.json
+kubejs/assets/emi/recipe/filters/hiderecipes.json
 kubejs/assets/fancymenu/title.png
+kubejs/assets/forge/models/tag/item/dough.json
+kubejs/assets/forge/models/tag/item/plates/copper.json
+kubejs/assets/forge/models/tag/item/plates/gold.json
+kubejs/assets/forge/models/tag/item/plates/iron.json
+kubejs/assets/forge/models/tag/item/plates.json
+kubejs/assets/forge/models/tag/item/raw_fishes.json
+kubejs/assets/forge/models/tag/item/tools/knives.json
+kubejs/assets/ftbquests/lang/de_de.json
 kubejs/assets/ftbquests/lang/en_us.json
 kubejs/assets/ftbquests/lang/es_es.json
 kubejs/assets/ftbquests/lang/fr_fr.json
+kubejs/assets/ftbquests/lang/ko_kr.json
 kubejs/assets/ftbquests/lang/pt_br.json
 kubejs/assets/ftbquests/lang/ru_ru.json
+kubejs/assets/ftbquests/lang/tok.json
+kubejs/assets/ftbquests/lang/tr_tr.json
+kubejs/assets/ftbquests/lang/uk_ua.json
 kubejs/assets/ftbquests/lang/zh_cn.json
+kubejs/assets/kubejs/models/tag/item/easy_sticks_logs.json
 kubejs/assets/ponderjs_generated/lang/en_us.json
 kubejs/client_scripts/bulkhide.js
+kubejs/client_scripts/client_compatibility/createaddition.js
+kubejs/client_scripts/client_compatibility/createcasing.js
+kubejs/client_scripts/client_compatibility/createconnected.js
+kubejs/client_scripts/client_compatibility/createdieselgenerators.js
+kubejs/client_scripts/client_compatibility/create_factory_logistics.js
 kubejs/client_scripts/JEI.js
 kubejs/client_scripts/jei_categories/alchemy/alchemy_handlers.js
 kubejs/client_scripts/jei_categories/alchemy/alchemy_kubejs_events.js
@@ -252,15 +290,32 @@ kubejs/client_scripts/jei_categories/straining/straining_handlers.js
 kubejs/client_scripts/jei_categories/straining/straining_kubejs_events.js
 kubejs/client_scripts/jei_categories/_jei_category_helper.js
 kubejs/client_scripts/JEI_potions.js
+kubejs/client_scripts/lang.js
+kubejs/client_scripts/mods/create_central_kitchen.js
 kubejs/client_scripts/mods/quark.js
+kubejs/client_scripts/mods/reliquary.js
 kubejs/client_scripts/mods/trials.js
+kubejs/client_scripts/nukelists.js
 kubejs/client_scripts/ponder.js
+kubejs/client_scripts/ponders/laser_alchemy.js
+kubejs/client_scripts/ponders/_ponder_helpers.js
 kubejs/client_scripts/resource_pack_updates.js
 kubejs/client_scripts/tooltips.js
 kubejs/config/client.properties
 kubejs/config/common.properties
+kubejs/config/dev.properties
 kubejs/config/packicon.png
 kubejs/data/architects_palette/loot_modifiers/wither_skeleton_bones.json
+kubejs/data/cabin/createdieselgenerators/fuel_type/biofuel.json
+kubejs/data/cabin/createdieselgenerators/fuel_type/creosote.json
+kubejs/data/cabin/createdieselgenerators/fuel_type/diesel.json
+kubejs/data/cabin/createdieselgenerators/fuel_type/ethanol.json
+kubejs/data/cabin/createdieselgenerators/fuel_type/gasoline.json
+kubejs/data/cabin/createdieselgenerators/fuel_type/heavy_oil.json
+kubejs/data/cabin/createdieselgenerators/fuel_type/light_oil.json
+kubejs/data/cabin/createdieselgenerators/fuel_type/plantoil.json
+kubejs/data/cabin/createdieselgenerators/fuel_type/refined_fuel.json
+kubejs/data/cabin/createdieselgenerators/fuel_type/tree_oil.json
 kubejs/data/cabin/loot_tables/archaeology/windmill.json
 kubejs/data/cabin/loot_tables/chests/campsite_sack.json
 kubejs/data/cabin/loot_tables/chests/railshaft/bad_end.json
@@ -378,6 +433,7 @@ kubejs/data/kubejs/sherdsapi/sherd/circuit.json
 kubejs/data/kubejs/sherdsapi/sherd/cozy.json
 kubejs/data/kubejs/sherdsapi/sherd/mystic.json
 kubejs/data/occultism/loot_tables/blocks/datura_seed_additions.json
+kubejs/data/occultism/recipes/ritual/summon_foliot_crusher.json
 kubejs/data/tconstruct/worldgen/structure_set/end_sky_island.json
 kubejs/data/tconstruct/worldgen/structure_set/overworld_ocean_island.json
 kubejs/data/tconstruct/worldgen/structure_set/overworld_sky_island.json
@@ -390,16 +446,15 @@ kubejs/data/trials/loot_tables/gameplay/spawner_special_loot.json
 kubejs/data/trials/loot_tables/gameplay/vault_loot.json
 kubejs/data/trials/loot_tables/gameplay/vault_special_loot.json
 kubejs/dx/eslint-plugin/call-chains.mjs
-kubejs/dx/eslint-plugin/comment-header.mjs
 kubejs/dx/eslint-plugin/custom-plugin.mjs
 kubejs/dx/eslint-plugin/multiblock-declaration.mjs
 kubejs/dx/eslint-plugin/recipe-spacing.mjs
-kubejs/dx/typings/GTJSONRecipe.d.mts
 kubejs/eslint.config.mjs
 kubejs/jsconfig.json
 kubejs/package-lock.json
 kubejs/package.json
 kubejs/README.txt
+kubejs/server_scripts/auto_reload_lang.js
 kubejs/server_scripts/better_dynamo_placement.js
 kubejs/server_scripts/bonkers_chemistry.js
 kubejs/server_scripts/effectivetools.js
@@ -418,21 +473,14 @@ kubejs/server_scripts/key_mods/waterstrainer.js
 kubejs/server_scripts/key_mods/_key_mods_readme.md
 kubejs/server_scripts/loot.js
 kubejs/server_scripts/mods/aquaculture.js
-kubejs/server_scripts/mods/balancedflight.js
 kubejs/server_scripts/mods/biomesoplenty.js
-kubejs/server_scripts/mods/buddycards.js
-kubejs/server_scripts/mods/buddycardsexp.js
 kubejs/server_scripts/mods/computercraft.js
 kubejs/server_scripts/mods/create_central_kitchen.js
 kubejs/server_scripts/mods/create_crystal_clear.js
 kubejs/server_scripts/mods/curios.js
 kubejs/server_scripts/mods/dungeoncrawl.js
-kubejs/server_scripts/mods/extendedgears.js
-kubejs/server_scripts/mods/forbidden_arcanus.js
 kubejs/server_scripts/mods/functionalstorage.js
 kubejs/server_scripts/mods/moreminecarts.js
-kubejs/server_scripts/mods/portable_stonecutter.js
-kubejs/server_scripts/mods/portality.js
 kubejs/server_scripts/mods/prettypipes.js
 kubejs/server_scripts/mods/projectred_illumination.js
 kubejs/server_scripts/mods/projectred_integration.js
@@ -443,6 +491,7 @@ kubejs/server_scripts/mods/sophstorage.js
 kubejs/server_scripts/mods/supplementaries.js
 kubejs/server_scripts/mods/trials.js
 kubejs/server_scripts/mods/_mods_readme.md
+kubejs/server_scripts/nukelists.js
 kubejs/server_scripts/oregen.js
 kubejs/server_scripts/quests.js
 kubejs/server_scripts/recipes/alchemy.js
@@ -453,26 +502,59 @@ kubejs/server_scripts/recipes/metallurgy.js
 kubejs/server_scripts/recipes/minecraft.js
 kubejs/server_scripts/recipes/phantomless.js
 kubejs/server_scripts/recipes/trading.js
+kubejs/server_scripts/server_compatability/balancedflight.js
+kubejs/server_scripts/server_compatability/createaddition.js
+kubejs/server_scripts/server_compatability/createcasing.js
+kubejs/server_scripts/server_compatability/createdieselgenerators.js
+kubejs/server_scripts/server_compatability/createoreexcavation.js
+kubejs/server_scripts/server_compatability/createrailwaysnavigator.js
+kubejs/server_scripts/server_compatability/create_connected.js
+kubejs/server_scripts/server_compatability/create_enchantment_industry.js
+kubejs/server_scripts/server_compatability/create_factory_logistics.js
+kubejs/server_scripts/server_compatability/create_hypertube.js
+kubejs/server_scripts/server_compatability/create_mobile_packages.js
+kubejs/server_scripts/server_compatability/create_power_loader.js
+kubejs/server_scripts/server_compatability/extra_gauges.js
+kubejs/server_scripts/server_compatability/forbidden_arcanus.js
 kubejs/server_scripts/server_compatability/integrated_stronghold.js
 kubejs/server_scripts/server_compatability/_compatability_readme.md
 kubejs/server_scripts/startingitems.js
 kubejs/server_scripts/tags.js
 kubejs/server_scripts/_cabin_motd.js
 kubejs/server_scripts/_helper.js
+kubejs/startup_scripts/creative_tabs.js
 kubejs/startup_scripts/generate.js
 kubejs/startup_scripts/mods/moreminecarts.js
 kubejs/startup_scripts/mods/trials.js
+kubejs/startup_scripts/nukeLists/fluid.js
+kubejs/startup_scripts/nukeLists/item.js
+kubejs/startup_scripts/nukeLists/unificationPatterns.js
 kubejs/startup_scripts/potions.js
+kubejs/startup_scripts/schema.js
+kubejs/startup_scripts/startup_compatability/balancedflight.js
+kubejs/startup_scripts/startup_compatability/createaddition.js
+kubejs/startup_scripts/startup_compatability/createcasing.js
 kubejs/startup_scripts/trading.js
 kubejs/startup_scripts/_initial.js
 ldlib/assets/mbd2/models/block/strainer_base_empty.json
 ldlib/assets/mbd2/models/block/strainer_base_filter.json
 ldlib/assets/mbd2/multiblock/strainer.mb
 ldlib/assets/mbd2/recipe_type/strainer.rt
-mods/cc-tweaked-1.20.1-forge-1.115.1.jar
-mods/compat.md
-mods/readme.md
+mods/cc-tweaked-1.20.1-forge-1.117.0.jar
 resourcepacks/CABIN/assets/ad_astra/lang/en_us.json
+resourcepacks/CABIN/assets/ad_astra/textures/block/gravity_normalizer.png
+resourcepacks/CABIN/assets/ad_astra/textures/block/oxygen_distributor.png
+resourcepacks/CABIN/assets/ad_astra/textures/block/oxygen_loader_front.png
+resourcepacks/CABIN/assets/ad_astra/textures/block/oxygen_loader_front_on.png
+resourcepacks/CABIN/assets/ad_astra/textures/block/oxygen_loader_front_on.png.mcmeta
+resourcepacks/CABIN/assets/ad_astra/textures/block/oxygen_sensor_bottom.png
+resourcepacks/CABIN/assets/ad_astra/textures/block/oxygen_sensor_front.png
+resourcepacks/CABIN/assets/ad_astra/textures/block/oxygen_sensor_front_on.png
+resourcepacks/CABIN/assets/ad_astra/textures/block/oxygen_sensor_top.png
+resourcepacks/CABIN/assets/ad_astra/textures/block/solar_panel.png
+resourcepacks/CABIN/assets/ad_astra/textures/block/steel_machine_bottom.png
+resourcepacks/CABIN/assets/ad_astra/textures/block/steel_machine_side.png
+resourcepacks/CABIN/assets/ad_astra/textures/block/steel_machine_top.png
 resourcepacks/CABIN/assets/ae2/models/block/charger.json
 resourcepacks/CABIN/assets/ae2/models/item/meteorite_compass_base.json
 resourcepacks/CABIN/assets/ae2/models/item/meteorite_compass_pointer.json
@@ -480,20 +562,33 @@ resourcepacks/CABIN/assets/ae2/textures/block/charger.png
 resourcepacks/CABIN/assets/ae2/textures/item/calculation_processor.png
 resourcepacks/CABIN/assets/ae2/textures/item/meteorite_compass.png
 resourcepacks/CABIN/assets/ae2/textures/item/printed_calculation_processor.png
+resourcepacks/CABIN/assets/biomesoplenty/lang/en_us.json
 resourcepacks/CABIN/assets/biomesoplenty/textures/block/spanish_moss.png
 resourcepacks/CABIN/assets/biomesoplenty/textures/block/spanish_moss_plant.png
 resourcepacks/CABIN/assets/cabin/jade/target_modifier/kubejs/trial_chiseled_copper.json
+resourcepacks/CABIN/assets/cabin/jade/target_modifier/kubejs/trial_chiseled_copper_exposed.json
 resourcepacks/CABIN/assets/cabin/jade/target_modifier/kubejs/trial_chiseled_copper_oxidized.json
+resourcepacks/CABIN/assets/cabin/jade/target_modifier/kubejs/trial_chiseled_copper_weathered.json
 resourcepacks/CABIN/assets/cabin/jade/target_modifier/kubejs/trial_copper_block.json
 resourcepacks/CABIN/assets/cabin/jade/target_modifier/kubejs/trial_copper_grate.json
+resourcepacks/CABIN/assets/cabin/jade/target_modifier/kubejs/trial_copper_grate_exposed.json
 resourcepacks/CABIN/assets/cabin/jade/target_modifier/kubejs/trial_copper_grate_oxidized.json
+resourcepacks/CABIN/assets/cabin/jade/target_modifier/kubejs/trial_copper_grate_weathered.json
 resourcepacks/CABIN/assets/cabin/jade/target_modifier/kubejs/trial_cut_copper.json
 resourcepacks/CABIN/assets/cabin/jade/target_modifier/kubejs/trial_cut_copper_slab.json
 resourcepacks/CABIN/assets/cabin/jade/target_modifier/kubejs/trial_cut_copper_stairs.json
+resourcepacks/CABIN/assets/cabin/jade/target_modifier/kubejs/trial_exposed_copper.json
+resourcepacks/CABIN/assets/cabin/jade/target_modifier/kubejs/trial_exposed_cut_copper.json
+resourcepacks/CABIN/assets/cabin/jade/target_modifier/kubejs/trial_exposed_cut_copper_slab.json
+resourcepacks/CABIN/assets/cabin/jade/target_modifier/kubejs/trial_exposed_cut_copper_stairs.json
 resourcepacks/CABIN/assets/cabin/jade/target_modifier/kubejs/trial_oxidized_copper.json
 resourcepacks/CABIN/assets/cabin/jade/target_modifier/kubejs/trial_oxidized_cut_copper.json
 resourcepacks/CABIN/assets/cabin/jade/target_modifier/kubejs/trial_oxidized_cut_copper_slab.json
 resourcepacks/CABIN/assets/cabin/jade/target_modifier/kubejs/trial_oxidized_cut_copper_stairs.json
+resourcepacks/CABIN/assets/cabin/jade/target_modifier/kubejs/trial_weathered_copper.json
+resourcepacks/CABIN/assets/cabin/jade/target_modifier/kubejs/trial_weathered_cut_copper.json
+resourcepacks/CABIN/assets/cabin/jade/target_modifier/kubejs/trial_weathered_cut_copper_slab.json
+resourcepacks/CABIN/assets/cabin/jade/target_modifier/kubejs/trial_weathered_cut_copper_stairs.json
 resourcepacks/CABIN/assets/cabin/lang/en_us.json
 resourcepacks/CABIN/assets/cabin/models/block/accellerator.json
 resourcepacks/CABIN/assets/cabin/models/block/andesite_machine.json
@@ -510,8 +605,6 @@ resourcepacks/CABIN/assets/cabin/models/block/lead_machine.json
 resourcepacks/CABIN/assets/cabin/models/block/machine.json
 resourcepacks/CABIN/assets/cabin/models/block/mundane_substrate.json
 resourcepacks/CABIN/assets/cabin/models/block/navigation_computer.json
-resourcepacks/CABIN/assets/cabin/models/block/ponder_laser_lamp.json
-resourcepacks/CABIN/assets/cabin/models/block/ponder_laser_lamp_on.json
 resourcepacks/CABIN/assets/cabin/models/block/small_quartz_treasure_pot.json
 resourcepacks/CABIN/assets/cabin/models/block/small_treasure_pot.json
 resourcepacks/CABIN/assets/cabin/models/block/substrate.json
@@ -519,9 +612,12 @@ resourcepacks/CABIN/assets/cabin/models/block/tall_quartz_treasure_pot.json
 resourcepacks/CABIN/assets/cabin/models/block/tall_treasure_pot.json
 resourcepacks/CABIN/assets/cabin/models/block/treasure_pot.json
 resourcepacks/CABIN/assets/cabin/models/block/zinc_machine.json
+resourcepacks/CABIN/assets/cabin/models/item/alchemical_laser.json
 resourcepacks/CABIN/assets/cabin/models/item/profession_card.json
 resourcepacks/CABIN/assets/cabin/models/item/trade_card.json
 resourcepacks/CABIN/assets/cabin/textures/block/accellerator_glass.png
+resourcepacks/CABIN/assets/cabin/textures/block/andesite_machine.png
+resourcepacks/CABIN/assets/cabin/textures/block/brass_machine.png
 resourcepacks/CABIN/assets/cabin/textures/block/cage_lamp.png
 resourcepacks/CABIN/assets/cabin/textures/block/catalyst_glass.png
 resourcepacks/CABIN/assets/cabin/textures/block/chaos_glass.png
@@ -529,6 +625,7 @@ resourcepacks/CABIN/assets/cabin/textures/block/computation_matrix.png
 resourcepacks/CABIN/assets/cabin/textures/block/computation_matrix.png.mcmeta
 resourcepacks/CABIN/assets/cabin/textures/block/computation_matrix_2.png
 resourcepacks/CABIN/assets/cabin/textures/block/computation_matrix_2.png.mcmeta
+resourcepacks/CABIN/assets/cabin/textures/block/copper_machine.png
 resourcepacks/CABIN/assets/cabin/textures/block/enderium_casing.png
 resourcepacks/CABIN/assets/cabin/textures/block/enderium_casing.png.mcmeta
 resourcepacks/CABIN/assets/cabin/textures/block/enderium_casing_ctm.png
@@ -540,6 +637,7 @@ resourcepacks/CABIN/assets/cabin/textures/block/enderium_machine_inner.png
 resourcepacks/CABIN/assets/cabin/textures/block/enderium_machine_side.png
 resourcepacks/CABIN/assets/cabin/textures/block/enderium_machine_top.png
 resourcepacks/CABIN/assets/cabin/textures/block/example_block.png
+resourcepacks/CABIN/assets/cabin/textures/block/fluid_drawer_casing.png
 resourcepacks/CABIN/assets/cabin/textures/block/fluix_casing.png
 resourcepacks/CABIN/assets/cabin/textures/block/fluix_casing.png.mcmeta
 resourcepacks/CABIN/assets/cabin/textures/block/fluix_casing_ctm.png
@@ -550,12 +648,18 @@ resourcepacks/CABIN/assets/cabin/textures/block/invar_casing_bottom.png
 resourcepacks/CABIN/assets/cabin/textures/block/invar_casing_ctm.png
 resourcepacks/CABIN/assets/cabin/textures/block/invar_casing_top.png
 resourcepacks/CABIN/assets/cabin/textures/block/lander_deployer.png
+resourcepacks/CABIN/assets/cabin/textures/block/lander_deployer_top.png
 resourcepacks/CABIN/assets/cabin/textures/block/lead_casing.png
+resourcepacks/CABIN/assets/cabin/textures/block/lead_casing.png.mcmeta
+resourcepacks/CABIN/assets/cabin/textures/block/lead_casing_ctm.png
 resourcepacks/CABIN/assets/cabin/textures/block/lead_machine.png
 resourcepacks/CABIN/assets/cabin/textures/block/mundane_glass.png
 resourcepacks/CABIN/assets/cabin/textures/block/navigation_computer.png
 resourcepacks/CABIN/assets/cabin/textures/block/navigation_computer.png.mcmeta
+resourcepacks/CABIN/assets/cabin/textures/block/navigation_computer_back.png
+resourcepacks/CABIN/assets/cabin/textures/block/navigation_computer_bottom.png
 resourcepacks/CABIN/assets/cabin/textures/block/navigation_computer_side.png
+resourcepacks/CABIN/assets/cabin/textures/block/navigation_computer_top.png
 resourcepacks/CABIN/assets/cabin/textures/block/reagent_glass.png
 resourcepacks/CABIN/assets/cabin/textures/block/zinc_casing.png
 resourcepacks/CABIN/assets/cabin/textures/block/zinc_casing.png.mcmeta
@@ -564,6 +668,7 @@ resourcepacks/CABIN/assets/cabin/textures/block/zinc_machine_bottom.png
 resourcepacks/CABIN/assets/cabin/textures/block/zinc_machine_inner.png
 resourcepacks/CABIN/assets/cabin/textures/block/zinc_machine_side.png
 resourcepacks/CABIN/assets/cabin/textures/block/zinc_machine_top.png
+resourcepacks/CABIN/assets/cabin/textures/block/zinc_underside.png
 resourcepacks/CABIN/assets/cabin/textures/entity/decorated_pot/circuit_pottery_pattern.png
 resourcepacks/CABIN/assets/cabin/textures/entity/decorated_pot/cozy_pottery_pattern.png
 resourcepacks/CABIN/assets/cabin/textures/entity/decorated_pot/mystic_pottery_pattern.png
@@ -682,6 +787,7 @@ resourcepacks/CABIN/assets/create/lang/ru_ru.json
 resourcepacks/CABIN/assets/create/lang/zh_cn.json
 resourcepacks/CABIN/assets/create/textures/block/andesite_casing.png
 resourcepacks/CABIN/assets/create/textures/block/crate_andesite.png
+resourcepacks/CABIN/assets/create/textures/item/incomplete_precision_mechanism.png
 resourcepacks/CABIN/assets/createaddition/lang/en_us.json
 resourcepacks/CABIN/assets/createarmory/lang/en_us.json
 resourcepacks/CABIN/assets/createarmory/models/displaysettings/barret.item.json
@@ -699,6 +805,15 @@ resourcepacks/CABIN/assets/createarmory/models/displaysettings/ppistol.item.json
 resourcepacks/CABIN/assets/createarmory/models/displaysettings/rpg.item.json
 resourcepacks/CABIN/assets/createbigcannons/lang/en_us.json
 resourcepacks/CABIN/assets/createdieselgenerators/lang/en_us.json
+resourcepacks/CABIN/assets/create_enchantment_industry/models/block/disenchanter.json
+resourcepacks/CABIN/assets/create_enchantment_industry/models/block/printer/block.json
+resourcepacks/CABIN/assets/create_enchantment_industry/models/block/printer/bottom.json
+resourcepacks/CABIN/assets/create_enchantment_industry/models/block/printer/item.json
+resourcepacks/CABIN/assets/create_enchantment_industry/models/block/printer/middle.json
+resourcepacks/CABIN/assets/create_enchantment_industry/models/block/printer/top.json
+resourcepacks/CABIN/assets/create_enchantment_industry/textures/block/disenchanter_side.png
+resourcepacks/CABIN/assets/create_enchantment_industry/textures/block/disenchanter_top.png
+resourcepacks/CABIN/assets/create_enchantment_industry/textures/block/printer.png
 resourcepacks/CABIN/assets/enderstorage/models/enderchest.png
 resourcepacks/CABIN/assets/enderstorage/models/endertank.bbmodel
 resourcepacks/CABIN/assets/enderstorage/models/endertank.json
@@ -722,7 +837,6 @@ resourcepacks/CABIN/assets/minecraft/lang/en_us.json
 resourcepacks/CABIN/assets/occultism/lang/en_us.json
 resourcepacks/CABIN/assets/occultism/sounds/start_ritual.ogg
 resourcepacks/CABIN/assets/ponderjs_generated/lang/en_us.json
-resourcepacks/CABIN/assets/prettypipes/models/block/item_terminal.json
 resourcepacks/CABIN/assets/projectred-core/lang/en_us.json
 resourcepacks/CABIN/assets/rubber_duck/sounds/rubber_duck_use.ogg
 resourcepacks/CABIN/assets/sophisticatedstorage/lang/en_us.json
@@ -781,6 +895,7 @@ resourcepacks/CABIN/assets/thermal/lang/pt_br.json
 resourcepacks/CABIN/assets/thermal/lang/ru_ru.json
 resourcepacks/CABIN/assets/thermal/lang/zh_cn.json
 resourcepacks/CABIN/assets/thermal/models/block/machine_press.json
+resourcepacks/CABIN/assets/thermal/models/block/machine_press_active.json
 resourcepacks/CABIN/assets/thermal/textures/block/config/machine_config_accessible.png
 resourcepacks/CABIN/assets/thermal/textures/block/devices/device_collector.png
 resourcepacks/CABIN/assets/thermal/textures/block/devices/device_collector_active.png
@@ -798,8 +913,15 @@ resourcepacks/CABIN/assets/thermal/textures/block/devices/device_rock_gen_active
 resourcepacks/CABIN/assets/thermal/textures/block/devices/device_rock_gen_bottom.png
 resourcepacks/CABIN/assets/thermal/textures/block/devices/device_rock_gen_side.png
 resourcepacks/CABIN/assets/thermal/textures/block/devices/device_rock_gen_side_active.png
+resourcepacks/CABIN/assets/thermal/textures/block/ducts/energy_duct.png
+resourcepacks/CABIN/assets/thermal/textures/block/ducts/energy_duct_connector.png
+resourcepacks/CABIN/assets/thermal/textures/block/ducts/fluid_duct_windowed.png
 resourcepacks/CABIN/assets/thermal/textures/block/machines/machine_sawmill_active.png
 resourcepacks/CABIN/assets/thermal/textures/block/machines/machine_sawmill_active.png.mcmeta
+resourcepacks/CABIN/assets/thermal/textures/block/machines/trading_machine.png
+resourcepacks/CABIN/assets/thermal/textures/block/machines/trading_machine_active.png
+resourcepacks/CABIN/assets/thermal/textures/block/machines/trading_machine_active.png.mcmeta
+resourcepacks/CABIN/assets/thermal/textures/block/machines/trading_machine_side.png
 resourcepacks/CABIN/assets/thermal/textures/block/trading_machine_front.png
 resourcepacks/CABIN/assets/thermal/textures/block/trading_machine_side.png
 resourcepacks/CABIN/assets/thermal/textures/gui/jei_handler.png
@@ -817,15 +939,65 @@ resourcepacks/CABIN/assets/waterstrainer/textures/blocks/strainer_survivalist_to
 resourcepacks/CABIN/assets/waterstrainer/textures/items/strainer_survivalist.png
 resourcepacks/CABIN/pack.mcmeta
 resourcepacks/CABIN/pack.png
-resourcepacks/CABIN - Create Energistics/assets/ae2/models/block/charger.json
-resourcepacks/CABIN - Create Energistics/assets/ae2/models/item/meteorite_compass_base.json
-resourcepacks/CABIN - Create Energistics/assets/ae2/models/item/meteorite_compass_pointer.json
-resourcepacks/CABIN - Create Energistics/assets/ae2/textures/block/charger.png
-resourcepacks/CABIN - Create Energistics/assets/ae2/textures/item/calculation_processor.png
-resourcepacks/CABIN - Create Energistics/assets/ae2/textures/item/meteorite_compass.png
-resourcepacks/CABIN - Create Energistics/assets/ae2/textures/item/printed_calculation_processor.png
-resourcepacks/CABIN - Create Energistics/assets/cabin/textures/item/incomplete_calculation_processor.png
-resourcepacks/CABIN - Create Energistics/assets/cabin/textures/item/incomplete_engineering_processor.png
-resourcepacks/CABIN - Create Energistics/assets/cabin/textures/item/incomplete_logic_processor.png
-resourcepacks/CABIN - Create Energistics/pack.mcmeta
-resourcepacks/CABIN - Create Energistics/pack.png
+resourcepacks/CABIN Resource Pack Overrides/assets/ad_astra/textures/block/gravity_normalizer.png
+resourcepacks/CABIN Resource Pack Overrides/assets/ad_astra/textures/block/oxygen_distributor.png
+resourcepacks/CABIN Resource Pack Overrides/assets/ad_astra/textures/block/oxygen_loader_front.png
+resourcepacks/CABIN Resource Pack Overrides/assets/ad_astra/textures/block/oxygen_loader_front_on.png
+resourcepacks/CABIN Resource Pack Overrides/assets/ad_astra/textures/block/oxygen_loader_front_on.png.mcmeta
+resourcepacks/CABIN Resource Pack Overrides/assets/ad_astra/textures/block/oxygen_sensor_bottom.png
+resourcepacks/CABIN Resource Pack Overrides/assets/ad_astra/textures/block/oxygen_sensor_front.png
+resourcepacks/CABIN Resource Pack Overrides/assets/ad_astra/textures/block/oxygen_sensor_front_on.png
+resourcepacks/CABIN Resource Pack Overrides/assets/ad_astra/textures/block/oxygen_sensor_top.png
+resourcepacks/CABIN Resource Pack Overrides/assets/ad_astra/textures/block/solar_panel.png
+resourcepacks/CABIN Resource Pack Overrides/assets/ad_astra/textures/block/steel_machine_bottom.png
+resourcepacks/CABIN Resource Pack Overrides/assets/ad_astra/textures/block/steel_machine_side.png
+resourcepacks/CABIN Resource Pack Overrides/assets/ad_astra/textures/block/steel_machine_top.png
+resourcepacks/CABIN Resource Pack Overrides/assets/ad_astra/textures/entity/rocket/tier_1_rocket.png
+resourcepacks/CABIN Resource Pack Overrides/assets/ae2/models/block/charger.json
+resourcepacks/CABIN Resource Pack Overrides/assets/ae2/models/item/meteorite_compass_base.json
+resourcepacks/CABIN Resource Pack Overrides/assets/ae2/models/item/meteorite_compass_pointer.json
+resourcepacks/CABIN Resource Pack Overrides/assets/ae2/textures/block/charger.png
+resourcepacks/CABIN Resource Pack Overrides/assets/ae2/textures/item/calculation_processor.png
+resourcepacks/CABIN Resource Pack Overrides/assets/ae2/textures/item/meteorite_compass.png
+resourcepacks/CABIN Resource Pack Overrides/assets/ae2/textures/item/printed_calculation_processor.png
+resourcepacks/CABIN Resource Pack Overrides/assets/cabin/textures/block/lander_deployer.png
+resourcepacks/CABIN Resource Pack Overrides/assets/cabin/textures/block/lander_deployer_top.png
+resourcepacks/CABIN Resource Pack Overrides/assets/cabin/textures/item/incomplete_calculation_processor.png
+resourcepacks/CABIN Resource Pack Overrides/assets/cabin/textures/item/incomplete_engineering_processor.png
+resourcepacks/CABIN Resource Pack Overrides/assets/cabin/textures/item/incomplete_logic_processor.png
+resourcepacks/CABIN Resource Pack Overrides/assets/cabin/textures/item/pipe_module_tier_1.png
+resourcepacks/CABIN Resource Pack Overrides/assets/cabin/textures/item/pipe_module_tier_2.png
+resourcepacks/CABIN Resource Pack Overrides/assets/cabin/textures/item/pipe_module_tier_3.png
+resourcepacks/CABIN Resource Pack Overrides/assets/cabin/textures/item/pipe_module_utility.png
+resourcepacks/CABIN Resource Pack Overrides/assets/prettypipes/lang/en_us.json
+resourcepacks/CABIN Resource Pack Overrides/assets/prettypipes/models/block/pressurizer.json
+resourcepacks/CABIN Resource Pack Overrides/assets/prettypipes/models/item/pipe.json
+resourcepacks/CABIN Resource Pack Overrides/assets/prettypipes/textures/block/crafting_terminal/crafting_terminal_side.png
+resourcepacks/CABIN Resource Pack Overrides/assets/prettypipes/textures/block/crafting_terminal/crafting_terminal_top.png
+resourcepacks/CABIN Resource Pack Overrides/assets/prettypipes/textures/block/fan.png
+resourcepacks/CABIN Resource Pack Overrides/assets/prettypipes/textures/block/fan.png.mcmeta
+resourcepacks/CABIN Resource Pack Overrides/assets/prettypipes/textures/block/item_terminal/item_terminal_side.png
+resourcepacks/CABIN Resource Pack Overrides/assets/prettypipes/textures/block/item_terminal/item_terminal_top.png
+resourcepacks/CABIN Resource Pack Overrides/assets/prettypipes/textures/block/pipe.png
+resourcepacks/CABIN Resource Pack Overrides/assets/prettypipes/textures/block/pressurizer.png
+resourcepacks/CABIN Resource Pack Overrides/assets/prettypipes/textures/item/high_crafting_module.png
+resourcepacks/CABIN Resource Pack Overrides/assets/prettypipes/textures/item/high_extraction_module.png
+resourcepacks/CABIN Resource Pack Overrides/assets/prettypipes/textures/item/high_filter_module.png
+resourcepacks/CABIN Resource Pack Overrides/assets/prettypipes/textures/item/high_retrieval_module.png
+resourcepacks/CABIN Resource Pack Overrides/assets/prettypipes/textures/item/high_speed_module.png
+resourcepacks/CABIN Resource Pack Overrides/assets/prettypipes/textures/item/low_crafting_module.png
+resourcepacks/CABIN Resource Pack Overrides/assets/prettypipes/textures/item/low_extraction_module.png
+resourcepacks/CABIN Resource Pack Overrides/assets/prettypipes/textures/item/low_filter_module.png
+resourcepacks/CABIN Resource Pack Overrides/assets/prettypipes/textures/item/low_retrieval_module.png
+resourcepacks/CABIN Resource Pack Overrides/assets/prettypipes/textures/item/low_speed_module.png
+resourcepacks/CABIN Resource Pack Overrides/assets/prettypipes/textures/item/medium_crafting_module.png
+resourcepacks/CABIN Resource Pack Overrides/assets/prettypipes/textures/item/medium_extraction_module.png
+resourcepacks/CABIN Resource Pack Overrides/assets/prettypipes/textures/item/medium_filter_module.png
+resourcepacks/CABIN Resource Pack Overrides/assets/prettypipes/textures/item/medium_retrieval_module.png
+resourcepacks/CABIN Resource Pack Overrides/assets/prettypipes/textures/item/medium_speed_module.png
+resourcepacks/CABIN Resource Pack Overrides/pack.mcmeta
+resourcepacks/CABIN Resource Pack Overrides/pack.png
+resourcepacks/Create Computers 1.2.1 - 1.20.1.zip
+resourcepacks/Create-Energistics-1.1.2-mc1.20.1.zip
+resourcepacks/CreateSophisticatedBackpacks.zip
+resourcepacks/moromoro's_create_style_prettypipes.zip
